@@ -37,10 +37,10 @@
 
 | 章节 | 核心内容 | 配套实践 |
 | --- | --- | --- |
-| [第 1 章 认识智能体](docs/zh/part01/chapter01.md) | 拆解模型、工具与反馈如何组成持续运行的行动循环 | [旅行助手起步](code/chapter01/README.md) |
-| [第 2 章 工具与执行](docs/zh/part01/chapter02.md) | 统一工具登记与版本校验，接入 MCP 外部服务与 Agent Skills | [工具与插件](code/chapter02/README.md) |
-| [第 3 章 理解上下文](docs/zh/part01/chapter03.md) | 设计多轮状态、输入预算、压缩回读，并剖析 KV 与前缀缓存复用 | [上下文管理](code/chapter03/README.md) |
-| [第 4 章 知识与记忆](docs/zh/part01/chapter04.md) | 结合混合检索重排与跨会话偏好记忆，让回答有据可查并持续生效 | [检索与记忆](code/chapter04/README.md) |
+| [第 1 章 认识智能体](docs/zh/part01/chapter01.md) | 拆解模型、工具与反馈如何组成持续运行的 Agent Loop | [旅行助手起步](code/chapter01/README.md) |
+| [第 2 章 工具与执行](docs/zh/part01/chapter02.md) | 设计 Agent Harness 并完成工具、MCP 与 Skills 等基建接入 | [工具与插件](code/chapter02/README.md) |
+| [第 3 章 理解上下文](docs/zh/part01/chapter03.md) | 实现多轮任务上下文管理，并剖析 KV 与前缀缓存复用 | [上下文管理](code/chapter03/README.md) |
+| [第 4 章 知识与记忆](docs/zh/part01/chapter04.md) | 结合 RAG 混合检索与跨会话偏好 Memory，让回答有据可查 | [检索与记忆](code/chapter04/README.md) |
 
 </details>
 
