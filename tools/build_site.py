@@ -43,7 +43,7 @@ def build():
         page = page.replace('../assets/site/chapters.js', './chapters.js')
         (SITE/language/'index.html').write_text(page,encoding='utf-8')
     (SITE/'.nojekyll').touch()
-    (SITE/'index.html').write_text('''<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>how-agentic</title><script>location.replace('./zh/'+location.search+location.hash)</script><p><a href="./zh/">进入中文阅读</a></p></html>''',encoding='utf-8')
+    (SITE/'index.html').write_text('''<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>How-Agentic</title><script>location.replace('./zh/'+location.search+location.hash)</script><p><a href="./zh/">进入中文阅读</a></p></html>''',encoding='utf-8')
     print(f'Built {len(config["pages"])} pages into {SITE}')
 
 

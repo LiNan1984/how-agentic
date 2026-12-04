@@ -1,4 +1,4 @@
-# how-agentic
+# How-Agentic
 
 The English edition is planned after the Chinese manuscript is finalized.
 

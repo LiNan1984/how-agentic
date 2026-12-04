@@ -170,7 +170,7 @@ async function loadFromHash() {
     renderMarkdown(currentMarkdown, searchInput.value.trim());
     renderedSlug = slug;
     updatePagination(slug);
-    document.title = `${chapters[slug].title} · how-agentic`;
+    document.title = `${chapters[slug].title} · How-Agentic`;
     if (pendingHeadingId) {
       scrollToHeading(pendingHeadingId);
       pendingHeadingId = "";
