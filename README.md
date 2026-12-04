@@ -69,9 +69,11 @@
 - **AutoDL 配套镜像**：[AutoDL 公共镜像（待补充）](#)（面向需要 GPU 或完整依赖的章节，预置 CPU/API 环境、第 5、8、9 章 GPU 环境与共用材料。具体覆盖范围与使用步骤见[AutoDL 环境说明](deployment/autodl/README.md)）。
 - **实验说明边界**：各章的实测结果、运行条件与适用限制均在对应实验文档中单独说明，本地也可按指南独立配置运行。
 
-### PDF 版本
+### PDF 版本下载
 
-书稿审定后再整理 PDF 版本，当前暂未发布可下载的正式 PDF。章节 Markdown 与阅读页面会随审阅持续更新。
+  ***本 How-Agentic PDF 教程完全开源免费。为防止各类营销号加水印后贩卖给多智能体系统初学者，我们特地在 PDF 文件中预先添加了不影响阅读的 Datawhale 开源标志水印，敬请谅解～***
+
+> *How-Agentic PDF : [https://github.com/datawhalechina/how-agentic/releases/tag/V1.0.0](https://github.com/datawhalechina/how-agentic/releases/tag/V1.0.0)* *How-Agentic PDF 国内下载地址 : [https://www.datawhale.cn/learn/summary/xxx](https://www.datawhale.cn/learn/summary/xxx)*
 
 ## 💡 如何学习
 
