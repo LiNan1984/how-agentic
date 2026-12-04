@@ -24,14 +24,6 @@
 
 可直接前往[在线阅读](https://datawhalechina.github.io/how-agentic/)浏览全书，也可以下载仓库后按[本地阅读说明](tools/README.md)启动阅读网站。
 
-### ✨ 你将收获什么？
-
-- 📖 <strong>从零理解智能体</strong>：从基本术语开始，建立核心概念之间的联系。
-- 🧠 <strong>理解系统机制</strong>：看清上下文、记忆、工具与运行控制如何共同影响行动。
-- 🛠️ <strong>亲手验证做法</strong>：通过配套实验检查输入、状态、执行结果与失败原因。
-- 🔬 <strong>定位科研方向</strong>：从方法比较与实验梳理中发现值得继续研究的问题。
-- 💡 <strong>形成自己的设计</strong>：理解不同方案的适用条件，在已有基线上开展修改与验证。
-
 ## 📖 内容导航
 
 <strong>上篇建立共同基础，下篇提供独立的专题路线。</strong>上篇系统讲解与智能体有关的基础知识，并配套可动手操作的小实验，帮助读者在实践中理解系统设计与取舍。下篇围绕智能体记忆、多智能体协作、自进化智能体、Agentic RL、具身智能体与 Agent Infra 六个专题展开，结合完整主题项目与分阶段拆解实验，帮助读者在建立整体认识的基础上，按兴趣独立切入并深入实践。
@@ -103,10 +95,6 @@
 下篇导读[从设计智能体到研究智能体](docs/zh/part02/introduction.md)介绍了学习方式与未来共创规划，提交勘误与改进建议可参考[贡献说明](CONTRIBUTING.md)。
 
 ## 🙏 贡献者
-
-- [陈思州-项目负责人](https://github.com/jjyaoao) (Datawhale 成员) <a href="https://www.xiaohongshu.com/user/profile/67b9cc34000000000e013517" target="_blank"><img alt="Static Badge" src="https://img.shields.io/badge/Rednote-小红书-e93c49"></a>
-
-
 
 ### 特别感谢
 - 感谢 [@Sm1les](https://github.com/Sm1les)，[@Kichi](https://github.com/isaacahahah) 对本项目的帮助与支持
