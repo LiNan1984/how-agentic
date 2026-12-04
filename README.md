@@ -96,6 +96,8 @@
 
 ## 🙏 贡献者
 
+等待各位小伙伴的贡献中，欢迎通过 Issue 或 PR 一起完善项目，参与方式见[贡献指南](CONTRIBUTING.md)~
+
 ### 特别感谢
 - 感谢 [@Sm1les](https://github.com/Sm1les)，[@Kichi](https://github.com/isaacahahah) 对本项目的帮助与支持
 - 教程中可能会存在各种问题，欢迎各位学习者在 issue 批评指正~
