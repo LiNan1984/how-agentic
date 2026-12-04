@@ -22,9 +22,7 @@
 
 > **项目维护者**：[陈思州](https://github.com/jjyaoao) (Datawhale 成员) <a href="https://www.xiaohongshu.com/user/profile/67b9cc34000000000e013517" target="_blank"><img alt="Static Badge" src="https://img.shields.io/badge/Rednote-小红书-e93c49"></a>
 
-[在线阅读](https://datawhalechina.github.io/how-agentic/) · [阅读前言](docs/zh/preface.md) · [进入第 1 章](docs/zh/part01/chapter01.md) · [下篇导读](docs/zh/part02/introduction.md) · [配套代码](docs/zh/guide/code.md)
-
-中文正文与配套代码持续完善，英文版将在中文版定稿后统一翻译。也可以下载仓库，按[本地阅读说明](tools/README.md)启动阅读网站。
+可直接前往[在线阅读](https://datawhalechina.github.io/how-agentic/)浏览全书，也可以下载仓库后按[本地阅读说明](tools/README.md)启动阅读网站。
 
 ### ✨ 你将收获什么？
 
