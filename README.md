@@ -110,7 +110,7 @@
 
 ### 特别感谢
 - 感谢 [@Sm1les](https://github.com/Sm1les)，[@Kichi](https://github.com/isaacahahah) 对本项目的帮助与支持
-- 感谢 how-agentic 项目，让我从一个模型训练小白成长到也能为这个领域做出一些贡献。教程中可能会存在各种问题，欢迎各位学习者在 issue 批评指正~
+- 教程中可能会存在各种问题，欢迎各位学习者在 issue 批评指正~
 - 感谢所有为本项目做出贡献的开发者们 ❤️
 
 ---
@@ -121,7 +121,7 @@
 
 ```bibtex
 @misc{how_agentic2026,
-  title  = {how-agentic: Designing Agents from Scratch},
+  title  = {how-agentic: Designing an AI Agent from Scratch},
   author = {Sizhou Chen},
   year   = {2026},
   url    = {https://github.com/jjyaoao/how-agentic},
@@ -138,5 +138,5 @@
 
 <div align="center">
   <p><strong>🐋 how-agentic - 从零开始设计智能体</strong></p>
-  <p><em>Designing Agents from Scratch · From Fundamentals to Agent Design and Research</em></p>
+  <p><em>Designing an AI Agent from Scratch · From Fundamentals to Agent Design and Research</em></p>
 </div>
