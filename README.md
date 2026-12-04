@@ -1,7 +1,7 @@
 <div align='center'>
   <img src="./docs/assets/site/How-Agentic.png" alt="how-agentic Banner" width="100%">
   <h1>how-agentic</h1>
-  <h3>🐋 《智能体学习手册》</h3>
+  <h3>🐋 《从零开始设计智能体》</h3>
   <p><em>从基本概念到系统设计与研究，从上下文组织到环境交互，理解并设计能够行动的智能体</em></p>
   <img src="https://img.shields.io/github/stars/jjyaoao/how-agentic?style=flat&logo=github" alt="GitHub stars"/>
   <img src="https://img.shields.io/github/forks/jjyaoao/how-agentic?style=flat&logo=github" alt="GitHub forks"/>
@@ -14,7 +14,7 @@
 
 > <em>很多小伙伴在看完 Datawhale 开源项目：[Hello-Agents 从零开始构建智能体](https://github.com/datawhalechina/hello-agents) 后，感觉意犹未尽，想要深入了解智能体为什么能够行动，以及有哪些值得继续探索的研究方向。how-agentic 希望帮助大家对智能体的理解更进一步。</em>
 
-&emsp;&emsp;当我们谈论 Agent 时，除了学习如何使用框架，还会遇到更深一层的问题：一次模型调用怎样成为持续运行的系统？上下文、记忆和工具分别承担什么职责？一个看似有效的方法，在不同任务中是否仍然成立？为此，我们编写了 <strong>how-agentic：《智能体学习手册》</strong>，兼顾原理讲解与代码实战，覆盖从基本概念到专题研究的核心路径。
+&emsp;&emsp;当我们谈论 Agent 时，除了学习如何使用框架，还会遇到更深一层的问题：一次模型调用怎样成为持续运行的系统？上下文、记忆和工具分别承担什么职责？一个看似有效的方法，在不同任务中是否仍然成立？为此，我们将 <strong>how-agentic：《从零开始设计智能体》</strong> 组织为一本理论与实战并重的学习手册，覆盖从基本概念到专题研究的核心路径。
 
 &emsp;&emsp;我们相信，<strong>最好的学习方式就是动手实践</strong>。配套代码与正文分别组织，让你能够核查真实输入、运行过程与结果，并在既有基线上设计自己的对照。希望这个项目能成为你探索智能体的起点，帮助你从智能体系统的“使用者”，逐步走向“设计者”与“研究者”。
 
@@ -121,7 +121,7 @@
 
 ```bibtex
 @misc{how_agentic2026,
-  title  = {how-agentic: An Agent Learning Handbook},
+  title  = {how-agentic: Designing Agents from Scratch},
   author = {Sizhou Chen},
   year   = {2026},
   url    = {https://github.com/jjyaoao/how-agentic},
@@ -137,6 +137,6 @@
 ---
 
 <div align="center">
-  <p><strong>🐋 how-agentic - 智能体学习手册</strong></p>
-  <p><em>An Agent Learning Handbook · From Fundamentals to Agent Design and Research</em></p>
+  <p><strong>🐋 how-agentic - 从零开始设计智能体</strong></p>
+  <p><em>Designing Agents from Scratch · From Fundamentals to Agent Design and Research</em></p>
 </div>
