@@ -27,6 +27,14 @@ python tools/build_site.py
 
 ## 发布到 GitHub Pages
 
-在仓库的 `Settings → Pages` 中将发布来源设为 GitHub Actions。代码推送到 `main` 分支后，工作流会自动校验并构建网站，再发布 `_site/` 目录。网站根地址默认进入中文项目介绍，英文目录暂不发布。
+相关文件推送到 `main` 分支后，工作流会自动校验正文、构建网站，并将网站文件保存为 `github-pages` artifact，保留 7 天。默认只构建，不发布网站；私有仓库或尚未启用 Pages 的仓库也可以完成这些检查。检查或构建失败仍会使工作流失败。
+
+需要发布时，按以下步骤配置：
+
+1. 在仓库的 `Settings → Pages` 中，将发布来源设为 **GitHub Actions**。私有仓库能否使用 Pages 取决于账号方案，见 [GitHub 官方说明](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages)。
+2. 在 `Settings → Secrets and variables → Actions → Variables` 中添加仓库变量 `ENABLE_GITHUB_PAGES`，值设为 `true`。之后每次触发该工作流都会在构建通过后发布。删除该变量即可恢复只构建模式。
+3. 若只需手动发布一次，可在 `Actions → Publish book → Run workflow` 中勾选“发布到已启用的 GitHub Pages”，无需设置上述变量。Pages 仍须提前启用。
+
+发布任务单独取得 `pages: write` 与 `id-token: write` 权限，检查和构建任务只需读取仓库。开启发布后，Pages 配置或部署失败会正常报错，不会被当作构建成功而忽略。网站根地址默认进入中文项目介绍，英文目录暂不发布。
 
 阅读网站兼容 GitHub Pages 的仓库子路径。正文中的实验入口在 GitHub 页面中指向本仓库文件，在静态阅读网站中则自动转换为对应的 GitHub 地址。

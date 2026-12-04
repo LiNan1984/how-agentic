@@ -4,6 +4,11 @@ on:
     branches: [main]
     paths: ['README.md', 'docs/**', 'code/**', 'deployment/**', 'tools/**', 'site.json', '.github/workflows/pages.yml']
   workflow_dispatch:
+    inputs:
+      deploy:
+        description: '发布到已启用的 GitHub Pages'
+        type: boolean
+        default: false
 permissions:
   contents: read
 concurrency:
@@ -14,16 +19,27 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.13'
       - run: python tools/check_release.py
       - run: python tools/build_site.py
-      - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
         with:
           path: _site
+          retention-days: 7
+      - name: Explain build-only mode
+        if: ${{ vars.ENABLE_GITHUB_PAGES != 'true' && !inputs.deploy }}
+        run: |
+          cat >> "$GITHUB_STEP_SUMMARY" <<'EOF'
+          正文检查和网站构建已通过，网站文件已保存为 `github-pages` artifact。
+
+          本次未发布网站。发布前请在 Settings → Pages 选择 GitHub Actions，
+          再设置仓库变量 `ENABLE_GITHUB_PAGES=true`，或手动运行时勾选发布。
+          具体步骤见 `tools/README.md`。
+          EOF
   deploy:
+    if: ${{ vars.ENABLE_GITHUB_PAGES == 'true' || inputs.deploy }}
     needs: build
     runs-on: ubuntu-latest
     permissions:
@@ -33,6 +49,8 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
+      - name: Configure Pages
+        uses: actions/configure-pages@v6
       - name: Deploy
         id: deployment
         uses: actions/deploy-pages@v4
