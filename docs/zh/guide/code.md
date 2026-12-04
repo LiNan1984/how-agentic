@@ -36,18 +36,18 @@ how-agentic/
 
 ## 选择章节
 
-| 章节 | 完整项目与实验 |
-| --- | --- |
-| 第 1 章 认识智能体 | [行动循环](../../../code/chapter01/README.md) |
-| 第 2 章 工具与执行 | [旅行助手的工具与插件](../../../code/chapter02/README.md) |
-| 第 3 章 理解上下文 | [多轮状态与输入管理](../../../code/chapter03/README.md) |
-| 第 4 章 知识与记忆 | [本地检索与跨会话记忆](../../../code/chapter04/README.md) |
-| 第 5 章 智能体记忆 | [Feya 个人助手](../../../code/chapter05/README.md) |
-| 第 6 章 多智能体协作 | [咕铛的厨房](../../../code/chapter06/README.md) |
-| 第 7 章 自进化智能体 | [灯火小镇](../../../code/chapter07/README.md) |
-| 第 8 章 Agentic RL | [电商售后助手](../../../code/chapter08/README.md) |
-| 第 9 章 具身智能体 | [机器人小食铺](../../../code/chapter09/README.md) |
-| 第 10 章 Agent Infra | [Agent 工作台](../../../code/chapter10/README.md) |
+| 章节 | 完整项目与实验 | 核心实践内容 | 运行条件 |
+| --- | --- | --- | --- |
+| 第⁠ ⁠1⁠ ⁠章⁠ ⁠认⁠识⁠智⁠能⁠体 | [旅⁠行⁠助⁠手⁠起⁠步](../../../code/chapter01/README.md) | 从零实现旅行助手与持续运行的 Agent Loop | CPU + 模型 API |
+| 第⁠ ⁠2⁠ ⁠章⁠ ⁠工⁠具⁠与⁠执⁠行 | [工⁠具⁠与⁠插⁠件](../../../code/chapter02/README.md) | 搭建 Agent Harness，接入本地工具、MCP 与 Skills | CPU + 模型/搜索/地图 API |
+| 第⁠ ⁠3⁠ ⁠章⁠ ⁠理⁠解⁠上⁠下⁠文 | [上⁠下⁠文⁠管⁠理](../../../code/chapter03/README.md) | 实践多轮状态、输入预算、压缩回读与 KV/前缀缓存 | CPU + 模型 API（含本地缓存实验） |
+| 第⁠ ⁠4⁠ ⁠章⁠ ⁠知⁠识⁠与⁠记⁠忆 | [检⁠索⁠与⁠记⁠忆](../../../code/chapter04/README.md) | 结合 RAG 混合检索重排与跨会话偏好 Memory | CPU + 模型 API（含本地检索模型） |
+| 第⁠ ⁠5⁠ ⁠章⁠ ⁠智⁠能⁠体⁠记⁠忆 | [F⁠e⁠y⁠a⁠ ⁠个⁠人⁠助⁠手](../../../code/chapter05/README.md) | 时间版本记忆、原文回读与小模型记忆整理微调 | CPU + 模型 API（实验 5-5 需 GPU） |
+| 第⁠ ⁠6⁠ ⁠章⁠ ⁠多⁠智⁠能⁠体⁠协⁠作 | [咕⁠铛⁠的⁠厨⁠房](../../../code/chapter06/README.md) | 编排多角色协作流程，自动创作与剪辑短片 | CPU + 文本与图文视频 API |
+| 第⁠ ⁠7⁠ ⁠章⁠ ⁠自⁠进⁠化⁠智⁠能⁠体 | [灯⁠火⁠小⁠镇](../../../code/chapter07/README.md) | 可交互小镇环境下的经验沉淀与技能持续演化 | CPU + 模型 API |
+| 第⁠ ⁠8⁠ ⁠章⁠ ⁠A⁠g⁠e⁠n⁠t⁠i⁠c⁠ ⁠R⁠L | [电⁠商⁠售⁠后⁠助⁠手](../../../code/chapter08/README.md) | 计算器 GRPO 闭环、模拟退货环境与 GiGPO 策略训练 | Linux GPU（环境检查仅需 CPU） |
+| 第⁠ ⁠9⁠ ⁠章⁠ ⁠具⁠身⁠智⁠能⁠体 | [机⁠器⁠人⁠小⁠食⁠铺](../../../code/chapter09/README.md) | 仿真双臂机器人多视角感知、VLA 训练与闭环控制 | GPU 训练 + 本地仿真渲染环境 |
+| 第⁠ ⁠1⁠0⁠ ⁠章⁠ ⁠A⁠g⁠e⁠n⁠t⁠ ⁠I⁠n⁠f⁠r⁠a | [A⁠g⁠e⁠n⁠t⁠ ⁠工⁠作⁠台](../../../code/chapter10/README.md) | 浏览器可见沙盒电脑、断点恢复、并发调度与预算控制 | Docker 沙盒 + 模型 API |
 
 ## AutoDL 镜像
 
