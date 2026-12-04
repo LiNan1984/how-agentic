@@ -965,3 +965,11 @@ mark {
 .article img { height: auto; }
 @media (max-width: 560px) { .chapter-pagination { gap: 10px; } .chapter-pagination a { padding: 14px; font-size: 14px; } }
 @media print { .chapter-pagination { display: none; } }
+
+.article details { margin: 22px 0; padding: 14px 18px; border: 1px solid var(--line); border-radius: var(--radius); background: color-mix(in srgb, var(--accent) 4%, var(--paper)); }
+.article details > summary { cursor: pointer; color: var(--accent); font-family: var(--font-serif); font-size: 19px; line-height: 1.5; list-style: none; display: flex; align-items: center; gap: 8px; }
+.article details > summary::-webkit-details-marker { display: none; }
+.article details > summary::before { content: "▸"; font-size: 14px; color: var(--accent); }
+.article details[open] > summary { margin-bottom: 12px; padding-bottom: 10px; border-bottom: 1px solid var(--line); }
+.article details[open] > summary::before { content: "▾"; }
+.article details > .table-scroll:last-child { margin-bottom: 4px; }

@@ -36,29 +36,35 @@
 
 <strong>上篇建立共同基础，下篇提供独立的专题路线。</strong>上篇系统讲解与智能体有关的基础知识，并配套可动手操作的小实验，帮助读者在实践中理解系统设计与取舍。下篇围绕智能体记忆、多智能体协作、自进化智能体、Agentic RL、具身智能体与 Agent Infra 六个专题展开，结合完整主题项目与分阶段拆解实验，帮助读者在建立整体认识的基础上，按兴趣独立切入并深入实践。
 
-### 上篇：智能体基础
+<details open>
+<summary><strong>上篇：智能体基础（第 1–4 章 · 旅行助手递进实现）</strong></summary>
 
 前四章建议按顺序阅读，在同一个旅行助手代码上逐步增加工具组织、上下文管理、知识检索与记忆能力。
 
-| 章节 | 学习内容 |
-| --- | --- |
-| [第 1 章 认识智能体](docs/zh/part01/chapter01.md) | 理解模型、工具与反馈怎样组成行动循环 |
-| [第 2 章 工具与执行](docs/zh/part01/chapter02.md) | 组织工具，接入 MCP 与 Skills，处理执行结果 |
-| [第 3 章 理解上下文](docs/zh/part01/chapter03.md) | 为每次判断选择信息，管理多轮状态与输入预算 |
-| [第 4 章 知识与记忆](docs/zh/part01/chapter04.md) | 从资料取得依据，保存并更新用户确认的要求 |
+| 章节 | 核心内容 | 配套实践 |
+| --- | --- | --- |
+| [第 1 章 认识智能体](docs/zh/part01/chapter01.md) | 拆解模型、工具与反馈如何组成持续运行的行动循环 | [旅行助手起步](code/chapter01/README.md) |
+| [第 2 章 工具与执行](docs/zh/part01/chapter02.md) | 统一工具登记与版本校验，接入 MCP 外部服务与 Agent Skills | [工具与插件](code/chapter02/README.md) |
+| [第 3 章 理解上下文](docs/zh/part01/chapter03.md) | 设计多轮状态、输入预算、压缩回读，并剖析 KV 与前缀缓存复用 | [上下文管理](code/chapter03/README.md) |
+| [第 4 章 知识与记忆](docs/zh/part01/chapter04.md) | 结合混合检索重排与跨会话偏好记忆，让回答有据可查并持续生效 | [检索与记忆](code/chapter04/README.md) |
 
-### 下篇：专题设计与实践
+</details>
+
+<details open>
+<summary><strong>下篇：专题设计与实践（第 5–10 章 · 主题项目与拆解实验）</strong></summary>
 
 掌握共同基础后，可以按兴趣任选一章切入，结合主题项目与拆解实验观察各类设计的作用与边界。阅读与实践建议见[下篇导读](docs/zh/part02/introduction.md)。
 
-| 章节 | 项目与实践 |
-| --- | --- |
-| [第 5 章 智能体记忆](docs/zh/part02/chapter05.md) | Feya 个人助手 |
-| [第 6 章 多智能体协作](docs/zh/part02/chapter06.md) | 咕铛的厨房 |
-| [第 7 章 自进化智能体](docs/zh/part02/chapter07.md) | 灯火小镇 |
-| [第 8 章 Agentic RL](docs/zh/part02/chapter08.md) | 计算器与多步退货任务 |
-| [第 9 章 具身智能体](docs/zh/part02/chapter09.md) | 机器人小食铺 |
-| [第 10 章 Agent Infra](docs/zh/part02/chapter10.md) | Agent 工作台 |
+| 章节 | 核心内容 | 主题项目 |
+| --- | --- | --- |
+| [第 5 章 智能体记忆](docs/zh/part02/chapter05.md) | 打造具备长期记忆的 Personal Agent，实现时间版本管理、原文回读与小模型记忆整理微调 | [Feya 个人助手](code/chapter05/README.md) |
+| [第 6 章 多智能体协作](docs/zh/part02/chapter06.md) | 编排分镜、制作、审阅与声音成员，构建自动创作与剪辑短片的协作流程 | [咕铛的厨房](code/chapter06/README.md) |
+| [第 7 章 自进化智能体](docs/zh/part02/chapter07.md) | 实现可交互的智能体小镇小游戏，让智能体在与居民交互和筹备活动中沉淀经验并持续演化技能 | [灯火小镇](code/chapter07/README.md) |
+| [第 8 章 Agentic RL](docs/zh/part02/chapter08.md) | 从计算器 GRPO 闭环到模拟退货环境，用交互轨迹与 GiGPO 直接训练决策策略 | [计算器与退货任务](code/chapter08/README.md) |
+| [第 9 章 具身智能体](docs/zh/part02/chapter09.md) | 借助 VLA 驱动仿真双臂机器人完成套餐装盘，实践多视角感知、示范学习与闭环控制 | [机器人小食铺](code/chapter09/README.md) |
+| [第 10 章 Agent Infra](docs/zh/part02/chapter10.md) | 拆解浏览器可见的沙盒电脑，实现执行隔离、断点恢复、并发调度与预算控制 | [Agent 工作台](code/chapter10/README.md) |
+
+</details>
 
 ### 配套代码与实验
 
