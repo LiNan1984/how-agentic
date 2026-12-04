@@ -973,3 +973,4 @@ mark {
 .article details[open] > summary { margin-bottom: 12px; padding-bottom: 10px; border-bottom: 1px solid var(--line); }
 .article details[open] > summary::before { content: "▾"; }
 .article details > .table-scroll:last-child { margin-bottom: 4px; }
+.article a > img[src*="img.shields.io"] { vertical-align: middle; border-radius: 3px; }

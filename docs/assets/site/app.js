@@ -371,9 +371,17 @@ function markdownToHtml(markdown, slug = currentSlug, headingState = { index: 0 
 
 function inline(text) {
   const anchors = [];
+  const images = [];
   const withAnchorTokens = text.replace(/<a\s+[^>]*href=(["'])(.*?)\1[^>]*>(.*?)<\/a>/gi, (_, _quote, href, label) => {
     const token = `@@HA_ANCHOR_${anchors.length}@@`;
     anchors.push({ href, label });
+    return token;
+  }).replace(/<img\s+([^>]*?)\/?\s*>/gi, (raw) => {
+    const srcMatch = raw.match(/src=(["'])(.*?)\1/i);
+    if (!srcMatch) return raw;
+    const altMatch = raw.match(/alt=(["'])(.*?)\1/i);
+    const token = `@@HA_IMG_${images.length}@@`;
+    images.push({ src: srcMatch[2], alt: altMatch ? altMatch[2] : "" });
     return token;
   });
 
@@ -401,6 +409,13 @@ function inline(text) {
       .replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>")
       .replace(/\*([^*]+)\*/g, "<em>$1</em>")
   ).join("");
+
+  images.forEach((img, index) => {
+    value = value.replace(
+      `@@HA_IMG_${index}@@`,
+      `<img src="${rewritePath(img.src)}" alt="${escapeAttr(img.alt)}" />`,
+    );
+  });
 
   anchors.forEach((anchor, index) => {
     const href = rewritePath(anchor.href);
