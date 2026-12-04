@@ -14,7 +14,7 @@
 
 > <em>很多小伙伴在看完 Datawhale 开源项目：[Hello-Agents 从零开始构建智能体](https://github.com/datawhalechina/hello-agents) 后，感觉意犹未尽，想要深入了解智能体为什么能够行动，以及有哪些值得继续探索的研究方向。how-agentic 希望帮助大家对智能体的理解更进一步。</em>
 
-&emsp;&emsp;如果说 2025 年是“Agent 元年”，那么 2026 年无疑已经迸发出更多与智能体相关的应用。此前，我们在 [Hello-Agents](https://github.com/datawhalechina/hello-agents) 中系统讲解了智能体知识，但其正文仅收录至 2025 年 10 月，有必要将 2026 年的主要知识点补充整理进来。2026 年 5 月发布的 Agent Learning Hub 则用最简洁的方式列出了一条学习路线并推荐了许多优秀开源项目，但本身不展开具体知识点的讲解。
+&emsp;&emsp;如果说 2025 年是“Agent 元年”，那么 2026 年无疑已经迸发出更多与智能体相关的应用。此前，[Hello-Agents](https://github.com/datawhalechina/hello-agents) 系统梳理了 2025 年底前的智能体核心知识，2026 年 5 月发布的 Agent Learning Hub 则整理了一份精炼的学习路线与开源项目索引。顺着这条脉络，我们希望把 2026 年的新知识点与代表性应用继续补齐并讲透。
 
 &emsp;&emsp;在当下，借助 AI 工具学习已经是最便捷、高效的途径。既然如此，现在再写一本教程的意义在哪里？我们更愿意把 <strong>how-agentic：《从零开始设计智能体》</strong> 称为一本<strong>学习手册</strong>：用最简洁的语言梳理清晰的学习路线，保持较强的可操作性，并在下篇拆解几个当下热门的智能体应用的制作方法与核心知识点。学习过程中，我们也<strong>强烈建议大家配合 AI 工具边学边做</strong>。
 
