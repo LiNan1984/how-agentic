@@ -51,12 +51,12 @@
 
 | 章节 | 核心内容 | 主题项目 |
 | --- | --- | --- |
-| [第⁠ ⁠5⁠ ⁠章⁠ ⁠智⁠能⁠体⁠记⁠忆](docs/zh/part02/chapter05.md) | 打造具备长期记忆的 Personal Agent，实现时间版本管理、原文回读与小模型记忆整理微调 | [Feya 个人助手](code/chapter05/README.md) |
-| [第⁠ ⁠6⁠ ⁠章⁠ ⁠多⁠智⁠能⁠体⁠协⁠作](docs/zh/part02/chapter06.md) | 编排分镜、制作、审阅与声音成员，构建自动创作与剪辑短片的协作流程 | [咕铛的厨房](code/chapter06/README.md) |
-| [第⁠ ⁠7⁠ ⁠章⁠ ⁠自⁠进⁠化⁠智⁠能⁠体](docs/zh/part02/chapter07.md) | 实现可交互的智能体小镇小游戏，让智能体在与居民交互和筹备活动中沉淀经验并持续演化技能 | [灯火小镇](code/chapter07/README.md) |
-| [第⁠ ⁠8⁠ ⁠章⁠ ⁠A⁠g⁠e⁠n⁠t⁠i⁠c⁠ ⁠R⁠L](docs/zh/part02/chapter08.md) | 从计算器 GRPO 闭环到模拟退货环境，用交互轨迹与 GiGPO 直接训练决策策略 | [电商售后助手](code/chapter08/README.md) |
-| [第⁠ ⁠9⁠ ⁠章⁠ ⁠具⁠身⁠智⁠能⁠体](docs/zh/part02/chapter09.md) | 借助 VLA 驱动仿真双臂机器人完成套餐装盘，实践多视角感知、示范学习与闭环控制 | [机器人小食铺](code/chapter09/README.md) |
-| [第⁠ ⁠1⁠0⁠ ⁠章⁠ ⁠A⁠g⁠e⁠n⁠t⁠ ⁠I⁠n⁠f⁠r⁠a](docs/zh/part02/chapter10.md) | 拆解浏览器可见的沙盒电脑，实现执行隔离、断点恢复、并发调度与预算控制 | [Agent 工作台](code/chapter10/README.md) |
+| [第⁠ ⁠5⁠ ⁠章⁠ ⁠智⁠能⁠体⁠记⁠忆](docs/zh/part02/chapter05.md) | 打造具备长期记忆的 Personal Agent，实现时间版本管理、原文回读与小模型记忆整理微调 | [F⁠e⁠y⁠a⁠ ⁠个⁠人⁠助⁠手](code/chapter05/README.md) |
+| [第⁠ ⁠6⁠ ⁠章⁠ ⁠多⁠智⁠能⁠体⁠协⁠作](docs/zh/part02/chapter06.md) | 编排分镜、制作、审阅与声音成员，构建自动创作与剪辑短片的协作流程 | [咕⁠铛⁠的⁠厨⁠房](code/chapter06/README.md) |
+| [第⁠ ⁠7⁠ ⁠章⁠ ⁠自⁠进⁠化⁠智⁠能⁠体](docs/zh/part02/chapter07.md) | 实现可交互的智能体小镇小游戏，让智能体在与居民交互和筹备活动中沉淀经验并持续演化技能 | [灯⁠火⁠小⁠镇](code/chapter07/README.md) |
+| [第⁠ ⁠8⁠ ⁠章⁠ ⁠A⁠g⁠e⁠n⁠t⁠i⁠c⁠ ⁠R⁠L](docs/zh/part02/chapter08.md) | 从计算器 GRPO 闭环到模拟退货环境，用交互轨迹与 GiGPO 直接训练决策策略 | [电⁠商⁠售⁠后⁠助⁠手](code/chapter08/README.md) |
+| [第⁠ ⁠9⁠ ⁠章⁠ ⁠具⁠身⁠智⁠能⁠体](docs/zh/part02/chapter09.md) | 借助 VLA 驱动仿真双臂机器人完成套餐装盘，实践多视角感知、示范学习与闭环控制 | [机⁠器⁠人⁠小⁠食⁠铺](code/chapter09/README.md) |
+| [第⁠ ⁠1⁠0⁠ ⁠章⁠ ⁠A⁠g⁠e⁠n⁠t⁠ ⁠I⁠n⁠f⁠r⁠a](docs/zh/part02/chapter10.md) | 拆解浏览器可见的沙盒电脑，实现执行隔离、断点恢复、并发调度与预算控制 | [A⁠g⁠e⁠n⁠t⁠ ⁠工⁠作⁠台](code/chapter10/README.md) |
 
 </details>
 
