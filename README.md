@@ -22,7 +22,7 @@
 
 ## 📚 快速开始
 
-> **项目维护者**：[陈思州](https://github.com/jjyaoao) (Datawhale 成员) <a href="https://www.xiaohongshu.com/user/profile/67b9cc34000000000e013517" target="_blank"><img alt="Static Badge" src="https://img.shields.io/badge/Rednote-小红书-e93c49"></a>
+> **项目维护者**：[陈思州](https://github.com/jjyaoao) (Datawhale 成员) <a href="https://www.xiaohongshu.com/user/profile/67b9cc34000000000e013517" target="_blank"><img alt="小红书" align="absmiddle" src="https://img.shields.io/badge/RedNote-FF2442?style=flat&logo=xiaohongshu&logoColor=white"></a>
 
 可直接前往[在线阅读](https://datawhalechina.github.io/how-agentic/)浏览全书，也可以下载仓库后按[本地阅读说明](tools/README.md)启动阅读网站。
 
