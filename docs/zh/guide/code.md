@@ -45,7 +45,7 @@ how-agentic/
 | 第 5 章 智能体记忆 | [Feya 个人助手](../../../code/chapter05/README.md) |
 | 第 6 章 多智能体协作 | [咕铛的厨房](../../../code/chapter06/README.md) |
 | 第 7 章 自进化智能体 | [灯火小镇](../../../code/chapter07/README.md) |
-| 第 8 章 Agentic RL | [计算器与退货任务](../../../code/chapter08/README.md) |
+| 第 8 章 Agentic RL | [电商售后助手](../../../code/chapter08/README.md) |
 | 第 9 章 具身智能体 | [机器人小食铺](../../../code/chapter09/README.md) |
 | 第 10 章 Agent Infra | [Agent 工作台](../../../code/chapter10/README.md) |
 

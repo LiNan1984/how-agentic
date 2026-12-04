@@ -37,10 +37,10 @@
 
 | 章节 | 核心内容 | 配套实践 |
 | --- | --- | --- |
-| [第 1 章 认识智能体](docs/zh/part01/chapter01.md) | 拆解模型、工具与反馈如何组成持续运行的 Agent Loop | [旅行助手起步](code/chapter01/README.md) |
-| [第 2 章 工具与执行](docs/zh/part01/chapter02.md) | 设计 Agent Harness 并完成工具、MCP 与 Skills 等基建接入 | [工具与插件](code/chapter02/README.md) |
-| [第 3 章 理解上下文](docs/zh/part01/chapter03.md) | 实现多轮任务上下文管理，并剖析 KV 与前缀缓存复用 | [上下文管理](code/chapter03/README.md) |
-| [第 4 章 知识与记忆](docs/zh/part01/chapter04.md) | 结合 RAG 混合检索与跨会话偏好 Memory，让回答有据可查 | [检索与记忆](code/chapter04/README.md) |
+| [第⁠ ⁠1⁠ ⁠章⁠ ⁠认⁠识⁠智⁠能⁠体](docs/zh/part01/chapter01.md) | 拆解模型、工具与反馈如何组成持续运行的 Agent Loop，从零实现旅行助手并区分工作流与智能体 | [旅⁠行⁠助⁠手⁠起⁠步](code/chapter01/README.md) |
+| [第⁠ ⁠2⁠ ⁠章⁠ ⁠工⁠具⁠与⁠执⁠行](docs/zh/part01/chapter02.md) | 设计 Agent Harness 与容错恢复，完成本地工具、MCP 与 Skills 等基建接入并按需加载 | [工⁠具⁠与⁠插⁠件](code/chapter02/README.md) |
+| [第⁠ ⁠3⁠ ⁠章⁠ ⁠理⁠解⁠上⁠下⁠文](docs/zh/part01/chapter03.md) | 实现多轮任务状态、输入预算与压缩回读等上下文管理，并剖析 KV 与前缀缓存复用机制 | [上⁠下⁠文⁠管⁠理](code/chapter03/README.md) |
+| [第⁠ ⁠4⁠ ⁠章⁠ ⁠知⁠识⁠与⁠记⁠忆](docs/zh/part01/chapter04.md) | 结合 RAG 混合检索重排与跨会话偏好 Memory，兼顾依据溯源与偏好更新，让回答有据可查 | [检⁠索⁠与⁠记⁠忆](code/chapter04/README.md) |
 
 </details>
 
@@ -54,7 +54,7 @@
 | [第⁠ ⁠5⁠ ⁠章⁠ ⁠智⁠能⁠体⁠记⁠忆](docs/zh/part02/chapter05.md) | 打造具备长期记忆的 Personal Agent，实现时间版本管理、原文回读与小模型记忆整理微调 | [Feya 个人助手](code/chapter05/README.md) |
 | [第⁠ ⁠6⁠ ⁠章⁠ ⁠多⁠智⁠能⁠体⁠协⁠作](docs/zh/part02/chapter06.md) | 编排分镜、制作、审阅与声音成员，构建自动创作与剪辑短片的协作流程 | [咕铛的厨房](code/chapter06/README.md) |
 | [第⁠ ⁠7⁠ ⁠章⁠ ⁠自⁠进⁠化⁠智⁠能⁠体](docs/zh/part02/chapter07.md) | 实现可交互的智能体小镇小游戏，让智能体在与居民交互和筹备活动中沉淀经验并持续演化技能 | [灯火小镇](code/chapter07/README.md) |
-| [第⁠ ⁠8⁠ ⁠章⁠ ⁠A⁠g⁠e⁠n⁠t⁠i⁠c⁠ ⁠R⁠L](docs/zh/part02/chapter08.md) | 从计算器 GRPO 闭环到模拟退货环境，用交互轨迹与 GiGPO 直接训练决策策略 | [计算器与退货任务](code/chapter08/README.md) |
+| [第⁠ ⁠8⁠ ⁠章⁠ ⁠A⁠g⁠e⁠n⁠t⁠i⁠c⁠ ⁠R⁠L](docs/zh/part02/chapter08.md) | 从计算器 GRPO 闭环到模拟退货环境，用交互轨迹与 GiGPO 直接训练决策策略 | [电商售后助手](code/chapter08/README.md) |
 | [第⁠ ⁠9⁠ ⁠章⁠ ⁠具⁠身⁠智⁠能⁠体](docs/zh/part02/chapter09.md) | 借助 VLA 驱动仿真双臂机器人完成套餐装盘，实践多视角感知、示范学习与闭环控制 | [机器人小食铺](code/chapter09/README.md) |
 | [第⁠ ⁠1⁠0⁠ ⁠章⁠ ⁠A⁠g⁠e⁠n⁠t⁠ ⁠I⁠n⁠f⁠r⁠a](docs/zh/part02/chapter10.md) | 拆解浏览器可见的沙盒电脑，实现执行隔离、断点恢复、并发调度与预算控制 | [Agent 工作台](code/chapter10/README.md) |
 
