@@ -53,7 +53,7 @@
 <details open>
 <summary><strong>下篇：专题设计与实践（第 5–10 章 · 主题项目与拆解实验）</strong></summary>
 
-掌握共同基础后，可以按兴趣任选一章切入，结合主题项目与拆解实验观察各类设计的作用与边界。阅读与实践建议见[下篇导读](docs/zh/part02/introduction.md)。
+掌握共同基础后，可以按兴趣任选一章切入。阅读与实践建议见[下篇导读](docs/zh/part02/introduction.md)。
 
 | 章节 | 核心内容 | 主题项目 |
 | --- | --- | --- |
