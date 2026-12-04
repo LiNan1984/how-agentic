@@ -1,4 +1,4 @@
-name: Publish book
+name: Project CI & Deploy
 on:
   push:
     branches: [main]

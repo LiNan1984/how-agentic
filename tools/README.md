@@ -33,7 +33,7 @@ python tools/build_site.py
 
 1. 在仓库的 `Settings → Pages` 中，将发布来源设为 **GitHub Actions**。私有仓库能否使用 Pages 取决于账号方案，见 [GitHub 官方说明](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages)。
 2. 在 `Settings → Secrets and variables → Actions → Variables` 中添加仓库变量 `ENABLE_GITHUB_PAGES`，值设为 `true`。之后每次触发该工作流都会在构建通过后发布。删除该变量即可恢复只构建模式。
-3. 若只需手动发布一次，可在 `Actions → Publish book → Run workflow` 中勾选“发布到已启用的 GitHub Pages”，无需设置上述变量。Pages 仍须提前启用。
+3. 若只需手动发布一次，可在 `Actions → Project CI & Deploy → Run workflow` 中勾选“发布到已启用的 GitHub Pages”，无需设置上述变量。Pages 仍须提前启用。
 
 发布任务单独取得 `pages: write` 与 `id-token: write` 权限，检查和构建任务只需读取仓库。开启发布后，Pages 配置或部署失败会正常报错，不会被当作构建成功而忽略。网站根地址默认进入中文项目介绍，英文目录暂不发布。
 
