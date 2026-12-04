@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>机器人小食铺</title><link rel="stylesheet" href="/style.css"></head>
+<body>
+<header>
+  <a class="brand" href="/" aria-label="机器人小食铺首页"><span class="mark" aria-hidden="true">◒</span><span>小食铺<small>ROBOT SERVING CLUB</small></span></a>
+  <div class="head-right"><span class="local"><i></i>本地 · 物理仿真</span><button id="fullscreen" class="icon" aria-label="切换全屏" title="全屏">⛶</button><button id="help" class="icon" aria-label="使用说明" title="使用说明">?</button></div>
+</header>
+<main>
+  <section class="intro"><div><p class="eyebrow">ROBOTICS / 机器人小食铺</p><h1>让看见，变成行动。</h1></div><div class="order"><span class="ticket">01</span><div><strong>汉堡 + 薯条</strong><span>把两份食物放进托盘</span></div><span class="order-icon" aria-hidden="true">◒</span></div></section>
+  <section class="stage" aria-label="机器人工作台">
+    <div class="stage-top"><span class="view-title"><i></i><b id="viewTitle">小食铺 · 全景</b></span><button id="viewButton" class="quiet">机器人看到什么 <span>↗</span></button></div>
+    <div class="screen"><img id="scene" alt="双臂机器人和装有食物的工作台" hidden><div id="loading" class="loading"><span class="loader"></span><p>正在摆好工作台…</p></div><div class="scene-label" id="sceneLabel"><i></i> LIVE · 物理仿真</div><div class="scene-caption" aria-hidden="true">SERVING LAB<span>双臂协作 / 一份套餐</span></div><div class="camera-switch" id="cameraSwitch" hidden><button data-camera="cam_high" class="selected">桌面</button><button data-camera="cam_left_wrist">左手</button><button data-camera="cam_right_wrist">右手</button></div></div>
+    <div class="stage-bottom"><div class="state"><span id="stateDot" class="state-dot"></span><div><strong id="stateTitle">工作台准备中</strong><p id="stateHint">模型根据实时画面生成动作。</p></div></div><div class="actions"><div class="layout-picker"><button id="reset" class="secondary" aria-haspopup="menu" aria-expanded="false" disabled>重新摆放</button><div id="layoutMenu" class="layout-menu" role="menu" hidden><button id="retryLayout" role="menuitem">再试当前摆放</button><button id="nextLayout" role="menuitem">换一种摆放 ↗</button></div></div><button id="stop" class="secondary danger" hidden>结束</button><button id="primary" class="primary" disabled>开始装盘 <span>↗</span></button></div></div>
+  </section>
+  <section class="under"><div class="cycle" aria-label="当前运行环节"><span data-phase="observing">01 观察</span><b>→</b><span data-phase="thinking">02 预测</span><b>→</b><span data-phase="moving">03 执行</span><b>↻</b><span data-phase="checking">04 检查</span></div><button id="detailsButton" class="quiet" aria-expanded="false">看看这次执行 <span>＋</span></button></section>
+  <section id="details" class="details" hidden><div><span>动作模型</span><strong id="model">SmolVLA</strong></div><div><span>观察并决策</span><strong id="calls">0 次</strong></div><div><span>已执行动作</span><strong id="steps">0 步</strong></div><div><span>交付检查</span><strong id="check">尚未开始</strong></div><p><span id="layoutLabel">场景 0</span> · 检查食物位置、夹爪松开和物体稳定状态。一次运行只反映当前场景的结果。</p></section>
+  <div id="notice" role="status" aria-live="polite" hidden></div>
+</main>
+<dialog id="guide"><button id="closeGuide" class="icon close" aria-label="关闭说明">×</button><span class="eyebrow">第一份订单</span><h2>让机器人来装盘。</h2><p>点击“开始装盘”，观察它怎样根据画面控制双臂。你可以随时暂停，也可以切换到机器人自己的相机。</p><div class="guide-flow"><span>看当前画面</span><b>→</b><span>执行一段动作</span><b>→</b><span>检查变化</span></div><p class="note">“重新摆放”可以重试当前场景，也可以换一种食物摆放。这里运行的是物理仿真，不需要实体机械臂。</p><button id="gotIt" class="primary">进入小食铺 <span>↗</span></button></dialog>
+<script src="/app.js"></script>
+</body></html>

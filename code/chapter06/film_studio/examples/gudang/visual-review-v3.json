@@ -1,0 +1,73 @@
+{
+  "created_utc": "2026-11-08T14:35:11.142856+00:00",
+  "reviewer_role": "协调导演的独立抽帧审阅",
+  "review_type": "sampled_visual_review",
+  "reviewed_cut": "gudang-story-v3.mp4",
+  "cut_duration_seconds_reported_by_assembly": 17,
+  "sources": [
+    {
+      "path": "s02-pour-contact-v2.jpg",
+      "sha256": "4f5be06b2320dd1d49c98534c968927e820136ceb27b2bd669b835bc0ebae0f7"
+    },
+    {
+      "path": "story-reveal-boundary-v3.jpg",
+      "sha256": "3e39c605aefb6cceebaf4f074c4fa698e9d35a2edbc45e1fc42ba6ade6ecf718"
+    },
+    {
+      "path": "s04-cup-contact-v2.jpg",
+      "sha256": "1934b52e33579ff5003c38791862503dc32c2d8e1fdb1d3449aeb0ce1c01ed12"
+    }
+  ],
+  "viewing_scope": {
+    "s02": "2fps接触表，10张，约0至4.5秒，左到右上到下",
+    "s04": "先前已用view_image审阅2fps接触表，14张，约0至6.5秒",
+    "boundary": "本次查看第三镜末帧与第四镜首帧的并排图",
+    "full_speed_video_watched": false,
+    "audio_listened": false,
+    "all_intermediate_frames_checked": false
+  },
+  "findings": [
+    {
+      "id": "visible_pour",
+      "status": "observed_in_samples",
+      "observation": "首张约0秒水壶已倾斜，未见清晰连续水柱；约0.5秒开始可见水流，约0.5至3秒的抽帧持续向画面下边缘流出。约3.5秒水流已消失，4至4.5秒水壶明显回正，周围仍有蒸汽。",
+      "timing_limit": "开始与停止只能定位于相邻0.5秒采样之间，不能据此声称精确发生时间。",
+      "limit": "盛水容器与落水点始终在画外，只能确认倒水动作，不能直接确认水确实进入了纸杯、流量合适或泡面已冲泡成功。"
+    },
+    {
+      "id": "paper_cup",
+      "status": "previous_visual_defect_corrected_in_samples",
+      "observation": "第四镜约1.5秒出现奶白杯壁，约2秒纸杯完整露出。杯壁光滑不透明，下部略窄，上缘有卷边；黄色面条局限于杯口内部顶部，未再出现上一版杯外被面条纹理包裹的问题。",
+      "limit": "这确认了抽帧中的外观改善，不代表所有帧或实体物理关系都已完整检查。"
+    },
+    {
+      "id": "grip_and_cloche",
+      "status": "observed_in_samples",
+      "observation": "近侧翼持续接触侧环，侧环随罩体一起抬起；罩顶球钮与罩缘未见明显分裂或拉伸。约2秒以后罩保持悬在空中，另一翼叉腰，杯盘在抽帧中保持原位，未见罩重新落盘遮住杯。"
+    },
+    {
+      "id": "s03_s04_boundary",
+      "status": "no_obvious_pose_reset_in_boundary_pair",
+      "observation": "并排边界图中，两侧均为同一正面构图，餐罩完整关闭，近侧翼握侧环，另一翼叉腰；帽子、围裙、背景搁板和盘位接近。未见上一镜已抬罩、下一镜突然关回的明显状态倒退。",
+      "limit": "边界两张静帧不能替代全速观看，细微运动速度跳变仍可能存在。"
+    },
+    {
+      "id": "performance",
+      "status": "limited",
+      "observation": "第四镜后段主要是持罩并叉腰的静态停顿。抽帧中明显挺胸或抬下巴的变化较弱，不能声称得意表演或喜剧效果已充分成立。"
+    }
+  ],
+  "editorial_disclosures": {
+    "s01_s02": "视线切近景并省略拿壶，不将旧第一镜描述成拍到了伸手拿壶。",
+    "s02_s03": "允许倒水后通过时间省略直接切到已盖罩构图；没有新增盖罩镜头，不声称实际展示了盖罩过程。",
+    "s03": "复用前1.5秒并反放得到3秒，往返剪辑已在计划中记录。"
+  },
+  "decision": {
+    "may_proceed_to_review_with_user": true,
+    "additional_paid_generation_requested": false,
+    "artistic_success_claimed": false,
+    "publication_accepted": false,
+    "final_acceptance": false,
+    "reason": "倒水、普通纸杯外观和关闭姿态接点在可见样本中得到支持；下一步应观看完整剪辑与试听，判断节奏和表现力。"
+  }
+}

@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>how-agentic：智能体学习手册</title>
+    <meta
+      name="description"
+      content="how-agentic：智能体学习手册。上篇：智能体基础；下篇：专题设计与实践。"
+    />
+    <link rel="icon" type="image/png" sizes="32x32" href="../assets/site/how-agentic-favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="../assets/site/how-agentic-favicon-192.png" />
+    <link rel="stylesheet" href="../assets/site/styles.css?v=release-1" />
+    <script>
+      window.MathJax = {
+        tex: {
+          inlineMath: [["\\(", "\\)"]],
+          displayMath: [["\\[", "\\]"]],
+        },
+        options: {
+          skipHtmlTags: ["script", "noscript", "style", "textarea", "pre", "code"],
+        },
+      };
+    </script>
+    <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+  </head>
+  <body>
+    <div class="progress" id="read-progress"></div>
+
+    <header class="site-header">
+      <a class="brand" href="#project" aria-label="How-Agentic 首页">
+        <img src="../assets/site/how-agentic-logo.png" width="34" height="34" alt="" />
+        <span>how-agentic</span>
+      </a>
+      <div class="header-actions">
+        <label class="search">
+          <span class="search-icon" aria-hidden="true"></span>
+          <input
+            id="search-input"
+            aria-controls="search-results"
+            aria-expanded="false"
+            type="search"
+            placeholder="搜索全书关键词"
+            autocomplete="off"
+            aria-label="搜索全书关键词"
+          />
+          <button class="search-clear" id="search-clear" type="button" aria-label="清空搜索">×</button>
+          <div class="search-results" id="search-results" role="region" aria-label="全书搜索结果"></div>
+        </label>
+        <button class="icon-button" id="theme-toggle" type="button" aria-label="切换深浅色">
+          <span id="theme-icon">◐</span>
+        </button>
+        <button class="icon-button menu-button" id="menu-toggle" type="button" aria-label="打开目录">
+          <span>☰</span>
+        </button>
+      </div>
+    </header>
+
+    <main class="shell">
+      <section class="reader">
+        <section class="hero">
+          <div class="hero-copy">
+            <h1>how-agentic</h1>
+            <p class="hero-lead">从会回答，到会行动。</p>
+            <p>
+              智能体学习手册。从基本概念出发，理解上下文、记忆、工具和运行系统如何共同支持行动，再沿独立专题开展系统设计与实验实践。
+            </p>
+          </div>
+          <img class="hero-image" src="../assets/site/How-Agentic.png" alt="How-Agentic 封面图" />
+        </section>
+        <article class="article" id="article" tabindex="-1" aria-live="polite">
+          <div class="loading">正在载入文档...</div>
+        </article>
+        <nav id="chapter-pagination" class="chapter-pagination" aria-label="前后篇导航"></nav>
+      </section>
+
+      <aside class="sidebar" id="sidebar">
+        <div class="sidebar-head">
+          <span>阅读目录</span>
+          <button class="icon-button close-menu" id="menu-close" type="button" aria-label="关闭目录">×</button>
+        </div>
+        <nav class="chapter-nav" id="chapter-nav" aria-label="章节">
+<!-- CHAPTER_NAV -->
+</nav>
+      </aside>
+    </main>
+
+    <div class="overlay" id="overlay"></div>
+    <script src="../assets/site/chapters.js"></script>
+    <script src="../assets/site/app.js?v=release-1"></script>
+  </body>
+</html>

@@ -1,0 +1,15 @@
+{
+  "repo": "microsoft/agent-lightning",
+  "commit": "d381995396274039f2bb1cbe5ff42ac8067f4e47",
+  "url": "https://codeload.github.com/microsoft/agent-lightning/zip/d381995396274039f2bb1cbe5ff42ac8067f4e47",
+  "archive_bytes": 1464192,
+  "archive_sha256": "d55831f62322b36321a748c25ab5909d12e542353e51e5c6d67104dd28b370f7",
+  "directory": "upstream/agent-lightning",
+  "license": {
+    "key": "mit",
+    "name": "MIT License",
+    "spdx_id": "MIT",
+    "url": "https://api.github.com/licenses/mit",
+    "node_id": "MDc6TGljZW5zZTEz"
+  }
+}

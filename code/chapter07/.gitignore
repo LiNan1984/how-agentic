@@ -1,0 +1,13 @@
+# Local configuration and generated work
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+.venv*/
+.pytest_cache/
+upstream/
+results/my-*/
+.DS_Store
+offline/
+setup.lock

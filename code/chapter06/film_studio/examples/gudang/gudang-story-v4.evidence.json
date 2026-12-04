@@ -1,0 +1,339 @@
+{
+  "kind": "plan_driven_electronic_score",
+  "status": "complete",
+  "commands": [
+    {
+      "argv": [
+        "D:\\AgentLab\\film-studio-20261108\\.venv\\Lib\\site-packages\\imageio_ffmpeg\\binaries\\ffmpeg-win-x86_64-v9.0.2.exe",
+        "-hide_banner",
+        "-nostdin",
+        "-v",
+        "info",
+        "-xerror",
+        "-i",
+        "D:\\tmp\\1013autodl准备包\\1015续传\\07\\智能体学习手册\\code\\chapter06\\film_studio\\examples\\gudang\\gudang-edit-v3.mp4",
+        "-map",
+        "0:v:0",
+        "-an",
+        "-fps_mode",
+        "passthrough",
+        "-f",
+        "null",
+        "-",
+        "-progress",
+        "pipe:1",
+        "-nostats"
+      ],
+      "started_utc": "2026-11-08T14:53:12.150989+00:00",
+      "returncode": 0,
+      "finished_utc": "2026-11-08T14:53:12.296404+00:00"
+    },
+    {
+      "argv": [
+        "D:\\AgentLab\\film-studio-20261108\\.venv\\Lib\\site-packages\\imageio_ffmpeg\\binaries\\ffmpeg-win-x86_64-v9.0.2.exe",
+        "-hide_banner",
+        "-nostdin",
+        "-v",
+        "error",
+        "-i",
+        "D:\\tmp\\1013autodl准备包\\1015续传\\07\\智能体学习手册\\code\\chapter06\\film_studio\\examples\\gudang\\gudang-edit-v3.mp4",
+        "-i",
+        "D:\\tmp\\1013autodl准备包\\1015续传\\07\\智能体学习手册\\code\\chapter06\\film_studio\\examples\\gudang\\gudang-story-v4.wav",
+        "-map",
+        "0:v:0",
+        "-map",
+        "1:a:0",
+        "-c:v",
+        "copy",
+        "-c:a",
+        "aac",
+        "-b:a",
+        "192k",
+        "-t",
+        "17.0",
+        "-movflags",
+        "+faststart",
+        "D:\\tmp\\1013autodl准备包\\1015续传\\07\\智能体学习手册\\code\\chapter06\\film_studio\\examples\\gudang\\gudang-story-v4.mp4"
+      ],
+      "started_utc": "2026-11-08T14:53:12.755775+00:00",
+      "returncode": 0,
+      "finished_utc": "2026-11-08T14:53:12.946582+00:00"
+    },
+    {
+      "argv": [
+        "D:\\AgentLab\\film-studio-20261108\\.venv\\Lib\\site-packages\\imageio_ffmpeg\\binaries\\ffmpeg-win-x86_64-v9.0.2.exe",
+        "-hide_banner",
+        "-nostdin",
+        "-v",
+        "info",
+        "-xerror",
+        "-i",
+        "D:\\tmp\\1013autodl准备包\\1015续传\\07\\智能体学习手册\\code\\chapter06\\film_studio\\examples\\gudang\\gudang-story-v4.mp4",
+        "-map",
+        "0:v:0",
+        "-an",
+        "-fps_mode",
+        "passthrough",
+        "-f",
+        "null",
+        "-",
+        "-progress",
+        "pipe:1",
+        "-nostats"
+      ],
+      "started_utc": "2026-11-08T14:53:12.946582+00:00",
+      "returncode": 0,
+      "finished_utc": "2026-11-08T14:53:13.093276+00:00"
+    },
+    {
+      "argv": [
+        "D:\\AgentLab\\film-studio-20261108\\.venv\\Lib\\site-packages\\imageio_ffmpeg\\binaries\\ffmpeg-win-x86_64-v9.0.2.exe",
+        "-hide_banner",
+        "-nostdin",
+        "-v",
+        "info",
+        "-xerror",
+        "-i",
+        "D:\\tmp\\1013autodl准备包\\1015续传\\07\\智能体学习手册\\code\\chapter06\\film_studio\\examples\\gudang\\gudang-story-v4.mp4",
+        "-map",
+        "0:a:0",
+        "-vn",
+        "-af",
+        "volumedetect",
+        "-f",
+        "null",
+        "-"
+      ],
+      "started_utc": "2026-11-08T14:53:13.093276+00:00",
+      "returncode": 0,
+      "finished_utc": "2026-11-08T14:53:13.135173+00:00"
+    },
+    {
+      "argv": [
+        "D:\\AgentLab\\film-studio-20261108\\.venv\\Lib\\site-packages\\imageio_ffmpeg\\binaries\\ffmpeg-win-x86_64-v9.0.2.exe",
+        "-hide_banner",
+        "-nostdin",
+        "-v",
+        "error",
+        "-xerror",
+        "-i",
+        "D:\\tmp\\1013autodl准备包\\1015续传\\07\\智能体学习手册\\code\\chapter06\\film_studio\\examples\\gudang\\gudang-edit-v3.mp4",
+        "-map",
+        "0:v:0",
+        "-an",
+        "-fps_mode",
+        "passthrough",
+        "-f",
+        "framemd5",
+        "-"
+      ],
+      "started_utc": "2026-11-08T14:53:13.135173+00:00",
+      "returncode": 0,
+      "finished_utc": "2026-11-08T14:53:13.806104+00:00"
+    },
+    {
+      "argv": [
+        "D:\\AgentLab\\film-studio-20261108\\.venv\\Lib\\site-packages\\imageio_ffmpeg\\binaries\\ffmpeg-win-x86_64-v9.0.2.exe",
+        "-hide_banner",
+        "-nostdin",
+        "-v",
+        "error",
+        "-xerror",
+        "-i",
+        "D:\\tmp\\1013autodl准备包\\1015续传\\07\\智能体学习手册\\code\\chapter06\\film_studio\\examples\\gudang\\gudang-story-v4.mp4",
+        "-map",
+        "0:v:0",
+        "-an",
+        "-fps_mode",
+        "passthrough",
+        "-f",
+        "framemd5",
+        "-"
+      ],
+      "started_utc": "2026-11-08T14:53:13.807279+00:00",
+      "returncode": 0,
+      "finished_utc": "2026-11-08T14:53:14.476955+00:00"
+    }
+  ],
+  "started_utc": "2026-11-08T14:53:12.117713+00:00",
+  "paid_api_calls": 0,
+  "external_samples": [],
+  "human_laughter": false,
+  "human_applause": false,
+  "original_audio_used": false,
+  "audio_listened": false,
+  "plan_sha256": "57687324884e8ac998e4259c3b56aeda2332286fc479f85ad10d99d03bf55f6f",
+  "video_sha256": "e96cc44369062030208476f44bbe006a06a96f76a2e8f7105bd8e1fbbf5e79ed",
+  "synthesis_script_sha256": "39c7f79a49406e66cfd67298250945364c00eee389ea4b0e91bc117e66d76bae",
+  "sound_sources": "original procedural synthesis only; no recordings or downloaded samples",
+  "cues": [
+    {
+      "kind": "low_drum",
+      "shot_id": "s01",
+      "offset_seconds": 0.3,
+      "start_seconds": 0.3,
+      "duration_seconds": 0.42,
+      "frequency_hz": 76.0,
+      "amplitude": 0.23
+    },
+    {
+      "kind": "low_drum",
+      "shot_id": "s02",
+      "offset_seconds": 0.4,
+      "start_seconds": 2.4,
+      "duration_seconds": 0.42,
+      "frequency_hz": 76.0,
+      "amplitude": 0.16
+    },
+    {
+      "kind": "low_drum",
+      "shot_id": "s03",
+      "offset_seconds": 0.3,
+      "start_seconds": 7.3,
+      "duration_seconds": 0.42,
+      "frequency_hz": 76.0,
+      "amplitude": 0.19
+    },
+    {
+      "kind": "rising_note",
+      "shot_id": "s03",
+      "offset_seconds": 1.9,
+      "start_seconds": 8.9,
+      "duration_seconds": 0.48,
+      "frequency_hz": 247.0,
+      "amplitude": 0.14
+    },
+    {
+      "kind": "rising_note",
+      "shot_id": "s04",
+      "offset_seconds": 0.5,
+      "start_seconds": 10.5,
+      "duration_seconds": 0.48,
+      "frequency_hz": 294.0,
+      "amplitude": 0.14
+    },
+    {
+      "kind": "rising_note",
+      "shot_id": "s04",
+      "offset_seconds": 1.5,
+      "start_seconds": 11.5,
+      "duration_seconds": 0.35,
+      "frequency_hz": 370.0,
+      "amplitude": 0.14
+    },
+    {
+      "kind": "electronic_tap",
+      "shot_id": "s04",
+      "offset_seconds": 3.5,
+      "start_seconds": 13.5,
+      "duration_seconds": 0.12,
+      "frequency_hz": 1350.0,
+      "amplitude": 0.19
+    },
+    {
+      "kind": "electronic_tap",
+      "shot_id": "s04",
+      "offset_seconds": 3.86,
+      "start_seconds": 13.86,
+      "duration_seconds": 0.12,
+      "frequency_hz": 1100.0,
+      "amplitude": 0.16
+    },
+    {
+      "kind": "signature_low",
+      "shot_id": "s04",
+      "offset_seconds": 5.6,
+      "start_seconds": 15.6,
+      "duration_seconds": 0.28,
+      "frequency_hz": 220.0,
+      "amplitude": 0.22
+    },
+    {
+      "kind": "signature_high",
+      "shot_id": "s04",
+      "offset_seconds": 5.9,
+      "start_seconds": 15.9,
+      "duration_seconds": 0.55,
+      "frequency_hz": 660.0,
+      "amplitude": 0.19
+    },
+    {
+      "kind": "water_pour",
+      "shot_id": "s02",
+      "offset_seconds": 0.5,
+      "start_seconds": 2.5,
+      "duration_seconds": 2.9,
+      "frequency_hz": 1800.0,
+      "amplitude": 0.18
+    },
+    {
+      "kind": "metal_lid",
+      "shot_id": "s04",
+      "offset_seconds": 0.9,
+      "start_seconds": 10.9,
+      "duration_seconds": 0.3,
+      "frequency_hz": 960.0,
+      "amplitude": 0.065
+    },
+    {
+      "kind": "metal_lid",
+      "shot_id": "s04",
+      "offset_seconds": 1.5,
+      "start_seconds": 11.5,
+      "duration_seconds": 0.22,
+      "frequency_hz": 1310.0,
+      "amplitude": 0.035
+    }
+  ],
+  "audio_verification": {
+    "frames": 816000,
+    "rate": 48000,
+    "channels": 2,
+    "peak_dbfs": -11.700206803860356,
+    "gain_applied": 1,
+    "clipped_samples": 0
+  },
+  "total_seconds": 17.0,
+  "wav_path": "D:\\tmp\\1013autodl准备包\\1015续传\\07\\智能体学习手册\\code\\chapter06\\film_studio\\examples\\gudang\\gudang-story-v4.wav",
+  "wav_sha256": "42c9b0a04cae7cabe912c502f4643e18aac4507bb17d351cbbc0f1840a22676a",
+  "verification": {
+    "decoded_frames": 408,
+    "decoded_duration_seconds": 17.0,
+    "width": 1280,
+    "height": 720,
+    "fps": 24.0,
+    "has_audio": true
+  },
+  "output": "D:\\tmp\\1013autodl准备包\\1015续传\\07\\智能体学习手册\\code\\chapter06\\film_studio\\examples\\gudang\\gudang-story-v4.mp4",
+  "output_sha256": "a671acfa66f13c378f2fe5d3374de8fd5608000f411041bf578dfbfdace55b76",
+  "aac_peak_dbfs": -11.7,
+  "video_frames_unchanged": true,
+  "input_frame_signature": {
+    "frames": 408,
+    "decoded_frame_records_sha256": "1faa205e77581d70f16761385ed5ed14673a0eab76ce71c536193c1c8ae54ed1"
+  },
+  "output_frame_signature": {
+    "frames": 408,
+    "decoded_frame_records_sha256": "1faa205e77581d70f16761385ed5ed14673a0eab76ce71c536193c1c8ae54ed1"
+  },
+  "finished_utc": "2026-11-08T14:53:14.479954+00:00",
+  "sound_checks": {
+    "wave_frames": 816000,
+    "sample_rate": 48000,
+    "channels": 2,
+    "duration_seconds": 17.0,
+    "pcm_max_abs": 8520,
+    "reveal_pause_12_to_13_5_seconds_is_zero_pcm": true,
+    "all_cues_fit_their_shots": true,
+    "water_over_5_seconds_rejected": true,
+    "metal_and_existing_cues_over_2_seconds_rejected": true,
+    "generation_plan_sha256": "dfcb4407ee8e9cf8e07595ee30d4219e28061c905139a4fd825e0f88458b4b8b",
+    "changed_plan_fields": [
+      "beats",
+      "sound_policy"
+    ],
+    "original_plan_unchanged_during_generation": true,
+    "full_speed_video_watched": false,
+    "audio_listened": false
+  }
+}

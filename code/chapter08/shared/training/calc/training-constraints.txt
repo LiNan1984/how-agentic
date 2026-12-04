@@ -1,0 +1,21 @@
+-c ../environment/constraints-calculator.txt
+# Official setup_verl.sh supports this profile. Resolve service and GPU
+# dependencies together: VERL requires NumPy <2; AutoGen requires protobuf 5.
+verl==0.7.1
+vllm==0.12.0
+# The optional cubin package must match the core package used by vLLM.
+flashinfer-python==0.5.3
+flashinfer-cubin==0.5.3
+numpy==1.26.4
+ml-dtypes==0.5.4
+opencv-python-headless==4.11.0.86
+protobuf==5.29.6
+transformers==4.57.6
+datasets==4.7.0
+peft==0.18.1
+# Resolve these against protobuf 5 too, including when repairing an environment
+# where the newer training stack left incompatible optional packages installed.
+google-api-core==2.33.0
+googleapis-common-protos==1.75.0
+proto-plus==1.28.2
+tensorboard==2.20.0

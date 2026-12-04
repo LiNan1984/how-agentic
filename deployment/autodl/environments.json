@@ -1,0 +1,181 @@
+{
+  "ch01": {
+    "title": "第1章旅行助手",
+    "python": "3.13.9",
+    "cwd": "code/chapter01",
+    "requirements": [
+      "code/chapter01/requirements-lock.txt"
+    ],
+    "imports": [
+      "httpx",
+      "tavily",
+      "tiktoken"
+    ]
+  },
+  "ch02": {
+    "title": "第2章旅行助手",
+    "python": "3.13.9",
+    "cwd": "code/chapter02/travel_assistant",
+    "requirements": [
+      "code/chapter02/travel_assistant/requirements-lock.txt",
+      "code/chapter02/travel_assistant/requirements-mcp-lock.txt"
+    ],
+    "imports": [
+      "httpx",
+      "jsonschema"
+    ]
+  },
+  "ch03": {
+    "title": "第3章旅行助手",
+    "python": "3.13.9",
+    "cwd": "code/chapter03/travel_assistant",
+    "requirements": [
+      "code/chapter03/travel_assistant/requirements-lock.txt",
+      "code/chapter03/travel_assistant/requirements-mcp-lock.txt"
+    ],
+    "imports": [
+      "httpx",
+      "jsonschema"
+    ]
+  },
+  "ch04": {
+    "title": "第4章旅行助手",
+    "python": "3.13.9",
+    "cwd": "code/chapter04/travel_assistant",
+    "requirements": [
+      "code/chapter04/travel_assistant/requirements-lock.txt",
+      "code/chapter04/travel_assistant/requirements-mcp-lock.txt"
+    ],
+    "imports": [
+      "httpx",
+      "jsonschema"
+    ]
+  },
+  "tokenizer": {
+    "title": "实验3-1分词",
+    "python": "3.13.9",
+    "cwd": "code/chapter03/3-1_tokenization",
+    "requirements": [
+      "code/chapter03/3-1_tokenization/requirements-lock.txt"
+    ],
+    "imports": [
+      "transformers"
+    ]
+  },
+  "kv": {
+    "title": "实验3-3 KV缓存",
+    "python": "3.13.9",
+    "cwd": "code/chapter03/3-3_kv_reuse",
+    "requirements": [
+      "code/chapter03/3-3_kv_reuse/requirements-lock.txt"
+    ],
+    "imports": [
+      "torch",
+      "transformers"
+    ]
+  },
+  "retrieval": {
+    "title": "第四章本地检索与重排",
+    "python": "3.13.9",
+    "cwd": "code/chapter04/travel_assistant",
+    "requirements": [
+      "code/chapter04/travel_assistant/requirements-lock.txt",
+      "code/chapter04/travel_assistant/requirements-mcp-lock.txt",
+      "code/chapter04/travel_assistant/requirements-retrieval-lock.txt"
+    ],
+    "imports": [
+      "sentence_transformers",
+      "rank_bm25",
+      "mcp"
+    ]
+  },
+  "feya": {
+    "title": "第五章 Feya 助手与时序记忆",
+    "python": "3.12.12",
+    "cwd": "code/chapter05/feya",
+    "requirements": [
+      "code/chapter05/feya/requirements.txt"
+    ],
+    "imports": [
+      "fastapi",
+      "httpx"
+    ]
+  },
+  "history": {
+    "title": "实验5-1 历史回读",
+    "python": "3.12.12",
+    "cwd": "code/chapter05/5-1_history_reading",
+    "requirements": [
+      "code/chapter05/5-1_history_reading/requirements.txt"
+    ],
+    "imports": [
+      "openai",
+      "tiktoken"
+    ]
+  },
+  "relations": {
+    "title": "实验5-3 关系记忆",
+    "python": "3.12.12",
+    "cwd": "code/chapter05/5-3_relation_memory",
+    "requirements": [
+      "code/chapter05/5-3_relation_memory/requirements.txt"
+    ],
+    "imports": [
+      "httpx",
+      "tiktoken"
+    ]
+  },
+  "summary": {
+    "title": "实验5-4 摘要与回读",
+    "python": "3.12.12",
+    "cwd": "code/chapter05/5-4_summary_readback",
+    "requirements": [
+      "code/chapter05/5-4_summary_readback/requirements.txt"
+    ],
+    "imports": [
+      "openai"
+    ]
+  },
+  "amem": {
+    "title": "第五章 A-MEM 扩展",
+    "python": "3.12.12",
+    "cwd": "code/chapter05/extensions/amem",
+    "requirements": [
+      "code/chapter05/extensions/amem/requirements.txt"
+    ],
+    "imports": [
+      "sentence_transformers"
+    ]
+  },
+  "film": {
+    "title": "第六章短片制作",
+    "python": "3.12.12",
+    "cwd": "code/chapter06/film_studio",
+    "requirements": [
+      "code/chapter06/film_studio/requirements.txt"
+    ],
+    "imports": [
+      "fastapi",
+      "PIL",
+      "imageio_ffmpeg"
+    ]
+  },
+  "town": {
+    "title": "第七章灯火小镇",
+    "python": "3.12.12",
+    "cwd": "code/chapter07/town",
+    "requirements": [],
+    "imports": [
+      "sqlite3"
+    ]
+  },
+  "returns-env": {
+    "title": "实验8-2退货环境",
+    "python": "3.12.12",
+    "cwd": "code/chapter08/8-2_returns_environment",
+    "requirements": [],
+    "imports": [
+      "json"
+    ]
+  }
+}

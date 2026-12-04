@@ -1,0 +1,27 @@
+{
+  "state": "complete",
+  "base_url": "https://image.kuaipao.pro",
+  "model": "doubao-seedance-2.0-特价",
+  "seconds": 7,
+  "resolution": "720p",
+  "prompt": "7秒固定正面中景。严格匹配起始参考：灰蓝毛毡鸟咕铛站在左侧木台面，白盘与闭合银色餐罩在右侧；近侧短翅膀已经握住胸口附近的侧环，另一翼叉腰。0–0.3秒保持关闭姿态。0.3–2秒近侧翼通过侧环将整只刚性餐罩缓慢提起并略移到侧上方，侧环与罩体一起移动，不能拉伸翅膀或让罩穿过杯；约2秒完全露出纸杯。杯与盘从头到尾固定不动。揭晓的是普通光滑哑光奶白纸杯，上缘卷边、下部略窄，杯壁不透明且无面条纹理；黄色卷曲面条只能出现在杯口内部顶部，不能包住杯外。2–3秒保持清晰揭晓，3–4.5秒咕铛轻微挺胸并抬下巴，4.5–7秒保留得意等待回应的停顿，仅允许微小自然动作。揭罩后直到结尾一直握侧环把罩悬在空中，不放回盘上、不重新遮杯、不换手、不抓顶部球钮。参考后图仅约束揭晓后的纸杯与角色外形；全程同一机位、角色比例、背景和左侧暖光，无新增角色、字幕、对白或配乐。",
+  "input_sha256": "19b6a67f8dc59f35edc9fae804769fd0f80c049a399b9e5b512c4a5682682644",
+  "reference_sha256": [
+    "19b6a67f8dc59f35edc9fae804769fd0f80c049a399b9e5b512c4a5682682644",
+    "429ade2c461735a3ea6329d836b418bb82a5856b2529cf469fae0563b0499c16"
+  ],
+  "attempts": 1,
+  "created": 1794147724.980712,
+  "reference_semantics": "reference_image_not_guaranteed_first_frame",
+  "http_status": 200,
+  "task_id": "task_f7cG8UCqEIjiDabE3AbfUeKwen0DgNUo",
+  "returned_model": "doubao-seedance-2.0-特价",
+  "last_polled": 1794148108.0592399,
+  "remote_status": "completed",
+  "usage": null,
+  "expires_at": 1794234501,
+  "output": "s04-cup-video-v2.mp4",
+  "output_sha256": "c23a215ed773ecc0ec27d7ff62c1e8784c452e5199012169402aad8c083cfdaf",
+  "plan_sha256": "dfcb4407ee8e9cf8e07595ee30d4219e28061c905139a4fd825e0f88458b4b8b",
+  "target_seconds": 7
+}

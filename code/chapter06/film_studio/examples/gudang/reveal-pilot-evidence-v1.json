@@ -1,0 +1,22 @@
+{
+  "state": "complete",
+  "base_url": "https://image.kuaipao.pro",
+  "model": "doubao-seedance-2.0-特价",
+  "seconds": 5,
+  "resolution": "720p",
+  "prompt": "Animate this exact starting composition as one continuous five-second locked shot. The solemn blue felt bird chef stands on screen left, one wing on its hip and the near wing already holding the metal SIDE LOOP HANDLE on the silver cloche. Maintain its character, tall three-lobed toque, apron, kitchen and warm left-side light. Keep the wing attached to that side loop; do not reach for the top knob. Loop, dome and knob move as one rigid object. Hold closed for 0.4 seconds, then gently lift the dome upward within the short wing's natural reach, slightly toward the bird, just enough to clear one SHORT unbranded cream instant-noodle cup. Finish the reveal by two seconds. The cup was under the cover all along; it and the white plate stay fixed. Noodles and a little green garnish are visible. Do not stretch the wing or lift overhead. Hold the lid steady without hiding the cup or face. For the final three seconds, the chef subtly lifts its chin and chest, absurdly proud, while keeping its grip. No cuts, extra limbs, human fingers, floating disconnected handle, transforming props, readable text or dialogue. No requested music.\n",
+  "input_sha256": "19b6a67f8dc59f35edc9fae804769fd0f80c049a399b9e5b512c4a5682682644",
+  "attempts": 1,
+  "created": 1794142310.4010363,
+  "reference_semantics": "reference_image_not_guaranteed_first_frame",
+  "http_status": 200,
+  "task_id": "task_p8lgOgBWgDFGVwgI731Fk0HOhRAQLCbn",
+  "returned_model": "doubao-seedance-2.0-特价",
+  "last_polled": 1794142634.1254823,
+  "remote_status": "completed",
+  "usage": null,
+  "expires_at": 1794228939,
+  "output": "reveal-pilot-v1.mp4",
+  "output_sha256": "7bc44b38249c2a065bb2336854236d1a42281aa40bc85071dfb3023bee5cfe72",
+  "original_record": "gudang-video-pilot-v2/job.json (outside textbook)"
+}

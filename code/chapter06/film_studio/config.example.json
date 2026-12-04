@@ -1,0 +1,11 @@
+{
+  "llm": {"base_url": "https://api.deepseek.com/v1", "model": "", "key_env": "FILM_LLM_KEY"},
+  "media": {
+    "key_env": "FAL_KEY",
+    "reference": {"endpoint": "fal-ai/flux/dev", "input": {"image_size": "landscape_16_9", "num_images": 1}},
+    "image": {"endpoint": "fal-ai/flux-pro/kontext/max", "reference_field": "image_url", "input": {"aspect_ratio": "16:9", "num_images": 1}},
+    "video": {"endpoint": "fal-ai/kling-video/v2.6/pro/image-to-video", "reference_field": "start_image_url", "input": {"duration": "5", "generate_audio": true}}
+  },
+  "max_parallel": 2,
+  "max_media_requests": 20
+}

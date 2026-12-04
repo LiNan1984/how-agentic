@@ -1,0 +1,26 @@
+{
+  "state": "complete",
+  "base_url": "https://image.kuaipao.pro",
+  "model": "doubao-seedance-2.0-特价",
+  "seconds": 5,
+  "resolution": "720p",
+  "prompt": "5秒固定紧凑近景，严格沿用参考图的倾斜水壶、握把接触、台面与光线。0–0.3秒从已经倾斜的起始姿态直接倒水，不再演拿壶和起手。0.3–3.5秒保持清楚连续的热水细流，从壶嘴流向画面下边缘之外，可见自然蒸汽；短翅膀始终握把，不伸长、不悬空。约3.5秒停止水流，3.5–4.2秒轻轻回正水壶，末尾4.2–5秒只留余蒸汽上升，镜头保持近景。食物、纸杯、盘和餐罩全程不入镜。不在本镜盖罩或揭晓，不切成正面中景，不新增物体、角色、字幕、对白或配乐。",
+  "input_sha256": "fb30cd4687906a0590161d1875926dd89f0e5e09108af14aebe694b8060b9ed0",
+  "reference_sha256": [
+    "fb30cd4687906a0590161d1875926dd89f0e5e09108af14aebe694b8060b9ed0"
+  ],
+  "attempts": 1,
+  "created": 1794147718.632003,
+  "reference_semantics": "reference_image_not_guaranteed_first_frame",
+  "http_status": 200,
+  "task_id": "task_HyHM0x9KlUwwOBxHmVVjjpdA9HEf1RCq",
+  "returned_model": "doubao-seedance-2.0-特价",
+  "last_polled": 1794148234.8884146,
+  "remote_status": "completed",
+  "usage": null,
+  "expires_at": 1794234606,
+  "output": "s02-pour-video-v2.mp4",
+  "output_sha256": "f910be4b03e3023eb83455fee18cf12a0efb8887e879ea76dfad3d83cef5b338",
+  "plan_sha256": "dfcb4407ee8e9cf8e07595ee30d4219e28061c905139a4fd825e0f88458b4b8b",
+  "target_seconds": 5
+}

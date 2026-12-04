@@ -1,0 +1,111 @@
+{
+  "version": "2026.12.03",
+  "environments": {
+    "writer": {
+      "python": "3.12.12",
+      "base_python": "/opt/how-agentic/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "versions": {
+        "torch": "2.8.0",
+        "transformers": "4.57.3",
+        "peft": "0.21.2"
+      },
+      "file": "writer-linux-x86_64-cp312-2026.12.03.tar.gz",
+      "bytes": 4107356292,
+      "sha256": "9127e322bb26b1f39a881a9d903834c335bc9361d6b65f5364ecae37bd8b2e0a",
+      "cuda": "12.8",
+      "imports": [
+        "torch",
+        "transformers",
+        "peft"
+      ],
+      "cwd": "code/chapter05/5-5_memory_writer",
+      "unpacked_bytes": 6863548772,
+      "packed_prefixes": [
+        "/root/autodl-tmp/how-agentic-maintenance/gpu-release-20261203/build/writer",
+        "/root/autodl-tmp/how-agentic/reproduction/environments/writer"
+      ]
+    },
+    "calculator": {
+      "python": "3.12.3",
+      "base_python": "/root/miniconda3/bin/python3.12",
+      "versions": {
+        "torch": "2.9.0+cu130",
+        "transformers": "4.57.6",
+        "vllm": "0.12.0+cu130",
+        "agentlightning": "1.0.2"
+      },
+      "file": "calculator-linux-x86_64-cp312-2026.12.03.tar.gz",
+      "bytes": 4512477802,
+      "sha256": "88192e33f3d4c1b783b6d803db7b29793fa22fc47b3a7d3ba7033ffa6fcac660",
+      "cuda": "13.0",
+      "imports": [
+        "torch",
+        "transformers",
+        "vllm",
+        "agentlightning"
+      ],
+      "cwd": "code/chapter08",
+      "unpacked_bytes": 9443974181,
+      "packed_prefixes": [
+        "/root/autodl-tmp/how-agentic-maintenance/gpu-release-20261203/build/calculator",
+        "/root/autodl-tmp/how-agentic/reproduction/environments/calculator"
+      ]
+    },
+    "gigpo": {
+      "python": "3.12.3",
+      "base_python": "/root/miniconda3/bin/python",
+      "versions": {
+        "torch": "2.8.0",
+        "transformers": "4.57.3",
+        "vllm": "0.11.0",
+        "flash-attn": "2.7.4.post1",
+        "tensordict": "0.10.0"
+      },
+      "file": "gigpo-linux-x86_64-cp312-2026.12.03.tar.gz",
+      "bytes": 5521256481,
+      "sha256": "c30dc3cef008175315f27348639e4951ec88ca34180c6c47efbdfd78847ecad2",
+      "cuda": "12.8",
+      "imports": [
+        "torch",
+        "vllm",
+        "flash_attn",
+        "tensordict"
+      ],
+      "cwd": "code/chapter08",
+      "unpacked_bytes": 10726089467,
+      "packed_prefixes": [
+        "/root/autodl-tmp/how-agentic-maintenance/gpu-release-20261203/build/gigpo",
+        "/root/autodl-tmp/how-agentic/reproduction/environments/gigpo"
+      ]
+    },
+    "food": {
+      "python": "3.10.19",
+      "base_python": "/opt/how-agentic/python/cpython-3.10.19-linux-x86_64-gnu/bin/python3.10",
+      "versions": {
+        "torch": "2.7.1",
+        "torchvision": "0.22.1",
+        "torchcodec": "0.4.0",
+        "lerobot": "0.4.4",
+        "transformers": "4.57.6"
+      },
+      "file": "food-linux-x86_64-cp310-2026.12.03.tar.gz",
+      "bytes": 3613264478,
+      "sha256": "7d3261e05de6f79ea75bb50a82fb26b22575608b56d3995df80e2523c5d1bf56",
+      "cuda": "12.6",
+      "imports": [
+        "torch",
+        "torchvision",
+        "torchcodec",
+        "lerobot"
+      ],
+      "cwd": "code/chapter09",
+      "unpacked_bytes": 6635894903,
+      "packed_prefixes": [
+        "/root/autodl-tmp/how-agentic-maintenance/gpu-release-20261203/build/food",
+        "/root/autodl-tmp/how-agentic/reproduction/environments/food"
+      ]
+    }
+  },
+  "repo": "jjyaoao/how-agentic-autodl-runtime",
+  "revision": "59c875b347f5df18fe0d7ba1081369a53d6f0e1a"
+}

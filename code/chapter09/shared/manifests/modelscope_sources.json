@@ -1,0 +1,366 @@
+{
+  "https://huggingface.co/datasets/lerobot/robotwin_unified/resolve/1287871839fae2296bc27b88a5457c3e1eba8e1f/data/chunk-000/file-003.parquet": {
+    "repo": "lerobot/robotwin_unified",
+    "kind": "dataset",
+    "revision": "879de07ddccd14f222f9f638a920e76743aa9f97",
+    "file": "data/chunk-000/file-003.parquet",
+    "sha256": "96dfec1aca4524fe4b8aa3fbc515bea5a6974e32d5aa9599d78b8f75141ab0c3"
+  },
+  "https://huggingface.co/datasets/lerobot/robotwin_unified/resolve/1287871839fae2296bc27b88a5457c3e1eba8e1f/meta/episodes/chunk-000/file-000.parquet": {
+    "repo": "lerobot/robotwin_unified",
+    "kind": "dataset",
+    "revision": "879de07ddccd14f222f9f638a920e76743aa9f97",
+    "file": "meta/episodes/chunk-000/file-000.parquet",
+    "sha256": "68b9d56020aa7b5317f3d6af24c487990869955b7a1213ce4f09356760578ed8"
+  },
+  "https://huggingface.co/datasets/lerobot/robotwin_unified/resolve/1287871839fae2296bc27b88a5457c3e1eba8e1f/meta/info.json": {
+    "repo": "lerobot/robotwin_unified",
+    "kind": "dataset",
+    "revision": "879de07ddccd14f222f9f638a920e76743aa9f97",
+    "file": "meta/info.json",
+    "sha256": "d9d7880523c2d80fe2cce95c2e8b6bc198a96ace7e735c8aed29ba7c1850251c"
+  },
+  "https://huggingface.co/datasets/lerobot/robotwin_unified/resolve/1287871839fae2296bc27b88a5457c3e1eba8e1f/meta/stats.json": {
+    "repo": "lerobot/robotwin_unified",
+    "kind": "dataset",
+    "revision": "879de07ddccd14f222f9f638a920e76743aa9f97",
+    "file": "meta/stats.json",
+    "sha256": "eff383af77c6b8770f9523f91a1f3c90c263c3e5c15cca7c29c5d345a5181b6b"
+  },
+  "https://huggingface.co/datasets/lerobot/robotwin_unified/resolve/1287871839fae2296bc27b88a5457c3e1eba8e1f/meta/tasks.parquet": {
+    "repo": "lerobot/robotwin_unified",
+    "kind": "dataset",
+    "revision": "879de07ddccd14f222f9f638a920e76743aa9f97",
+    "file": "meta/tasks.parquet",
+    "sha256": "db9675ee40ed5ecc8a13a89c8c6fccffecc7663e238bb4655a5ad32c68ca02a1"
+  },
+  "https://huggingface.co/datasets/lerobot/robotwin_unified/resolve/1287871839fae2296bc27b88a5457c3e1eba8e1f/videos/observation.images.cam_high/chunk-000/file-090.mp4": {
+    "repo": "lerobot/robotwin_unified",
+    "kind": "dataset",
+    "revision": "879de07ddccd14f222f9f638a920e76743aa9f97",
+    "file": "videos/observation.images.cam_high/chunk-000/file-090.mp4",
+    "sha256": "fb96da897738796dda01f3b69c8d34eb87adc23e13b556d306d7d3a8f2a04709"
+  },
+  "https://huggingface.co/datasets/lerobot/robotwin_unified/resolve/1287871839fae2296bc27b88a5457c3e1eba8e1f/videos/observation.images.cam_high/chunk-000/file-091.mp4": {
+    "repo": "lerobot/robotwin_unified",
+    "kind": "dataset",
+    "revision": "879de07ddccd14f222f9f638a920e76743aa9f97",
+    "file": "videos/observation.images.cam_high/chunk-000/file-091.mp4",
+    "sha256": "4b0338190baee3039d61c89dc702e07a62a63c4c0b3414d60dcbcdba80119221"
+  },
+  "https://huggingface.co/datasets/lerobot/robotwin_unified/resolve/1287871839fae2296bc27b88a5457c3e1eba8e1f/videos/observation.images.cam_high/chunk-000/file-092.mp4": {
+    "repo": "lerobot/robotwin_unified",
+    "kind": "dataset",
+    "revision": "879de07ddccd14f222f9f638a920e76743aa9f97",
+    "file": "videos/observation.images.cam_high/chunk-000/file-092.mp4",
+    "sha256": "05acc1465acb8763c06933f2e9b632308f5393f420b9f96672caf3492aa165db"
+  },
+  "https://huggingface.co/datasets/lerobot/robotwin_unified/resolve/1287871839fae2296bc27b88a5457c3e1eba8e1f/videos/observation.images.cam_high/chunk-000/file-093.mp4": {
+    "repo": "lerobot/robotwin_unified",
+    "kind": "dataset",
+    "revision": "879de07ddccd14f222f9f638a920e76743aa9f97",
+    "file": "videos/observation.images.cam_high/chunk-000/file-093.mp4",
+    "sha256": "e2785ce50cfa79fdce54efffbd4aa854e21189dbbf2b8f919ce9f8f7c7e70aaf"
+  },
+  "https://huggingface.co/datasets/lerobot/robotwin_unified/resolve/1287871839fae2296bc27b88a5457c3e1eba8e1f/videos/observation.images.cam_high/chunk-000/file-094.mp4": {
+    "repo": "lerobot/robotwin_unified",
+    "kind": "dataset",
+    "revision": "879de07ddccd14f222f9f638a920e76743aa9f97",
+    "file": "videos/observation.images.cam_high/chunk-000/file-094.mp4",
+    "sha256": "c2c1073e64efcb4cc01da6f6d563e8a5d8d5d7fdff9ed098d62a721848d33847"
+  },
+  "https://huggingface.co/datasets/lerobot/robotwin_unified/resolve/1287871839fae2296bc27b88a5457c3e1eba8e1f/videos/observation.images.cam_left_wrist/chunk-000/file-054.mp4": {
+    "repo": "lerobot/robotwin_unified",
+    "kind": "dataset",
+    "revision": "879de07ddccd14f222f9f638a920e76743aa9f97",
+    "file": "videos/observation.images.cam_left_wrist/chunk-000/file-054.mp4",
+    "sha256": "11e5e7071d76963047385c96da72f03cf0ce5e339a1d28a4ada4d8408104930d"
+  },
+  "https://huggingface.co/datasets/lerobot/robotwin_unified/resolve/1287871839fae2296bc27b88a5457c3e1eba8e1f/videos/observation.images.cam_left_wrist/chunk-000/file-055.mp4": {
+    "repo": "lerobot/robotwin_unified",
+    "kind": "dataset",
+    "revision": "879de07ddccd14f222f9f638a920e76743aa9f97",
+    "file": "videos/observation.images.cam_left_wrist/chunk-000/file-055.mp4",
+    "sha256": "53f3da918e17ca735af3074045ad9adc9b8c3c1404ea0828be6a735b86915996"
+  },
+  "https://huggingface.co/datasets/lerobot/robotwin_unified/resolve/1287871839fae2296bc27b88a5457c3e1eba8e1f/videos/observation.images.cam_left_wrist/chunk-000/file-056.mp4": {
+    "repo": "lerobot/robotwin_unified",
+    "kind": "dataset",
+    "revision": "879de07ddccd14f222f9f638a920e76743aa9f97",
+    "file": "videos/observation.images.cam_left_wrist/chunk-000/file-056.mp4",
+    "sha256": "f4dae38033c6f388099c0fccd2060587bfd18582c2722cb046e8380a55102be2"
+  },
+  "https://huggingface.co/datasets/lerobot/robotwin_unified/resolve/1287871839fae2296bc27b88a5457c3e1eba8e1f/videos/observation.images.cam_left_wrist/chunk-000/file-057.mp4": {
+    "repo": "lerobot/robotwin_unified",
+    "kind": "dataset",
+    "revision": "879de07ddccd14f222f9f638a920e76743aa9f97",
+    "file": "videos/observation.images.cam_left_wrist/chunk-000/file-057.mp4",
+    "sha256": "4803b8b720ea4c891246b7b07bb2c12628533477267053406d4a6028fe5b75f5"
+  },
+  "https://huggingface.co/datasets/lerobot/robotwin_unified/resolve/1287871839fae2296bc27b88a5457c3e1eba8e1f/videos/observation.images.cam_right_wrist/chunk-000/file-059.mp4": {
+    "repo": "lerobot/robotwin_unified",
+    "kind": "dataset",
+    "revision": "879de07ddccd14f222f9f638a920e76743aa9f97",
+    "file": "videos/observation.images.cam_right_wrist/chunk-000/file-059.mp4",
+    "sha256": "40910ab5442e5d7fca09bd83e311dc104f06502aee5c59a83ccd1be88bb8a2a5"
+  },
+  "https://huggingface.co/datasets/lerobot/robotwin_unified/resolve/1287871839fae2296bc27b88a5457c3e1eba8e1f/videos/observation.images.cam_right_wrist/chunk-000/file-060.mp4": {
+    "repo": "lerobot/robotwin_unified",
+    "kind": "dataset",
+    "revision": "879de07ddccd14f222f9f638a920e76743aa9f97",
+    "file": "videos/observation.images.cam_right_wrist/chunk-000/file-060.mp4",
+    "sha256": "7a75c755d5766233b26132293a88c3d4110218c221af3af3dd71659a30ba2066"
+  },
+  "https://huggingface.co/datasets/lerobot/robotwin_unified/resolve/1287871839fae2296bc27b88a5457c3e1eba8e1f/videos/observation.images.cam_right_wrist/chunk-000/file-061.mp4": {
+    "repo": "lerobot/robotwin_unified",
+    "kind": "dataset",
+    "revision": "879de07ddccd14f222f9f638a920e76743aa9f97",
+    "file": "videos/observation.images.cam_right_wrist/chunk-000/file-061.mp4",
+    "sha256": "3a92c47829ac01e715518f7fc4a4ae2e7e3d0256806e67934823ba67caec402d"
+  },
+  "https://huggingface.co/datasets/lerobot/robotwin_unified/resolve/1287871839fae2296bc27b88a5457c3e1eba8e1f/videos/observation.images.cam_right_wrist/chunk-000/file-062.mp4": {
+    "repo": "lerobot/robotwin_unified",
+    "kind": "dataset",
+    "revision": "879de07ddccd14f222f9f638a920e76743aa9f97",
+    "file": "videos/observation.images.cam_right_wrist/chunk-000/file-062.mp4",
+    "sha256": "ec15f8f68424914219917ebf1aab6a9ed4451491d509cd355ce2080677154d6c"
+  },
+  "https://huggingface.co/lerobot/smolvla_base/resolve/5e8d12a6e2975b0e5e5fce7c8caf47c371d257b6/config.json": {
+    "repo": "lerobot/smolvla_base",
+    "kind": "model",
+    "revision": "5746cd6410f3016983e3b575e283a32f8dda0843",
+    "file": "config.json",
+    "sha256": "650584b56c104720f7a3c91d1ec6bec9e8de8ac11e60c92ba2fa82d93eda147d"
+  },
+  "https://huggingface.co/lerobot/smolvla_base/resolve/5e8d12a6e2975b0e5e5fce7c8caf47c371d257b6/model.safetensors": {
+    "repo": "lerobot/smolvla_base",
+    "kind": "model",
+    "revision": "5746cd6410f3016983e3b575e283a32f8dda0843",
+    "file": "model.safetensors",
+    "sha256": "7cd549ac2351fb069c0ddb3c34ad2d09cfc92b56a15dccdfc2e41467aaca01eb"
+  },
+  "https://huggingface.co/jjyaoao/how-agentic-food-shop-smolvla/resolve/8dfe805a12e047a13ca7b42d88e340047a00769b/bundle.json": {
+    "repo": "jjyaoao/how-agentic-food-shop-smolvla",
+    "kind": "model",
+    "revision": "v2026.12.03",
+    "file": "bundle.json",
+    "sha256": "f20f80257395beca3d76d527c07a41188bcc9eb5de805432f85ebdf0c45d6058"
+  },
+  "https://huggingface.co/jjyaoao/how-agentic-food-shop-smolvla/resolve/8dfe805a12e047a13ca7b42d88e340047a00769b/evaluation.md": {
+    "repo": "jjyaoao/how-agentic-food-shop-smolvla",
+    "kind": "model",
+    "revision": "v2026.12.03",
+    "file": "evaluation.md",
+    "sha256": "9a4545750cc5611b1244352cc96e7775101fc1a3e5e770fa3877b2343d999bbb"
+  },
+  "https://huggingface.co/jjyaoao/how-agentic-food-shop-smolvla/resolve/8dfe805a12e047a13ca7b42d88e340047a00769b/LICENSE": {
+    "repo": "jjyaoao/how-agentic-food-shop-smolvla",
+    "kind": "model",
+    "revision": "v2026.12.03",
+    "file": "LICENSE",
+    "sha256": "3ddf9be5c28fe27dad143a5dc76eea25222ad1dd68934a047064e56ed2fa40c5"
+  },
+  "https://huggingface.co/jjyaoao/how-agentic-food-shop-smolvla/resolve/8dfe805a12e047a13ca7b42d88e340047a00769b/MODEL_SOURCES.md": {
+    "repo": "jjyaoao/how-agentic-food-shop-smolvla",
+    "kind": "model",
+    "revision": "v2026.12.03",
+    "file": "MODEL_SOURCES.md",
+    "sha256": "a8d9350df23afd0644c91e09cca425577936b668aa59f0032eadd3ebdce7f9eb"
+  },
+  "https://huggingface.co/jjyaoao/how-agentic-food-shop-smolvla/resolve/8dfe805a12e047a13ca7b42d88e340047a00769b/README.md": {
+    "repo": "jjyaoao/how-agentic-food-shop-smolvla",
+    "kind": "model",
+    "revision": "v2026.12.03",
+    "file": "README.md",
+    "sha256": "a014eaadd3414a4319780da7a1df8746063288529b0fc229fbe711728314f51a"
+  },
+  "https://huggingface.co/jjyaoao/how-agentic-food-shop-smolvla/resolve/8dfe805a12e047a13ca7b42d88e340047a00769b/train-stats.json": {
+    "repo": "jjyaoao/how-agentic-food-shop-smolvla",
+    "kind": "model",
+    "revision": "v2026.12.03",
+    "file": "train-stats.json",
+    "sha256": "a760d0f98764f421db6ab5b263f9297b92be395dc755c8f1c16a171386bb5717"
+  },
+  "https://huggingface.co/jjyaoao/how-agentic-food-shop-smolvla/resolve/8dfe805a12e047a13ca7b42d88e340047a00769b/licenses/Apache-2.0.txt": {
+    "repo": "jjyaoao/how-agentic-food-shop-smolvla",
+    "kind": "model",
+    "revision": "v2026.12.03",
+    "file": "licenses/Apache-2.0.txt",
+    "sha256": "3ddf9be5c28fe27dad143a5dc76eea25222ad1dd68934a047064e56ed2fa40c5"
+  },
+  "https://huggingface.co/jjyaoao/how-agentic-food-shop-smolvla/resolve/8dfe805a12e047a13ca7b42d88e340047a00769b/pretrained_model/config.json": {
+    "repo": "jjyaoao/how-agentic-food-shop-smolvla",
+    "kind": "model",
+    "revision": "v2026.12.03",
+    "file": "pretrained_model/config.json",
+    "sha256": "3e415e71ffb29a30c61470297699c33e67c9fc633491e6974b539a24c7f10620"
+  },
+  "https://huggingface.co/jjyaoao/how-agentic-food-shop-smolvla/resolve/8dfe805a12e047a13ca7b42d88e340047a00769b/pretrained_model/model.safetensors": {
+    "repo": "jjyaoao/how-agentic-food-shop-smolvla",
+    "kind": "model",
+    "revision": "v2026.12.03",
+    "file": "pretrained_model/model.safetensors",
+    "sha256": "60a7df9268c5367fa44cf61db07573669e36b274cd759c354a843bab059b3436"
+  },
+  "https://huggingface.co/jjyaoao/how-agentic-food-shop-smolvla/resolve/8dfe805a12e047a13ca7b42d88e340047a00769b/processor/added_tokens.json": {
+    "repo": "jjyaoao/how-agentic-food-shop-smolvla",
+    "kind": "model",
+    "revision": "v2026.12.03",
+    "file": "processor/added_tokens.json",
+    "sha256": "74135b8664b56088c0006f1c8e848d79a8eba003411f72ebf1dc2ee96227be3a"
+  },
+  "https://huggingface.co/jjyaoao/how-agentic-food-shop-smolvla/resolve/8dfe805a12e047a13ca7b42d88e340047a00769b/processor/chat_template.json": {
+    "repo": "jjyaoao/how-agentic-food-shop-smolvla",
+    "kind": "model",
+    "revision": "v2026.12.03",
+    "file": "processor/chat_template.json",
+    "sha256": "9bc4f36b8d064f824368648472a4a09268c4bbf9bf930f04fae47f1f596dae92"
+  },
+  "https://huggingface.co/jjyaoao/how-agentic-food-shop-smolvla/resolve/8dfe805a12e047a13ca7b42d88e340047a00769b/processor/config.json": {
+    "repo": "jjyaoao/how-agentic-food-shop-smolvla",
+    "kind": "model",
+    "revision": "v2026.12.03",
+    "file": "processor/config.json",
+    "sha256": "ea6bc1237e96247f6258de3e202e2e62b93d6f386dc47e7b36b5588bf3a15e17"
+  },
+  "https://huggingface.co/jjyaoao/how-agentic-food-shop-smolvla/resolve/8dfe805a12e047a13ca7b42d88e340047a00769b/processor/generation_config.json": {
+    "repo": "jjyaoao/how-agentic-food-shop-smolvla",
+    "kind": "model",
+    "revision": "v2026.12.03",
+    "file": "processor/generation_config.json",
+    "sha256": "34835060c9f0f74d1acb456cc72ca32746d3843d9eb5f578f9cbffac1d2eb840"
+  },
+  "https://huggingface.co/jjyaoao/how-agentic-food-shop-smolvla/resolve/8dfe805a12e047a13ca7b42d88e340047a00769b/processor/merges.txt": {
+    "repo": "jjyaoao/how-agentic-food-shop-smolvla",
+    "kind": "model",
+    "revision": "v2026.12.03",
+    "file": "processor/merges.txt",
+    "sha256": "0b54e8aa4e53d5383e2e4bc635a56b43f9647f7b13832d5d9ecd8f82dac4f510"
+  },
+  "https://huggingface.co/jjyaoao/how-agentic-food-shop-smolvla/resolve/8dfe805a12e047a13ca7b42d88e340047a00769b/processor/preprocessor_config.json": {
+    "repo": "jjyaoao/how-agentic-food-shop-smolvla",
+    "kind": "model",
+    "revision": "v2026.12.03",
+    "file": "processor/preprocessor_config.json",
+    "sha256": "149e315d9410368e5491455bb06e0f763426e9e56cca731c13b24404a29b6374"
+  },
+  "https://huggingface.co/jjyaoao/how-agentic-food-shop-smolvla/resolve/8dfe805a12e047a13ca7b42d88e340047a00769b/processor/processor_config.json": {
+    "repo": "jjyaoao/how-agentic-food-shop-smolvla",
+    "kind": "model",
+    "revision": "v2026.12.03",
+    "file": "processor/processor_config.json",
+    "sha256": "f3ad45028447b3562b4752be0d5916d6806c1ef589091a469608dcf0faa1737c"
+  },
+  "https://huggingface.co/jjyaoao/how-agentic-food-shop-smolvla/resolve/8dfe805a12e047a13ca7b42d88e340047a00769b/processor/special_tokens_map.json": {
+    "repo": "jjyaoao/how-agentic-food-shop-smolvla",
+    "kind": "model",
+    "revision": "v2026.12.03",
+    "file": "processor/special_tokens_map.json",
+    "sha256": "2dfea2a426162316ff1567c82bc6d36d9690cd9f90455f075c77daca78b45c60"
+  },
+  "https://huggingface.co/jjyaoao/how-agentic-food-shop-smolvla/resolve/8dfe805a12e047a13ca7b42d88e340047a00769b/processor/tokenizer.json": {
+    "repo": "jjyaoao/how-agentic-food-shop-smolvla",
+    "kind": "model",
+    "revision": "v2026.12.03",
+    "file": "processor/tokenizer.json",
+    "sha256": "5ece781dc8d2b2f3e2f289ca0ae50b17cfc27dd27bfe7971bb8241e0b964331a"
+  },
+  "https://huggingface.co/jjyaoao/how-agentic-food-shop-smolvla/resolve/8dfe805a12e047a13ca7b42d88e340047a00769b/processor/tokenizer_config.json": {
+    "repo": "jjyaoao/how-agentic-food-shop-smolvla",
+    "kind": "model",
+    "revision": "v2026.12.03",
+    "file": "processor/tokenizer_config.json",
+    "sha256": "8b262ec2acb7773caac7b1e59edf921671cdb4c7c815a9c714242540d3fcb531"
+  },
+  "https://huggingface.co/jjyaoao/how-agentic-food-shop-smolvla/resolve/8dfe805a12e047a13ca7b42d88e340047a00769b/processor/vocab.json": {
+    "repo": "jjyaoao/how-agentic-food-shop-smolvla",
+    "kind": "model",
+    "revision": "v2026.12.03",
+    "file": "processor/vocab.json",
+    "sha256": "82b84012e3add4d01d12ba14442026e49b8cbbaead1f79ecf3d919784f82dc79"
+  },
+  "https://huggingface.co/jjyaoao/how-agentic-food-shop-smolvla/resolve/8dfe805a12e047a13ca7b42d88e340047a00769b/release.json": {
+    "repo": "jjyaoao/how-agentic-food-shop-smolvla",
+    "kind": "model",
+    "revision": "v2026.12.03",
+    "file": "release.json",
+    "sha256": "5098404befaf81c5328c1089f0d9a90392ea52423123ff5b8f73d459abf827fc"
+  },
+  "https://huggingface.co/HuggingFaceTB/SmolVLM2-500M-Video-Instruct/resolve/4cde9d208e19519c36917aa170fffc7e381aa0ad/added_tokens.json": {
+    "repo": "jjyaoao/how-agentic-food-shop-smolvla",
+    "kind": "model",
+    "revision": "v2026.12.03",
+    "file": "processor/added_tokens.json",
+    "sha256": "74135b8664b56088c0006f1c8e848d79a8eba003411f72ebf1dc2ee96227be3a"
+  },
+  "https://huggingface.co/HuggingFaceTB/SmolVLM2-500M-Video-Instruct/resolve/4cde9d208e19519c36917aa170fffc7e381aa0ad/chat_template.json": {
+    "repo": "jjyaoao/how-agentic-food-shop-smolvla",
+    "kind": "model",
+    "revision": "v2026.12.03",
+    "file": "processor/chat_template.json",
+    "sha256": "9bc4f36b8d064f824368648472a4a09268c4bbf9bf930f04fae47f1f596dae92"
+  },
+  "https://huggingface.co/HuggingFaceTB/SmolVLM2-500M-Video-Instruct/resolve/4cde9d208e19519c36917aa170fffc7e381aa0ad/config.json": {
+    "repo": "jjyaoao/how-agentic-food-shop-smolvla",
+    "kind": "model",
+    "revision": "v2026.12.03",
+    "file": "processor/config.json",
+    "sha256": "ea6bc1237e96247f6258de3e202e2e62b93d6f386dc47e7b36b5588bf3a15e17"
+  },
+  "https://huggingface.co/HuggingFaceTB/SmolVLM2-500M-Video-Instruct/resolve/4cde9d208e19519c36917aa170fffc7e381aa0ad/generation_config.json": {
+    "repo": "jjyaoao/how-agentic-food-shop-smolvla",
+    "kind": "model",
+    "revision": "v2026.12.03",
+    "file": "processor/generation_config.json",
+    "sha256": "34835060c9f0f74d1acb456cc72ca32746d3843d9eb5f578f9cbffac1d2eb840"
+  },
+  "https://huggingface.co/HuggingFaceTB/SmolVLM2-500M-Video-Instruct/resolve/4cde9d208e19519c36917aa170fffc7e381aa0ad/merges.txt": {
+    "repo": "jjyaoao/how-agentic-food-shop-smolvla",
+    "kind": "model",
+    "revision": "v2026.12.03",
+    "file": "processor/merges.txt",
+    "sha256": "0b54e8aa4e53d5383e2e4bc635a56b43f9647f7b13832d5d9ecd8f82dac4f510"
+  },
+  "https://huggingface.co/HuggingFaceTB/SmolVLM2-500M-Video-Instruct/resolve/4cde9d208e19519c36917aa170fffc7e381aa0ad/preprocessor_config.json": {
+    "repo": "jjyaoao/how-agentic-food-shop-smolvla",
+    "kind": "model",
+    "revision": "v2026.12.03",
+    "file": "processor/preprocessor_config.json",
+    "sha256": "149e315d9410368e5491455bb06e0f763426e9e56cca731c13b24404a29b6374"
+  },
+  "https://huggingface.co/HuggingFaceTB/SmolVLM2-500M-Video-Instruct/resolve/4cde9d208e19519c36917aa170fffc7e381aa0ad/processor_config.json": {
+    "repo": "jjyaoao/how-agentic-food-shop-smolvla",
+    "kind": "model",
+    "revision": "v2026.12.03",
+    "file": "processor/processor_config.json",
+    "sha256": "f3ad45028447b3562b4752be0d5916d6806c1ef589091a469608dcf0faa1737c"
+  },
+  "https://huggingface.co/HuggingFaceTB/SmolVLM2-500M-Video-Instruct/resolve/4cde9d208e19519c36917aa170fffc7e381aa0ad/special_tokens_map.json": {
+    "repo": "jjyaoao/how-agentic-food-shop-smolvla",
+    "kind": "model",
+    "revision": "v2026.12.03",
+    "file": "processor/special_tokens_map.json",
+    "sha256": "2dfea2a426162316ff1567c82bc6d36d9690cd9f90455f075c77daca78b45c60"
+  },
+  "https://huggingface.co/HuggingFaceTB/SmolVLM2-500M-Video-Instruct/resolve/4cde9d208e19519c36917aa170fffc7e381aa0ad/tokenizer_config.json": {
+    "repo": "jjyaoao/how-agentic-food-shop-smolvla",
+    "kind": "model",
+    "revision": "v2026.12.03",
+    "file": "processor/tokenizer_config.json",
+    "sha256": "8b262ec2acb7773caac7b1e59edf921671cdb4c7c815a9c714242540d3fcb531"
+  },
+  "https://huggingface.co/HuggingFaceTB/SmolVLM2-500M-Video-Instruct/resolve/4cde9d208e19519c36917aa170fffc7e381aa0ad/tokenizer.json": {
+    "repo": "jjyaoao/how-agentic-food-shop-smolvla",
+    "kind": "model",
+    "revision": "v2026.12.03",
+    "file": "processor/tokenizer.json",
+    "sha256": "5ece781dc8d2b2f3e2f289ca0ae50b17cfc27dd27bfe7971bb8241e0b964331a"
+  },
+  "https://huggingface.co/HuggingFaceTB/SmolVLM2-500M-Video-Instruct/resolve/4cde9d208e19519c36917aa170fffc7e381aa0ad/vocab.json": {
+    "repo": "jjyaoao/how-agentic-food-shop-smolvla",
+    "kind": "model",
+    "revision": "v2026.12.03",
+    "file": "processor/vocab.json",
+    "sha256": "82b84012e3add4d01d12ba14442026e49b8cbbaead1f79ecf3d919784f82dc79"
+  }
+}

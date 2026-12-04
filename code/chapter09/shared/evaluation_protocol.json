@@ -1,0 +1,60 @@
+{
+  "version": 3,
+  "task": "place_burger_fries",
+  "diagnostic_scene_seeds": [
+    0
+  ],
+  "development_scene_seeds": [
+    10000,
+    10001,
+    10002,
+    10003,
+    10004
+  ],
+  "final_test_scene_seeds": [
+    20000,
+    20001,
+    20002,
+    20003,
+    20004,
+    20005,
+    20006,
+    20007,
+    20008,
+    20009,
+    20010,
+    20011,
+    20012,
+    20013,
+    20014,
+    20015,
+    20016,
+    20017,
+    20018,
+    20019
+  ],
+  "split_limit": "Scene seeds are separated for development and final local evaluation. Unified source metadata does not expose layout/seed identities, so do not claim train-layout-disjoint testing.",
+  "conditions": [
+    "pretrained base with the same task-specific train-only normalization",
+    "selected fine-tuned checkpoint"
+  ],
+  "max_actions": 400,
+  "predicted_chunk_length": 50,
+  "executed_chunk_length": 10,
+  "physics_substeps_per_action": 15,
+  "physics_timestep": 0.004,
+  "prediction_seed": "20261128 + scene_seed * 1000 + zero_based_call",
+  "instruction": "Place the burger and fries on the tray.",
+  "completion": "Both food functional points within 0.08 m planar and 0.05 m vertical distance of their tray targets; both commanded grippers above 0.8, measured openings above 0.035 m, and no finger-food contacts; food linear speeds below 0.03 m/s and angular speeds below 0.3 rad/s. Recheck after 250 physics ticks. Require uninterrupted completion for 1.0 seconds, checked every physics tick, before early termination. Hold the last target for 250 further ticks and require completion still confirmed.",
+  "report": [
+    "completed scenes / attempted scenes",
+    "per-food placement errors",
+    "drops",
+    "model calls",
+    "executed actions",
+    "clipped channels",
+    "failures and source hashes"
+  ],
+  "failure_handling": "Never substitute recorded actions. Repeated failures require inspecting observations, actions and contacts before spending more training steps. If the evaluation protocol changes during development, version it and rerun compared conditions. Do not tune on final test scenes.",
+  "official_robotwin_benchmark": false
+}

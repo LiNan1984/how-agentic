@@ -1,0 +1,9 @@
+{
+  "validation_cases": 256,
+  "minimum_steps": 64,
+  "patience": 3,
+  "maximum_steps": 96,
+  "evaluation_every": 8,
+  "selection": "highest complete development mean reward; ties keep earlier checkpoint",
+  "test_policy": "No test model inference until trial selection is frozen"
+}

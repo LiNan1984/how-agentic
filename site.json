@@ -1,0 +1,114 @@
+{
+  "default_language": "zh",
+  "languages": {
+    "zh": {
+      "label": "简体中文",
+      "published": true
+    },
+    "en": {
+      "label": "English",
+      "published": false
+    }
+  },
+  "pages": [
+    {
+      "slug": "project",
+      "title": "项目介绍",
+      "file": "zh/project.md",
+      "source": "README.md",
+      "group": "",
+      "description": "项目定位、学习路线与配套说明"
+    },
+    {
+      "slug": "preface",
+      "title": "前言",
+      "file": "zh/preface.md",
+      "group": "",
+      "description": ""
+    },
+    {
+      "slug": "code",
+      "title": "配套代码",
+      "file": "zh/guide/code.md",
+      "group": "",
+      "description": ""
+    },
+    {
+      "slug": "chapter01",
+      "title": "第 1 章 认识智能体",
+      "file": "zh/part01/chapter01.md",
+      "group": "上篇：智能体基础",
+      "description": ""
+    },
+    {
+      "slug": "chapter02",
+      "title": "第 2 章 工具与执行",
+      "file": "zh/part01/chapter02.md",
+      "group": "上篇：智能体基础",
+      "description": ""
+    },
+    {
+      "slug": "chapter03",
+      "title": "第 3 章 理解上下文",
+      "file": "zh/part01/chapter03.md",
+      "group": "上篇：智能体基础",
+      "description": ""
+    },
+    {
+      "slug": "chapter04",
+      "title": "第 4 章 知识与记忆",
+      "file": "zh/part01/chapter04.md",
+      "group": "上篇：智能体基础",
+      "description": ""
+    },
+    {
+      "slug": "part02",
+      "title": "下篇导读",
+      "file": "zh/part02/introduction.md",
+      "group": "下篇：专题设计与实践",
+      "description": ""
+    },
+    {
+      "slug": "chapter05",
+      "title": "第 5 章 智能体记忆",
+      "file": "zh/part02/chapter05.md",
+      "group": "下篇：专题设计与实践",
+      "description": ""
+    },
+    {
+      "slug": "chapter06",
+      "title": "第 6 章 多智能体协作",
+      "file": "zh/part02/chapter06.md",
+      "group": "下篇：专题设计与实践",
+      "description": ""
+    },
+    {
+      "slug": "chapter07",
+      "title": "第 7 章 自进化智能体",
+      "file": "zh/part02/chapter07.md",
+      "group": "下篇：专题设计与实践",
+      "description": ""
+    },
+    {
+      "slug": "chapter08",
+      "title": "第 8 章 Agentic RL",
+      "file": "zh/part02/chapter08.md",
+      "group": "下篇：专题设计与实践",
+      "description": ""
+    },
+    {
+      "slug": "chapter09",
+      "title": "第 9 章 具身智能体",
+      "file": "zh/part02/chapter09.md",
+      "group": "下篇：专题设计与实践",
+      "description": ""
+    },
+    {
+      "slug": "chapter10",
+      "title": "第 10 章 Agent Infra",
+      "file": "zh/part02/chapter10.md",
+      "group": "下篇：专题设计与实践",
+      "description": ""
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+[
+  {
+    "path": "data/chunk-000/file-003.parquet",
+    "bytes": 44866481,
+    "sha256": "96dfec1aca4524fe4b8aa3fbc515bea5a6974e32d5aa9599d78b8f75141ab0c3",
+    "url": "https://huggingface.co/datasets/lerobot/robotwin_unified/resolve/1287871839fae2296bc27b88a5457c3e1eba8e1f/data/chunk-000/file-003.parquet"
+  },
+  {
+    "path": "meta/episodes/chunk-000/file-000.parquet",
+    "bytes": 22044385,
+    "sha256": "68b9d56020aa7b5317f3d6af24c487990869955b7a1213ce4f09356760578ed8",
+    "url": "https://huggingface.co/datasets/lerobot/robotwin_unified/resolve/1287871839fae2296bc27b88a5457c3e1eba8e1f/meta/episodes/chunk-000/file-000.parquet"
+  },
+  {
+    "path": "meta/info.json",
+    "bytes": 4674,
+    "sha256": "d9d7880523c2d80fe2cce95c2e8b6bc198a96ace7e735c8aed29ba7c1850251c",
+    "url": "https://huggingface.co/datasets/lerobot/robotwin_unified/resolve/1287871839fae2296bc27b88a5457c3e1eba8e1f/meta/info.json"
+  },
+  {
+    "path": "meta/stats.json",
+    "bytes": 9368,
+    "sha256": "eff383af77c6b8770f9523f91a1f3c90c263c3e5c15cca7c29c5d345a5181b6b",
+    "url": "https://huggingface.co/datasets/lerobot/robotwin_unified/resolve/1287871839fae2296bc27b88a5457c3e1eba8e1f/meta/stats.json"
+  },
+  {
+    "path": "meta/tasks.parquet",
+    "bytes": 740974,
+    "sha256": "db9675ee40ed5ecc8a13a89c8c6fccffecc7663e238bb4655a5ad32c68ca02a1",
+    "url": "https://huggingface.co/datasets/lerobot/robotwin_unified/resolve/1287871839fae2296bc27b88a5457c3e1eba8e1f/meta/tasks.parquet"
+  },
+  {
+    "path": "videos/observation.images.cam_high/chunk-000/file-090.mp4",
+    "bytes": 186921788,
+    "sha256": "fb96da897738796dda01f3b69c8d34eb87adc23e13b556d306d7d3a8f2a04709",
+    "url": "https://huggingface.co/datasets/lerobot/robotwin_unified/resolve/1287871839fae2296bc27b88a5457c3e1eba8e1f/videos/observation.images.cam_high/chunk-000/file-090.mp4"
+  },
+  {
+    "path": "videos/observation.images.cam_high/chunk-000/file-091.mp4",
+    "bytes": 208265993,
+    "sha256": "4b0338190baee3039d61c89dc702e07a62a63c4c0b3414d60dcbcdba80119221",
+    "url": "https://huggingface.co/datasets/lerobot/robotwin_unified/resolve/1287871839fae2296bc27b88a5457c3e1eba8e1f/videos/observation.images.cam_high/chunk-000/file-091.mp4"
+  },
+  {
+    "path": "videos/observation.images.cam_high/chunk-000/file-092.mp4",
+    "bytes": 208267621,
+    "sha256": "05acc1465acb8763c06933f2e9b632308f5393f420b9f96672caf3492aa165db",
+    "url": "https://huggingface.co/datasets/lerobot/robotwin_unified/resolve/1287871839fae2296bc27b88a5457c3e1eba8e1f/videos/observation.images.cam_high/chunk-000/file-092.mp4"
+  },
+  {
+    "path": "videos/observation.images.cam_high/chunk-000/file-093.mp4",
+    "bytes": 209328136,
+    "sha256": "e2785ce50cfa79fdce54efffbd4aa854e21189dbbf2b8f919ce9f8f7c7e70aaf",
+    "url": "https://huggingface.co/datasets/lerobot/robotwin_unified/resolve/1287871839fae2296bc27b88a5457c3e1eba8e1f/videos/observation.images.cam_high/chunk-000/file-093.mp4"
+  },
+  {
+    "path": "videos/observation.images.cam_high/chunk-000/file-094.mp4",
+    "bytes": 191345069,
+    "sha256": "c2c1073e64efcb4cc01da6f6d563e8a5d8d5d7fdff9ed098d62a721848d33847",
+    "url": "https://huggingface.co/datasets/lerobot/robotwin_unified/resolve/1287871839fae2296bc27b88a5457c3e1eba8e1f/videos/observation.images.cam_high/chunk-000/file-094.mp4"
+  },
+  {
+    "path": "videos/observation.images.cam_left_wrist/chunk-000/file-054.mp4",
+    "bytes": 28855379,
+    "sha256": "11e5e7071d76963047385c96da72f03cf0ce5e339a1d28a4ada4d8408104930d",
+    "url": "https://huggingface.co/datasets/lerobot/robotwin_unified/resolve/1287871839fae2296bc27b88a5457c3e1eba8e1f/videos/observation.images.cam_left_wrist/chunk-000/file-054.mp4"
+  },
+  {
+    "path": "videos/observation.images.cam_left_wrist/chunk-000/file-055.mp4",
+    "bytes": 209270802,
+    "sha256": "53f3da918e17ca735af3074045ad9adc9b8c3c1404ea0828be6a735b86915996",
+    "url": "https://huggingface.co/datasets/lerobot/robotwin_unified/resolve/1287871839fae2296bc27b88a5457c3e1eba8e1f/videos/observation.images.cam_left_wrist/chunk-000/file-055.mp4"
+  },
+  {
+    "path": "videos/observation.images.cam_left_wrist/chunk-000/file-056.mp4",
+    "bytes": 209306634,
+    "sha256": "f4dae38033c6f388099c0fccd2060587bfd18582c2722cb046e8380a55102be2",
+    "url": "https://huggingface.co/datasets/lerobot/robotwin_unified/resolve/1287871839fae2296bc27b88a5457c3e1eba8e1f/videos/observation.images.cam_left_wrist/chunk-000/file-056.mp4"
+  },
+  {
+    "path": "videos/observation.images.cam_left_wrist/chunk-000/file-057.mp4",
+    "bytes": 40899169,
+    "sha256": "4803b8b720ea4c891246b7b07bb2c12628533477267053406d4a6028fe5b75f5",
+    "url": "https://huggingface.co/datasets/lerobot/robotwin_unified/resolve/1287871839fae2296bc27b88a5457c3e1eba8e1f/videos/observation.images.cam_left_wrist/chunk-000/file-057.mp4"
+  },
+  {
+    "path": "videos/observation.images.cam_right_wrist/chunk-000/file-059.mp4",
+    "bytes": 55579730,
+    "sha256": "40910ab5442e5d7fca09bd83e311dc104f06502aee5c59a83ccd1be88bb8a2a5",
+    "url": "https://huggingface.co/datasets/lerobot/robotwin_unified/resolve/1287871839fae2296bc27b88a5457c3e1eba8e1f/videos/observation.images.cam_right_wrist/chunk-000/file-059.mp4"
+  },
+  {
+    "path": "videos/observation.images.cam_right_wrist/chunk-000/file-060.mp4",
+    "bytes": 209402056,
+    "sha256": "7a75c755d5766233b26132293a88c3d4110218c221af3af3dd71659a30ba2066",
+    "url": "https://huggingface.co/datasets/lerobot/robotwin_unified/resolve/1287871839fae2296bc27b88a5457c3e1eba8e1f/videos/observation.images.cam_right_wrist/chunk-000/file-060.mp4"
+  },
+  {
+    "path": "videos/observation.images.cam_right_wrist/chunk-000/file-061.mp4",
+    "bytes": 209189859,
+    "sha256": "3a92c47829ac01e715518f7fc4a4ae2e7e3d0256806e67934823ba67caec402d",
+    "url": "https://huggingface.co/datasets/lerobot/robotwin_unified/resolve/1287871839fae2296bc27b88a5457c3e1eba8e1f/videos/observation.images.cam_right_wrist/chunk-000/file-061.mp4"
+  },
+  {
+    "path": "videos/observation.images.cam_right_wrist/chunk-000/file-062.mp4",
+    "bytes": 79720921,
+    "sha256": "ec15f8f68424914219917ebf1aab6a9ed4451491d509cd355ce2080677154d6c",
+    "url": "https://huggingface.co/datasets/lerobot/robotwin_unified/resolve/1287871839fae2296bc27b88a5457c3e1eba8e1f/videos/observation.images.cam_right_wrist/chunk-000/file-062.mp4"
+  }
+]

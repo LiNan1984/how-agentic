@@ -1,0 +1,8 @@
+openai==2.54.0
+httpx==0.28.1
+sympy==1.14.0
+autogen-agentchat==0.7.5
+autogen-ext[mcp,openai]==0.7.5
+mcp==1.30.0
+mcp-server-calculator==0.2.1
+pyarrow==21.0.0

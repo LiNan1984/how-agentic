@@ -1,0 +1,9 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>Agent Workspace</title>
+<style>*{box-sizing:border-box}body{margin:0;background:#edf0e7;color:#264338;font:15px/1.8 sans-serif;padding:44px 30px}small{letter-spacing:3px;font-size:10px;color:#73917a}h1{font-size:30px;line-height:1.4;font-weight:500;margin:22px 0}p{color:#7d8f7e;font-size:13px}.orb{width:76px;height:76px;display:grid;place-items:center;border:1px solid #bacbb7;border-radius:19px;background:#dce6cf;font-size:38px;color:#5e7e5f;margin:25px 0}section{border-top:1px solid #cfd9c9;margin-top:30px;padding-top:18px}b{font-weight:500}li{font:13px/2 monospace;color:#587263}footer{margin-top:36px;font-size:11px;color:#93a18d}</style>
+<small>AGENT WORKSPACE</small><div class="orb">▧</div><h1>工作空间已就绪。<br>接下来，交给 Agent。</h1>
+<p>右侧终端显示实际工具操作和命令输出。<br>网页生成后，这个浏览器会打开作品。</p>
+<section><b>交付目录 /workspace/output</b><ul id="files"><li>等待任务文件</li></ul></section>
+<footer>独立 Linux 环境 · 网络受限 · 文件持续保留</footer>
+<script>
+async function inspect(){try{const page=await fetch('/index.html',{method:'HEAD',cache:'no-store'});if(page.ok){location.replace('/index.html');return}const html=await(await fetch('/',{cache:'no-store'})).text();const doc=new DOMParser().parseFromString(html,'text/html');const names=[...doc.querySelectorAll('li a')].map(a=>a.textContent).filter(x=>!x.startsWith('.')&&x!=='__pycache__/');if(names.length){document.querySelector('#files').replaceChildren(...names.map(name=>{const li=document.createElement('li');li.textContent=name;return li}))}}catch(e){}setTimeout(inspect,2000)}inspect();
+</script></html>

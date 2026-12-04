@@ -1,0 +1,11 @@
+-c constraints-train.txt
+# Linux / WSL2, Python 3.10. Install the CUDA wheels specified in ENVIRONMENT.md.
+lerobot[smolvla]==0.4.4
+torch==2.7.1
+torchvision==0.22.1
+torchcodec==0.4.0
+transformers==4.57.6
+numpy==2.2.6
+pandas==2.3.3
+pyarrow==25.0.1
+requests==2.34.2

@@ -1,0 +1,128 @@
+[
+  {
+    "path": "bundle.json",
+    "url": "https://huggingface.co/jjyaoao/how-agentic-food-shop-smolvla/resolve/8dfe805a12e047a13ca7b42d88e340047a00769b/bundle.json",
+    "bytes": 2636,
+    "sha256": "f20f80257395beca3d76d527c07a41188bcc9eb5de805432f85ebdf0c45d6058"
+  },
+  {
+    "path": "evaluation.md",
+    "url": "https://huggingface.co/jjyaoao/how-agentic-food-shop-smolvla/resolve/8dfe805a12e047a13ca7b42d88e340047a00769b/evaluation.md",
+    "bytes": 3876,
+    "sha256": "9a4545750cc5611b1244352cc96e7775101fc1a3e5e770fa3877b2343d999bbb"
+  },
+  {
+    "path": "LICENSE",
+    "url": "https://huggingface.co/jjyaoao/how-agentic-food-shop-smolvla/resolve/8dfe805a12e047a13ca7b42d88e340047a00769b/LICENSE",
+    "bytes": 11560,
+    "sha256": "3ddf9be5c28fe27dad143a5dc76eea25222ad1dd68934a047064e56ed2fa40c5"
+  },
+  {
+    "path": "MODEL_SOURCES.md",
+    "url": "https://huggingface.co/jjyaoao/how-agentic-food-shop-smolvla/resolve/8dfe805a12e047a13ca7b42d88e340047a00769b/MODEL_SOURCES.md",
+    "bytes": 1215,
+    "sha256": "a8d9350df23afd0644c91e09cca425577936b668aa59f0032eadd3ebdce7f9eb"
+  },
+  {
+    "path": "README.md",
+    "url": "https://huggingface.co/jjyaoao/how-agentic-food-shop-smolvla/resolve/8dfe805a12e047a13ca7b42d88e340047a00769b/README.md",
+    "bytes": 1911,
+    "sha256": "a014eaadd3414a4319780da7a1df8746063288529b0fc229fbe711728314f51a"
+  },
+  {
+    "path": "train-stats.json",
+    "url": "https://huggingface.co/jjyaoao/how-agentic-food-shop-smolvla/resolve/8dfe805a12e047a13ca7b42d88e340047a00769b/train-stats.json",
+    "bytes": 3023,
+    "sha256": "a760d0f98764f421db6ab5b263f9297b92be395dc755c8f1c16a171386bb5717"
+  },
+  {
+    "path": "licenses/Apache-2.0.txt",
+    "url": "https://huggingface.co/jjyaoao/how-agentic-food-shop-smolvla/resolve/8dfe805a12e047a13ca7b42d88e340047a00769b/licenses/Apache-2.0.txt",
+    "bytes": 11560,
+    "sha256": "3ddf9be5c28fe27dad143a5dc76eea25222ad1dd68934a047064e56ed2fa40c5"
+  },
+  {
+    "path": "pretrained_model/config.json",
+    "url": "https://huggingface.co/jjyaoao/how-agentic-food-shop-smolvla/resolve/8dfe805a12e047a13ca7b42d88e340047a00769b/pretrained_model/config.json",
+    "bytes": 2205,
+    "sha256": "3e415e71ffb29a30c61470297699c33e67c9fc633491e6974b539a24c7f10620"
+  },
+  {
+    "path": "pretrained_model/model.safetensors",
+    "url": "https://huggingface.co/jjyaoao/how-agentic-food-shop-smolvla/resolve/8dfe805a12e047a13ca7b42d88e340047a00769b/pretrained_model/model.safetensors",
+    "bytes": 1197789224,
+    "sha256": "60a7df9268c5367fa44cf61db07573669e36b274cd759c354a843bab059b3436"
+  },
+  {
+    "path": "processor/added_tokens.json",
+    "url": "https://huggingface.co/jjyaoao/how-agentic-food-shop-smolvla/resolve/8dfe805a12e047a13ca7b42d88e340047a00769b/processor/added_tokens.json",
+    "bytes": 4739,
+    "sha256": "74135b8664b56088c0006f1c8e848d79a8eba003411f72ebf1dc2ee96227be3a"
+  },
+  {
+    "path": "processor/chat_template.json",
+    "url": "https://huggingface.co/jjyaoao/how-agentic-food-shop-smolvla/resolve/8dfe805a12e047a13ca7b42d88e340047a00769b/processor/chat_template.json",
+    "bytes": 517,
+    "sha256": "9bc4f36b8d064f824368648472a4a09268c4bbf9bf930f04fae47f1f596dae92"
+  },
+  {
+    "path": "processor/config.json",
+    "url": "https://huggingface.co/jjyaoao/how-agentic-food-shop-smolvla/resolve/8dfe805a12e047a13ca7b42d88e340047a00769b/processor/config.json",
+    "bytes": 3767,
+    "sha256": "ea6bc1237e96247f6258de3e202e2e62b93d6f386dc47e7b36b5588bf3a15e17"
+  },
+  {
+    "path": "processor/generation_config.json",
+    "url": "https://huggingface.co/jjyaoao/how-agentic-food-shop-smolvla/resolve/8dfe805a12e047a13ca7b42d88e340047a00769b/processor/generation_config.json",
+    "bytes": 136,
+    "sha256": "34835060c9f0f74d1acb456cc72ca32746d3843d9eb5f578f9cbffac1d2eb840"
+  },
+  {
+    "path": "processor/merges.txt",
+    "url": "https://huggingface.co/jjyaoao/how-agentic-food-shop-smolvla/resolve/8dfe805a12e047a13ca7b42d88e340047a00769b/processor/merges.txt",
+    "bytes": 466391,
+    "sha256": "0b54e8aa4e53d5383e2e4bc635a56b43f9647f7b13832d5d9ecd8f82dac4f510"
+  },
+  {
+    "path": "processor/preprocessor_config.json",
+    "url": "https://huggingface.co/jjyaoao/how-agentic-food-shop-smolvla/resolve/8dfe805a12e047a13ca7b42d88e340047a00769b/processor/preprocessor_config.json",
+    "bytes": 599,
+    "sha256": "149e315d9410368e5491455bb06e0f763426e9e56cca731c13b24404a29b6374"
+  },
+  {
+    "path": "processor/processor_config.json",
+    "url": "https://huggingface.co/jjyaoao/how-agentic-food-shop-smolvla/resolve/8dfe805a12e047a13ca7b42d88e340047a00769b/processor/processor_config.json",
+    "bytes": 67,
+    "sha256": "f3ad45028447b3562b4752be0d5916d6806c1ef589091a469608dcf0faa1737c"
+  },
+  {
+    "path": "processor/special_tokens_map.json",
+    "url": "https://huggingface.co/jjyaoao/how-agentic-food-shop-smolvla/resolve/8dfe805a12e047a13ca7b42d88e340047a00769b/processor/special_tokens_map.json",
+    "bytes": 868,
+    "sha256": "2dfea2a426162316ff1567c82bc6d36d9690cd9f90455f075c77daca78b45c60"
+  },
+  {
+    "path": "processor/tokenizer.json",
+    "url": "https://huggingface.co/jjyaoao/how-agentic-food-shop-smolvla/resolve/8dfe805a12e047a13ca7b42d88e340047a00769b/processor/tokenizer.json",
+    "bytes": 3548256,
+    "sha256": "5ece781dc8d2b2f3e2f289ca0ae50b17cfc27dd27bfe7971bb8241e0b964331a"
+  },
+  {
+    "path": "processor/tokenizer_config.json",
+    "url": "https://huggingface.co/jjyaoao/how-agentic-food-shop-smolvla/resolve/8dfe805a12e047a13ca7b42d88e340047a00769b/processor/tokenizer_config.json",
+    "bytes": 28713,
+    "sha256": "8b262ec2acb7773caac7b1e59edf921671cdb4c7c815a9c714242540d3fcb531"
+  },
+  {
+    "path": "processor/vocab.json",
+    "url": "https://huggingface.co/jjyaoao/how-agentic-food-shop-smolvla/resolve/8dfe805a12e047a13ca7b42d88e340047a00769b/processor/vocab.json",
+    "bytes": 800662,
+    "sha256": "82b84012e3add4d01d12ba14442026e49b8cbbaead1f79ecf3d919784f82dc79"
+  },
+  {
+    "path": "release.json",
+    "url": "https://huggingface.co/jjyaoao/how-agentic-food-shop-smolvla/resolve/8dfe805a12e047a13ca7b42d88e340047a00769b/release.json",
+    "bytes": 5009,
+    "sha256": "5098404befaf81c5328c1089f0d9a90392ea52423123ff5b8f73d459abf827fc"
+  }
+]

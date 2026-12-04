@@ -1,0 +1,21 @@
+{
+  "state": "complete",
+  "base_url": "https://image.kuaipao.pro",
+  "model": "doubao-seedance-2.0-特价",
+  "seconds": 5,
+  "resolution": "720p",
+  "prompt": "五秒固定中景。咕铛先认真看台面，2秒左右郑重点头一次，随后低头看向画面右下方，最后保持视线。当前构图没有白盘、餐罩和杯面；不要生成食物。保持角色、帽子和厨房外观，无对白无字幕。\n",
+  "input_sha256": "1d5d53f386873b42bb856cfa78415d80baff32c11ccfc0832684143b2459b474",
+  "attempts": 1,
+  "created": 1794145500.6219914,
+  "reference_semantics": "reference_image_not_guaranteed_first_frame",
+  "http_status": 200,
+  "task_id": "task_3JbA0Fz8nACmU2gak1qWIljFVqSoX0mA",
+  "returned_model": "doubao-seedance-2.0-特价",
+  "last_polled": 1794145898.2625587,
+  "remote_status": "completed",
+  "usage": null,
+  "expires_at": 1794232263,
+  "output": "s01-video-v1.mp4",
+  "output_sha256": "bdf17366a4a38dcf776f882e4e59d1bafcd4801ea4d82e5bb8d9e1ba9a064c92"
+}

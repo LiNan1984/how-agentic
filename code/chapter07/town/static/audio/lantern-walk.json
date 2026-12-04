@@ -1,0 +1,12 @@
+{
+  "title": "灯下散步",
+  "duration_seconds": 48,
+  "bpm": 80,
+  "sample_rate": 24000,
+  "channels": 2,
+  "peak": 0.62,
+  "rms_dbfs": -16.77,
+  "loop_boundary_step": 0.0009787642405252703,
+  "bytes": 4608044,
+  "source": "original score and additive synthesis in make_music.py"
+}

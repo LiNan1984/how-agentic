@@ -1,0 +1,21 @@
+{
+  "state": "complete",
+  "base_url": "https://image.kuaipao.pro",
+  "model": "doubao-seedance-2.0-特价",
+  "seconds": 5,
+  "resolution": "720p",
+  "prompt": "五秒固定正面中景，从已确认的关闭餐罩参考构图开始；这是s02之后剪辑切入的新机位，不模拟摄影机运动。咕铛近侧短翅膀始终接触餐罩侧环，另一翅膀叉腰。它郑重地看向餐罩，轻微呼吸后保持停顿。侧环在自然可达范围，翅膀不伸长。不抓顶部球钮，不抬罩，盘罩均不移动，食物全程不可见。最后一秒保持姿态，供下一镜动作接续。 安静厨房环境，仅轻微自然环境声；没有说话、歌唱、背景音乐或观众声。\n",
+  "input_sha256": "19b6a67f8dc59f35edc9fae804769fd0f80c049a399b9e5b512c4a5682682644",
+  "attempts": 1,
+  "created": 1794145773.2787545,
+  "reference_semantics": "reference_image_not_guaranteed_first_frame",
+  "http_status": 200,
+  "task_id": "task_aD8HmeiQAhdnUfApC7G40mKRSyu0uoV1",
+  "returned_model": "doubao-seedance-2.0-特价",
+  "last_polled": 1794146034.9143183,
+  "remote_status": "completed",
+  "usage": null,
+  "expires_at": 1794232422,
+  "output": "s03-video-v1.mp4",
+  "output_sha256": "64f6d4ef47c76dc37489d6f105ca573a968e56f7b9ed97e4f4d21d70864f2f19"
+}

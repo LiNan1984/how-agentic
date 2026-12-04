@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>咕铛的厨房 · 片场放映室</title>
+<style>
+:root{color-scheme:dark;font-family:system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;background:#122322;color:#f7f0e4}*{box-sizing:border-box}body{margin:0}main{max-width:1040px;margin:auto;padding:28px 24px 48px}a{color:#e9c88d;text-underline-offset:4px}nav{display:flex;justify-content:space-between;gap:16px;font-size:14px;margin-bottom:44px}.eyebrow{font-size:12px;letter-spacing:.14em;color:#dfb67a}h1{font-size:clamp(28px,5vw,48px);line-height:1.2;margin:10px 0 16px}p{line-height:1.8;color:#c5cfcb;max-width:760px}.player{margin:28px 0 20px;border:1px solid #41524a;border-radius:18px;overflow:hidden;background:#080f0e}video{display:block;width:100%;aspect-ratio:16/9;background:#080f0e}.timeline{display:grid;grid-template-columns:2fr 5fr 3fr 7fr;gap:8px}button{appearance:none;text-align:left;cursor:pointer;font:inherit;border:1px solid #52645b;border-radius:10px;background:#233a33;color:#f5eddf;padding:14px 12px;min-width:0}button:hover,button:focus-visible,button[aria-current="step"]{background:#384d3d;border-color:#e9c88d}button:focus-visible,a:focus-visible{outline:2px solid #e9c88d;outline-offset:4px}button strong{display:block;font-size:15px;margin-top:5px}button span{font-size:12px;color:#c3d1c7}.note{font-size:14px;margin-top:24px}.links{display:flex;gap:24px;flex-wrap:wrap;margin-top:24px}#play-status{min-height:24px;font-size:13px;color:#e9c88d;margin:10px 0}footer{border-top:1px solid #3d5148;margin-top:32px;padding-top:18px;font-size:13px;color:#a7bbb0}@media(max-width:600px){main{padding:20px 16px 32px}nav{margin-bottom:30px}.timeline{grid-template-columns:1fr 1fr}button{min-height:76px}.player{border-radius:12px}h1{font-size:30px}}
+</style></head>
+<body><main>
+<nav><a href="/">← 回到片场</a><span>第六章 · 多智能体协作</span></nav>
+<div class="eyebrow">GUDANG'S KITCHEN</div><h1>咕铛的厨房：大厨的秘密</h1>
+<p>一位过分郑重的小鸟主厨，正在准备一顿“盛宴”。先看这段短片，再沿着分镜、素材和剪辑记录，看看它是怎样做出来的。</p>
+<div class="player"><video id="film" controls playsinline preload="metadata" poster="/showcase/media/poster.png" src="/showcase/media/film.mp4" aria-label="咕铛的厨房，17秒短片"></video></div>
+<div class="timeline" aria-label="点击跳转到对应段落">
+<button type="button" data-start="0"><span>00—02 秒 · 2秒</span><strong>主厨准备</strong></button>
+<button type="button" data-start="2"><span>02—07 秒 · 5秒</span><strong>倒水料理</strong></button>
+<button type="button" data-start="7"><span>07—10 秒 · 3秒</span><strong>隆重等待</strong></button>
+<button type="button" data-start="10"><span>10—17 秒 · 7秒</span><strong>揭晓反差</strong></button>
+</div>
+<p id="play-status" role="status">点击播放，或选择一个段落。</p>
+<p class="note">每段时长随动作与节奏安排：准备从简，倒水交代过程，揭晓留出反应时间。编剧、分镜与审阅成员共同推进，参考图和实际视频仍经过协调者检查与剪辑调整。</p>
+<p class="note">声音采用基础配乐与本地合成拟音，包括倒水和金属餐罩声，没有加入真人笑声。画面、声音和剪辑仍需要实际观看与试听。</p>
+<div class="links"><a href="/showcase/guide" target="_blank" rel="noopener">打开配套指南 ↗</a><a href="/showcase/media/film.mp4" download="gudang-story.mp4">下载这版短片</a></div>
+<footer>这里播放已有的本地作品，不调用生成服务。制作与修改方法见配套指南。</footer>
+</main>
+<script>
+const film=document.querySelector('#film'), buttons=[...document.querySelectorAll('[data-start]')], status=document.querySelector('#play-status');
+for(const button of buttons){button.addEventListener('click',()=>{const seek=()=>{film.currentTime=Number(button.dataset.start);status.textContent='已定位：'+button.querySelector('strong').textContent+'。点击播放器播放。';};if(film.readyState>=1)seek();else film.addEventListener('loadedmetadata',seek,{once:true});});}
+film.addEventListener('timeupdate',()=>{const at=film.currentTime;buttons.forEach((button,i)=>{if(at>=Number(button.dataset.start)&&(i===buttons.length-1||at<Number(buttons[i+1].dataset.start)))button.setAttribute('aria-current','step');else button.removeAttribute('aria-current');});});
+film.addEventListener('error',()=>{status.textContent='未能加载本地视频，请检查配套素材是否完整。';});
+</script></body></html>

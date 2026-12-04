@@ -1,0 +1,13 @@
+-c constraints-sim.txt
+# Simulation and browser workbench: Python 3.10, native Windows Vulkan.
+sapien==3.0.3
+numpy==1.26.4
+opencv-python==4.11.0.86
+pillow==12.3.0
+transforms3d==0.4.2
+trimesh==5.2.2
+scipy==1.15.3
+pyyaml==6.0.4
+requests==2.34.2
+h5py==3.16.0
+matplotlib==3.10.8

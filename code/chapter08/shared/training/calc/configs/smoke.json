@@ -1,0 +1,19 @@
+{
+  "data.train_batch_size": 8,
+  "actor_rollout_ref.rollout.n": 2,
+  "actor_rollout_ref.rollout.log_prob_micro_batch_size_per_gpu": 1,
+  "actor_rollout_ref.rollout.gpu_memory_utilization": 0.4,
+  "actor_rollout_ref.actor.ppo_mini_batch_size": 8,
+  "actor_rollout_ref.actor.ppo_micro_batch_size_per_gpu": 1,
+  "actor_rollout_ref.ref.log_prob_micro_batch_size_per_gpu": 1,
+  "trainer.logger": [
+    "console"
+  ],
+  "trainer.total_training_steps": 1,
+  "trainer.val_before_train": true,
+  "actor_rollout_ref.rollout.val_kwargs.n": 1,
+  "trainer.save_freq": 1,
+  "trainer.test_freq": 1,
+  "agentlightning.trace_aggregator.trajectory_max_prompt_length": 4096,
+  "agentlightning.trace_aggregator.trajectory_max_response_length": 4096
+}

@@ -1,0 +1,7 @@
+# 倒水参考图
+
+方式：Codex内置图像生成。输入为`s02-keyframe-v1.png`，约束同一角色、壶、厨房材质和光线；输出`s02-pour-keyframe-v2.png`，用于新的倒水动作。
+
+One 16:9 cinematic close-up still, the opening instant of a pouring action in Gudang's Kitchen. Use the attached reference for EXACT original dusty blue felt bird body and brick-red apron, metal kettle design with black arch handle, wood worktop, dark teal kitchen and warm left light. CHANGE THE ACTION AND COMPOSITION: the bird's short rounded felt wing is gripping the LEFT SIDE of the kettle's black arch handle, visibly supporting it; the other end of that wing is attached to the bird body cropped at the LEFT edge. The small kettle is LIFTED off the worktop, gently tilted with its spout pointing down-left toward the BOTTOM edge of this close shot, ready to pour. The spout ends very close to the lower edge so the receiving container is entirely OUTSIDE the image below the crop. No water yet; this is immediately before a short continuous pour. The background counter is behind the suspended kettle, not under the spout. Only the nearby cropped body/apron/wing, kettle and softly blurred kitchen are shown. No head, hat, spoon, plate, cloche, noodles, cup, food, visible receiver, labels, writing or second character. Make the handle grip and attached short wing physically clear, no human fingers or floating hand. Handmade felt stop-motion look, beautiful restrained warm lighting, same kettle proportions, no collage.
+
+生成后检查：短翅膀连接角色并接触水壶把手；壶已提起和倾斜；壶嘴邻近画面下沿，接水容器留在画外。参考图只约束起始构图，实际连续水流与停止动作需看视频。

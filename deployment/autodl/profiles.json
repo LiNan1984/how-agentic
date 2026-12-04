@@ -1,0 +1,269 @@
+{
+  "schema_version": 1,
+  "release_status": "preparation_not_published",
+  "profiles": [
+    {
+      "chapter": "01",
+      "entry": "code/chapter01/README.md",
+      "python": "3.13",
+      "requirements": [
+        "code/chapter01/requirements-lock.txt"
+      ],
+      "autodl_verified": false,
+      "image_selection": "candidate_after_linux_acceptance",
+      "validation_plan": "Verify Python 3.13 clean installation and the manuscript main.py entry with real APIs. Existing local HTTP tests do not establish remote service acceptance.",
+      "source_included": true,
+      "run_entry": "code/chapter01/travel_assistant/main.py",
+      "runtime_scope": "Linux CPU with model/search APIs; included in environment preparation, clean-instance acceptance pending.",
+      "source_excludes": [
+        "code/chapter01/1-1_request_execution",
+        "code/chapter01/1-2_feedback_visibility",
+        "code/chapter01/1-3_execution_control",
+        "code/chapter01/trace_loop.py"
+      ],
+      "image_source_included": true
+    },
+    {
+      "chapter": "02",
+      "entry": "code/chapter02/README.md",
+      "python": "3.13",
+      "requirements": [
+        "code/chapter02/travel_assistant/requirements-lock.txt"
+      ],
+      "autodl_verified": false,
+      "image_selection": "candidate_after_linux_acceptance",
+      "validation_plan": "Validate the revised composition on a clean CPU image; live API outcomes are checked separately from local component tests.",
+      "source_included": true,
+      "run_entry": "code/chapter02/travel_assistant/run.py",
+      "separate_profiles": [],
+      "lessons": [
+        "2-1_validation_update",
+        "2-2_result_recovery",
+        "2-3_mcp_connection",
+        "2-4_skill_adoption",
+        "2-5_tool_visibility"
+      ],
+      "learning_path": [
+        "code/chapter02/travel_assistant/README.md",
+        "code/chapter02/2-1_validation_update/README.md",
+        "code/chapter02/2-2_result_recovery/README.md",
+        "code/chapter02/2-3_mcp_connection/README.md",
+        "code/chapter02/2-4_skill_adoption/README.md",
+        "code/chapter02/2-5_tool_visibility/README.md"
+      ],
+      "runtime_scope": "Linux CPU with model/search APIs; included in environment preparation, clean-instance acceptance pending.",
+      "composition": "Labs import the chapter travel_assistant modules; each chapter is independently runnable.",
+      "image_source_included": true
+    },
+    {
+      "chapter": "03",
+      "entry": "code/chapter03/README.md",
+      "python": "3.13",
+      "requirements": [
+        "code/chapter03/travel_assistant/requirements-lock.txt"
+      ],
+      "main_case": {
+        "entry": "code/chapter03/travel_assistant/README.md",
+        "run_entry": "code/chapter03/travel_assistant/run.py",
+        "python": "3.13.9",
+        "lock": "code/chapter03/travel_assistant/uv.lock",
+        "requirements": "code/chapter03/travel_assistant/requirements-lock.txt",
+        "mcp_requirements": "code/chapter03/travel_assistant/requirements-mcp-lock.txt",
+        "validation": "Local component and inheritance checks passed, including 32 plugin combinations, four retrieval modes with actual local weights, memory lifecycle and three update scenarios. The live branch passed deterministic integration checks; real API answer quality and clean Linux installation remain unverified."
+      },
+      "separate_profiles": [
+        "3-1_tokenization",
+        "3-3_kv_reuse"
+      ],
+      "autodl_verified": false,
+      "image_selection": "candidate_after_acceptance",
+      "validation_plan": "Validate the revised composition on a clean CPU image; live API outcomes are checked separately from local component tests.",
+      "lessons": [
+        "3-1_tokenization",
+        "3-2_context_recovery",
+        "3-3_kv_reuse",
+        "3-4_prefix_cache"
+      ],
+      "learning_path": [
+        "code/chapter03/travel_assistant/README.md",
+        "code/chapter03/3-1_tokenization/README.md",
+        "code/chapter03/3-2_context_recovery/README.md",
+        "code/chapter03/3-3_kv_reuse/README.md",
+        "code/chapter03/3-4_prefix_cache/README.md"
+      ],
+      "composition": "Labs import the chapter travel_assistant modules; each chapter is independently runnable."
+    },
+    {
+      "chapter": "04",
+      "entry": "code/chapter04/README.md",
+      "python": "3.13",
+      "requirements": [
+        "code/chapter04/travel_assistant/requirements-lock.txt"
+      ],
+      "separate_profiles": [],
+      "autodl_verified": false,
+      "image_selection": "candidate_after_acceptance",
+      "validation_plan": "Validate the revised composition on a clean CPU image; live API outcomes are checked separately from local component tests.",
+      "run_entry": "code/chapter04/travel_assistant/run.py",
+      "main_case": {
+        "entry": "code/chapter04/travel_assistant/README.md",
+        "run_entry": "code/chapter04/travel_assistant/run.py",
+        "python": "3.13.9",
+        "lock": "code/chapter04/travel_assistant/uv.lock",
+        "requirements": "code/chapter04/travel_assistant/requirements-lock.txt",
+        "mcp_requirements": "code/chapter04/travel_assistant/requirements-mcp-lock.txt",
+        "validation": "Local 12 component tests passed; real map MCP + local guide + memory + context assembly verified. This combined check makes no LLM call; clean Linux installation and answer quality are checked separately."
+      },
+      "composition": "Inherits the map MCP, Skill, registry, model client and context components, then adds local retrieval and persistent memory.",
+      "optional_requirements": {
+        "retrieval": "code/chapter04/travel_assistant/requirements-retrieval.txt",
+        "mcp": "code/chapter04/travel_assistant/requirements-mcp.txt"
+      },
+      "components": {
+        "lexical": "rank-bm25==0.2.2",
+        "semantic": "sentence-transformers==6.3.0",
+        "memory": "stdlib sqlite3"
+      },
+      "lab_entries": [
+        "code/chapter04/4-1_semantic_retrieval/README.md",
+        "code/chapter04/4-2_grounded_answers/README.md",
+        "code/chapter04/4-3_conversation_memory/README.md"
+      ]
+    },
+    {
+      "chapter": "05",
+      "entry": "code/chapter05/README.md",
+      "python": "3.12",
+      "requirements": [
+        "code/chapter05/feya/requirements.txt",
+        "code/chapter05/5-5_memory_writer/requirements.txt"
+      ],
+      "separate_profiles": [
+        "topic_experiments",
+        "memory_writer_gpu"
+      ],
+      "autodl_verified": false,
+      "image_selection": "candidate_after_acceptance",
+      "training_validation": "Memory writer SFT trained and evaluated on H20; Feya integration verified; clean-instance image installation pending.",
+      "execution_validation": {
+        "experiment": "5-5",
+        "status": "trained_and_integrated",
+        "entry": "code/chapter05/5-5_memory_writer/README.md",
+        "training_run": true,
+        "feya_integration_verified": true,
+        "final_test_run": true,
+        "clean_instance_install": false,
+        "include_training_in_image": true
+      }
+    },
+    {
+      "chapter": "06",
+      "entry": "code/chapter06/README.md",
+      "python": "3.12",
+      "requirements": [
+        "code/chapter06/film_studio/requirements.txt"
+      ],
+      "system_tools": [
+        "ffmpeg"
+      ],
+      "autodl_verified": false,
+      "image_selection": "candidate_after_linux_acceptance",
+      "image_source_included": true
+    },
+    {
+      "chapter": "07",
+      "entry": "code/chapter07/README.md",
+      "python": "3.12",
+      "requirements": [],
+      "autodl_verified": false,
+      "image_selection": "candidate_after_linux_acceptance",
+      "image_source_included": true
+    },
+    {
+      "chapter": "08",
+      "entry": "code/chapter08/README.md",
+      "python": "3.12",
+      "separate_profiles": [
+        "calculator_grpo",
+        "returns_gigpo"
+      ],
+      "status": "training_and_test_completed_reader_package_checks_passed_clean_install_pending",
+      "execution_validation": {
+        "date": "2026-11-30",
+        "gpu": "H20 96GB",
+        "calculator_train_dev_test_export": true,
+        "returns_native_gigpo_train_dev_test_export": true,
+        "local_model_backups_verified": true,
+        "reader_cpu_environment_check": true,
+        "reader_training_plans_checked_on_server": true,
+        "reader_package_gpu_execution": false,
+        "clean_instance_install": false,
+        "results": "code/chapter08/RESULTS.md"
+      },
+      "autodl_verified": false,
+      "image_selection": "priority",
+      "lessons": [
+        "8-1_calculator_grpo",
+        "8-2_returns_environment",
+        "8-3_returns_gigpo",
+        "8-4_customer_revision"
+      ]
+    },
+    {
+      "chapter": "09",
+      "entry": "code/chapter09/README.md",
+      "python": "3.10",
+      "requirements": [
+        "code/chapter09/requirements-train.txt"
+      ],
+      "install_together": false,
+      "system_tools": [
+        "ffmpeg"
+      ],
+      "capabilities": [
+        "CUDA_training",
+        "model_inference"
+      ],
+      "autodl_verified": false,
+      "image_selection": "training_and_inference_after_acceptance",
+      "source_included": true,
+      "training_entry": "code/chapter09/autodl/README.md",
+      "status": "cloud_training_entry_prepared_gpu_execution_pending",
+      "runtime_scope": {
+        "cloud": [
+          "training",
+          "model_inference",
+          "offline_validation",
+          "policy_export"
+        ],
+        "local": [
+          "simulation",
+          "closed_loop_evaluation",
+          "interactive_food_shop"
+        ]
+      },
+      "image_source_included": true
+    },
+    {
+      "chapter": "10",
+      "entry": "code/chapter10/README.md",
+      "python": "3.12",
+      "requirements": [],
+      "system_tools": [
+        "docker"
+      ],
+      "status": "outside_image_scope",
+      "autodl_verified": false,
+      "image_selection": "excluded",
+      "source_included": true,
+      "runtime_scope": "Reading source only; Docker runtime and sandbox images are excluded. Run on a separate Docker-capable host.",
+      "image_source_included": true
+    }
+  ],
+  "scope": "linux_projects_and_experiments_without_docker_or_simulation",
+  "image_excluded_capabilities": [
+    "docker_sandbox",
+    "robot_simulation",
+    "interactive_robot_rendering"
+  ]
+}

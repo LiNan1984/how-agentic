@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 630">
+<defs>
+ <linearGradient id="water" x2="1" y2="1"><stop stop-color="#487a85"/><stop offset="1" stop-color="#2d616e"/></linearGradient>
+ <linearGradient id="roof" x2="0" y2="1"><stop stop-color="#c69560"/><stop offset="1" stop-color="#a8764c"/></linearGradient>
+ <pattern id="stars" width="160" height="130" patternUnits="userSpaceOnUse"><circle cx="26" cy="30" r="1.1" fill="#aec5b2" opacity=".45"/><circle cx="124" cy="86" r="1.4" fill="#aec5b2" opacity=".25"/></pattern>
+ <g id="pine"><path d="M0 5V-35" stroke="#254c47" stroke-width="7"/><path d="M-23-15 0-60 23-15Z" fill="#3c6d59"/><path d="M-18-35 0-71 18-35Z" fill="#4e7c62"/></g>
+ <g id="bush"><ellipse rx="24" ry="13" fill="#315a4a"/><circle cy="-9" r="16" fill="#5a7f5b"/><circle cx="-14" cy="-5" r="11" fill="#6a8862"/><circle cx="13" cy="-7" r="12" fill="#6c8c61"/></g>
+ <g id="lamp"><ellipse cy="6" rx="20" ry="7" fill="#e3c57d" opacity=".09"/><path d="M0 3V-40" stroke="#d5bd7b" stroke-width="4"/><path d="M-7-41H7L6-54H-6Z" fill="#f2d68e"/><path d="M-10-54H10L0-62Z" fill="#6e7d60"/><circle cy="-46" r="18" fill="#f7dd91" opacity=".07"/></g>
+ <g id="lantern"><path d="M0-10V-17M0 10V16" stroke="#caa168" stroke-width="2"/><ellipse rx="9" ry="12" fill="#e6ba70"/><path d="M-4-9Q-7 0-4 9M4-9Q7 0 4 9" fill="none" stroke="#f8dd9e" opacity=".65"/></g>
+ <g id="window"><rect x="-12" y="-17" width="24" height="31" rx="3" fill="#eaca83"/><path d="M0-17V14M-12-2H12" stroke="#766c53" stroke-width="3"/></g>
+ <g id="tree"><ellipse cy="9" rx="32" ry="13" fill="#1e3f3d" opacity=".5"/><path d="M0 4V-42" stroke="#826f50" stroke-width="9"/><circle cx="-12" cy="-42" r="25" fill="#54785b"/><circle cx="13" cy="-45" r="28" fill="#66865d"/><circle cx="-3" cy="-64" r="23" fill="#789161"/></g>
+</defs>
+<rect width="900" height="630" fill="#223f48"/><rect width="900" height="630" fill="url(#stars)"/>
+<circle cx="755" cy="58" r="23" fill="#d8d8b2"/><circle cx="764" cy="50" r="23" fill="#223f48"/>
+<path d="M25 311Q20 190 142 150L285 121Q440 90 555 130L745 153Q849 176 850 303L817 475Q721 557 550 564L330 546 137 490Q48 446 25 311" fill="#1b353d"/>
+<path d="M43 287Q40 180 155 143L302 114Q445 89 565 123L750 149Q843 173 847 289L805 456Q710 531 548 540L333 522 150 473Q65 430 43 287" fill="#476856"/>
+<path d="M73 281Q70 197 170 167L310 139Q450 115 565 146L735 170Q813 189 818 283L777 436Q690 503 546 514L340 496 170 450Q92 415 73 281" fill="#55765c"/>
+<path d="M68 369Q195 383 271 413T469 450Q583 468 657 422T821 356L809 424Q755 480 654 487T469 506Q327 481 259 461T111 425Z" fill="url(#water)"/>
+<path d="M102 390Q198 405 264 431M369 469Q421 486 475 484M593 476Q628 473 658 461M700 436Q744 414 780 405" fill="none" stroke="#80a8a4" stroke-width="3" opacity=".45"/>
+<path d="M176 280 375 310 458 287 696 288M451 288 490 397 591 467M372 310 299 402" fill="none" stroke="#83977a" stroke-width="37" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M176 280 375 310 458 287 696 288M451 288 490 397 591 467M372 310 299 402" fill="none" stroke="#b2b396" stroke-width="27" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M283 384 321 395 300 441 263 430Z" fill="#967e59" stroke="#6d6d50" stroke-width="3"/><path d="M282 394 314 404M277 404 309 414M272 415 304 425" stroke="#d1b486" stroke-width="3"/>
+<path d="M503 415 534 401 568 451 534 465Z" fill="#967e59" stroke="#6d6d50" stroke-width="3"/><path d="M512 420 540 409M519 431 547 420M526 442 555 431" stroke="#d1b486" stroke-width="3"/>
+<!-- Clock square -->
+<ellipse cx="438" cy="308" rx="99" ry="44" fill="#42614e"/><ellipse cx="438" cy="299" rx="91" ry="41" fill="#a8ae8d"/><ellipse cx="438" cy="299" rx="67" ry="29" fill="#bec0a0"/>
+<path d="M405 284V173H464V284" fill="#d2c4a0"/><path d="M464 173 484 164V272L464 284" fill="#9a9c7d"/>
+<path d="M393 178 433 112 480 168 464 178Z" fill="#647c71"/><path d="M433 112 455 110 495 156 480 168Z" fill="#45665f"/>
+<rect x="415" y="246" width="36" height="39" rx="17" fill="#5c7165"/><circle cx="435" cy="205" r="20" fill="#f3e3b2" stroke="#8c8f6d" stroke-width="4"/><path d="M435 191V205L445 211" stroke="#536b60" stroke-width="3" fill="none"/>
+<path d="M430 112V92" stroke="#bfa66b" stroke-width="3"/><path d="M431 92 454 98 431 104" fill="#dfb66c"/>
+<use href="#lamp" x="362" y="302"/><use href="#lamp" x="512" y="305"/>
+<!-- Store -->
+<ellipse cx="199" cy="286" rx="83" ry="25" fill="#365640"/>
+<path d="M123 207H255V280H123Z" fill="#d7bd90"/><path d="M255 207 275 196V267L255 280" fill="#a59771"/>
+<path d="M106 210 135 165H249L270 210Z" fill="url(#roof)"/><path d="M135 165 152 153H266L285 195 270 210 249 165Z" fill="#8e7154"/>
+<path d="M117 218H260V237H117Z" fill="#e0c99a"/><path d="M117 218H139V237H117M161 218H183V237H161M205 218H227V237H205M249 218H260V237H249" fill="#9b7160"/>
+<rect x="173" y="241" width="32" height="40" rx="3" fill="#5a6958"/><use href="#window" x="146" y="255"/><use href="#window" x="230" y="255"/>
+<rect x="155" y="184" width="68" height="23" rx="4" fill="#f0ddab"/><text x="189" y="200" text-anchor="middle" font-family="Microsoft YaHei,sans-serif" font-size="11" fill="#6d6953">阿栗杂货铺</text>
+<path d="M109 267H137V291H109Z" fill="#a58e5f"/><path d="M114 265 118 252 123 264 130 254 134 267" fill="#8ca779"/>
+<!-- Library -->
+<ellipse cx="685" cy="269" rx="101" ry="31" fill="#355441"/>
+<path d="M605 171H754V261H605Z" fill="#c9c9ac"/><path d="M754 171 780 154V243L754 261" fill="#959f88"/>
+<path d="M585 174 667 111 773 171Z" fill="#628780"/><path d="M667 111 698 104 795 151 773 171Z" fill="#3f6d67"/>
+<path d="M659 262V213Q679 191 699 213V262Z" fill="#486960"/><path d="M679 209V261" stroke="#a2ae8b" stroke-width="3"/>
+<use href="#window" x="628" y="216"/><use href="#window" x="730" y="216"/>
+<rect x="635" y="166" width="90" height="23" rx="3" fill="#e4dbb2"/><text x="680" y="182" font-family="Microsoft YaHei,sans-serif" font-size="12" text-anchor="middle" fill="#546e60">月芽图书馆</text>
+<path d="M639 262H719L735 279H622Z" fill="#9da98b"/><path d="M629 272H727" stroke="#c5c8aa" stroke-width="3"/>
+<path d="M792 246V222M792 228 802 221" stroke="#94a17b" stroke-width="4"/><circle cx="792" cy="216" r="13" fill="#7e9b6e"/>
+<!-- Riverside pavilion and seating -->
+<ellipse cx="637" cy="463" rx="71" ry="23" fill="#45624d"/><path d="M587 420V466M669 415V459M624 403V447" stroke="#bea16f" stroke-width="7"/>
+<path d="M572 421 618 381 687 414 645 432Z" fill="#b29363"/><path d="M618 381 636 376 702 406 687 414Z" fill="#887d59"/>
+<path d="M590 450 643 466 671 452" fill="none" stroke="#c1b08c" stroke-width="6"/>
+<use href="#lantern" x="604" y="437"/><use href="#lantern" x="655" y="438"/>
+<!-- Plants -->
+<use href="#tree" x="90" y="299"/><use href="#tree" x="312" y="199"/><use href="#tree" x="794" y="332"/><use href="#tree" x="730" y="415"/>
+<use href="#pine" x="549" y="184"/><use href="#pine" x="578" y="186"/><use href="#pine" x="120" y="351"/><use href="#pine" x="159" y="367"/>
+<use href="#bush" x="353" y="369"/><use href="#bush" x="401" y="391"/><use href="#bush" x="560" y="297"/><use href="#bush" x="768" y="182"/><use href="#bush" x="202" y="438"/>
+<use href="#lamp" x="307" y="301"/><use href="#lamp" x="566" y="354"/><use href="#lamp" x="714" y="302"/><use href="#lamp" x="389" y="465"/>
+<!-- Festival string -->
+<path d="M309 236Q440 291 568 237" stroke="#b8ab7a" stroke-width="2" fill="none"/><use href="#lantern" x="341" y="253"/><use href="#lantern" x="388" y="268"/><use href="#lantern" x="489" y="268"/><use href="#lantern" x="537" y="253"/>
+<!-- Residents, simple original silhouettes -->
+<g transform="translate(272 305)"><ellipse cy="12" rx="12" ry="5" fill="#233f3c"/><path d="M-10 7V-11H10V7Z" fill="#b68b64"/><circle cy="-20" r="12" fill="#e0cda3"/><path d="M-13-22Q0-46 13-22" fill="#8b7860"/><circle cx="-4" cy="-20" r="1.5" fill="#3c594e"/><circle cx="4" cy="-20" r="1.5" fill="#3c594e"/></g>
+<g transform="translate(487 328)"><ellipse cy="12" rx="12" ry="5" fill="#233f3c"/><path d="M-10 7V-11H10V7Z" fill="#a6b67c"/><circle cy="-20" r="12" fill="#ddcfac"/><path d="M-12-25Q0-40 12-25" fill="#607b62"/><circle cx="-4" cy="-20" r="1.5" fill="#3c594e"/><circle cx="4" cy="-20" r="1.5" fill="#3c594e"/></g>
+<g transform="translate(736 288)"><ellipse cy="12" rx="12" ry="5" fill="#233f3c"/><path d="M-10 7V-11H10V7Z" fill="#8fa9a3"/><circle cy="-20" r="12" fill="#e1d4b4"/><path d="M-13-22Q0-43 13-22" fill="#687f72"/><path d="M-8-20H-1M2-20H9" stroke="#3c594e" stroke-width="3"/></g>
+<!-- Wayfinding labels -->
+<g fill="#e1e3c7" font-family="Microsoft YaHei,sans-serif" font-size="12" text-anchor="middle" letter-spacing="2"><text x="425" y="353">钟楼广场</text><text x="624" y="496">萤河岸</text></g>
+<g fill="#91b2a0" opacity=".8"><circle cx="338" cy="450" r="2"/><circle cx="464" cy="422" r="2"/><circle cx="590" cy="349" r="2"/><circle cx="191" cy="316" r="2"/><circle cx="762" cy="372" r="2"/></g>
+<text x="450" y="595" text-anchor="middle" fill="#8ca89d" font-family="Georgia,serif" font-style="italic" font-size="12" letter-spacing="3">a little light, a little better</text>
+</svg>
