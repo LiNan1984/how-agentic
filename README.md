@@ -31,7 +31,7 @@
 <strong>上篇建立共同基础，下篇提供独立的专题路线。</strong>上篇系统讲解与智能体有关的基础知识，并配套可动手操作的小实验，帮助读者在实践中理解系统设计与取舍。下篇围绕智能体记忆、多智能体协作、自进化智能体、Agentic RL、具身智能体与 Agent Infra 六个专题展开，结合完整主题项目与分阶段拆解实验，帮助读者在建立整体认识的基础上，按兴趣独立切入并深入实践。
 
 <details open>
-<summary><strong>上篇：智能体基础（第 1–4 章 · 旅行助手递进实现）</strong></summary>
+<summary><strong>上篇：智能体基础</strong></summary>
 
 前四章建议按顺序阅读，在同一个旅行助手代码上逐步增加工具组织、上下文管理、知识检索与记忆能力。
 
@@ -45,7 +45,7 @@
 </details>
 
 <details open>
-<summary><strong>下篇：专题设计与实践（第 5–10 章 · 主题项目与拆解实验）</strong></summary>
+<summary><strong>下篇：专题设计与实践</strong></summary>
 
 掌握共同基础后，可以按兴趣任选一章切入。阅读与实践建议见[下篇导读](docs/zh/part02/introduction.md)。
 
