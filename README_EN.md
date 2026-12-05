@@ -88,9 +88,16 @@ For hands-on practice, the `code/` directory provides complete runnable implemen
 
 ## 🙏 Contributors
 
-We welcome contributions via Issues and PRs to keep improving this project! Beyond routine errata and code improvements, the repository supports two forms of content co-creation: authoring new chapter tracks for uncovered agent research areas, and contributing standalone topic articles within existing tracks (presenting your own paper or guiding readers through reproducing a key method). Main chapters trace the conceptual arc, while topic articles dive deep into mechanisms and experiments. See the [Part II Guide](docs/en/part02/introduction.md) and [Contributing Guide](CONTRIBUTING.md) for details.
+As a continuously evolving open-source handbook, we welcome every learner and builder to get involved:
 
-### Special Thanks (in no particular order)
+- If you run into errata, code bugs, or study questions, feel free to open a [GitHub Issue](https://github.com/jjyaoao/how-agentic/issues/new/choose) referencing the specific section for feedback and discussion.
+- If you want to present your own paper, share a method reproduction, or pioneer an uncovered research direction, submit a [Content Co-Creation Proposal](https://github.com/jjyaoao/how-agentic/issues/new?template=03-co-creation.yml) to help enrich Part II!
+
+See the [Part II Guide](docs/en/part02/introduction.md) and [Contributing Guide](CONTRIBUTING.md) for submission conventions and details.
+
+### Special Thanks
+
+Finally, we extend our sincere thanks to the following organizations and partners for their generous support (in no particular order):
 
 <div class="table-scroll">
 <table class="supporters" width="100%">
