@@ -103,7 +103,7 @@
     <td width="25%" align="center" valign="top">
       <a href="https://www.tup.tsinghua.edu.cn/"><img src="docs/assets/supporters/tsinghua-press.svg" alt="清华大学出版社 Logo" width="180" height="72"></a>
       <p><strong>清华大学出版社</strong></p>
-      <p>感谢为本手册<br>提供出版协助。</p>
+      <p>感谢为教程<br>提供出版协助。</p>
     </td>
     <td width="25%" align="center" valign="top">
       <a href="https://www.autodl.com/"><img src="docs/assets/supporters/autodl.svg" alt="AutoDL Logo" width="180" height="72"></a>
