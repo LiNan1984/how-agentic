@@ -1,5 +1,9 @@
-# English edition
+# English Edition
 
-The English edition will be translated after the Chinese manuscript is finalized.
-This directory is reserved for that translation and is not published on the reading site.
-It will follow the same chapter paths as `docs/zh/`.
+This directory contains the English edition of **How-Agentic: Designing an AI Agent from Scratch**, following the same chapter structure as `docs/zh/`.
+
+- Project overview: [README_EN.md](../../README_EN.md)
+- Preface: [preface.md](preface.md)
+- Companion code guide: [guide/code.md](guide/code.md)
+- Part I: `part01/chapter01.md` – `part01/chapter04.md`
+- Part II: `part02/introduction.md` and `part02/chapter05.md` – `part02/chapter10.md`

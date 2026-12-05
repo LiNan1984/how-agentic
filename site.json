@@ -7,7 +7,7 @@
     },
     "en": {
       "label": "English",
-      "published": false
+      "published": true
     }
   },
   "pages": [
@@ -109,6 +109,105 @@
       "title": "第 10 章 Agent Infra",
       "file": "zh/part02/chapter10.md",
       "group": "下篇：专题设计与实践",
+      "description": ""
+    },
+    {
+      "slug": "project",
+      "title": "Project Overview",
+      "file": "en/project.md",
+      "source": "README_EN.md",
+      "group": "",
+      "description": "Overview, learning roadmap, and companion resources"
+    },
+    {
+      "slug": "preface",
+      "title": "Preface",
+      "file": "en/preface.md",
+      "group": "",
+      "description": ""
+    },
+    {
+      "slug": "code",
+      "title": "Companion Code",
+      "file": "en/guide/code.md",
+      "group": "",
+      "description": ""
+    },
+    {
+      "slug": "chapter01",
+      "title": "Chapter 1 Understanding Agents",
+      "file": "en/part01/chapter01.md",
+      "group": "Part I: Agent Fundamentals",
+      "description": ""
+    },
+    {
+      "slug": "chapter02",
+      "title": "Chapter 2 Tools and Execution",
+      "file": "en/part01/chapter02.md",
+      "group": "Part I: Agent Fundamentals",
+      "description": ""
+    },
+    {
+      "slug": "chapter03",
+      "title": "Chapter 3 Understanding Context",
+      "file": "en/part01/chapter03.md",
+      "group": "Part I: Agent Fundamentals",
+      "description": ""
+    },
+    {
+      "slug": "chapter04",
+      "title": "Chapter 4 Knowledge and Memory",
+      "file": "en/part01/chapter04.md",
+      "group": "Part I: Agent Fundamentals",
+      "description": ""
+    },
+    {
+      "slug": "part02",
+      "title": "Part II Guide",
+      "file": "en/part02/introduction.md",
+      "group": "Part II: System Design and Practice",
+      "description": ""
+    },
+    {
+      "slug": "chapter05",
+      "title": "Chapter 5 Agent Memory",
+      "file": "en/part02/chapter05.md",
+      "group": "Part II: System Design and Practice",
+      "description": ""
+    },
+    {
+      "slug": "chapter06",
+      "title": "Chapter 6 Multi-Agent Collaboration",
+      "file": "en/part02/chapter06.md",
+      "group": "Part II: System Design and Practice",
+      "description": ""
+    },
+    {
+      "slug": "chapter07",
+      "title": "Chapter 7 Self-Evolving Agents",
+      "file": "en/part02/chapter07.md",
+      "group": "Part II: System Design and Practice",
+      "description": ""
+    },
+    {
+      "slug": "chapter08",
+      "title": "Chapter 8 Agentic RL",
+      "file": "en/part02/chapter08.md",
+      "group": "Part II: System Design and Practice",
+      "description": ""
+    },
+    {
+      "slug": "chapter09",
+      "title": "Chapter 9 Embodied Agents",
+      "file": "en/part02/chapter09.md",
+      "group": "Part II: System Design and Practice",
+      "description": ""
+    },
+    {
+      "slug": "chapter10",
+      "title": "Chapter 10 Agent Infra",
+      "file": "en/part02/chapter10.md",
+      "group": "Part II: System Design and Practice",
       "description": ""
     }
   ]

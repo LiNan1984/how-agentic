@@ -12,8 +12,10 @@ def check():
     config = json.loads((ROOT/'site.json').read_text(encoding='utf-8'))
     seen, errors = set(), []
     for page in config['pages']:
-        if page['slug'] in seen: errors.append('Duplicate page: '+page['slug'])
-        seen.add(page['slug'])
+        language = page['file'].split('/', 1)[0]
+        key = (language, page['slug'])
+        if key in seen: errors.append(f'Duplicate page: {language}/{page["slug"]}')
+        seen.add(key)
         source = ROOT/page['source'] if page.get('source') else DOCS/page['file']
         if not source.is_file():
             errors.append('Missing page: '+page['file'])

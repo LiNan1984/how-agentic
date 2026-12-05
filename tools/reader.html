@@ -1,17 +1,17 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="<!-- HTML_LANG -->">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="color-scheme" content="light dark" />
-    <title>How-Agentic：从零开始设计智能体</title>
+    <title><!-- PAGE_TITLE --></title>
     <meta
       name="description"
-      content="How-Agentic：从零开始设计智能体。上篇：智能体基础；下篇：专题设计与实践。"
+      content="<!-- PAGE_DESCRIPTION -->"
     />
     <link rel="icon" type="image/png" sizes="32x32" href="../assets/site/how-agentic-favicon-32.png" />
     <link rel="icon" type="image/png" sizes="192x192" href="../assets/site/how-agentic-favicon-192.png" />
-    <link rel="stylesheet" href="../assets/site/styles.css?v=release-2" />
+    <link rel="stylesheet" href="../assets/site/styles.css?v=release-3" />
     <script>
       window.MathJax = {
         tex: {
@@ -29,7 +29,7 @@
     <div class="progress" id="read-progress"></div>
 
     <header class="site-header">
-      <a class="brand" href="#project" aria-label="How-Agentic 首页">
+      <a class="brand" href="#project" aria-label="<!-- BRAND_ARIA -->">
         <img src="../assets/site/how-agentic-logo.png" width="34" height="34" alt="" />
         <span>How-Agentic</span>
       </a>
@@ -41,17 +41,25 @@
             aria-controls="search-results"
             aria-expanded="false"
             type="search"
-            placeholder="搜索全书关键词"
+            placeholder="<!-- SEARCH_PLACEHOLDER -->"
             autocomplete="off"
-            aria-label="搜索全书关键词"
+            aria-label="<!-- SEARCH_PLACEHOLDER -->"
           />
-          <button class="search-clear" id="search-clear" type="button" aria-label="清空搜索">×</button>
-          <div class="search-results" id="search-results" role="region" aria-label="全书搜索结果"></div>
+          <button class="search-clear" id="search-clear" type="button" aria-label="<!-- SEARCH_CLEAR_ARIA -->">×</button>
+          <div class="search-results" id="search-results" role="region" aria-label="<!-- SEARCH_RESULTS_ARIA -->"></div>
         </label>
-        <button class="icon-button" id="theme-toggle" type="button" aria-label="切换深浅色">
+        <a
+          class="icon-button lang-toggle"
+          id="lang-toggle"
+          href="<!-- LANG_SWITCH_HREF -->"
+          data-target-lang="<!-- LANG_SWITCH_TARGET -->"
+          aria-label="<!-- LANG_SWITCH_ARIA -->"
+          title="<!-- LANG_SWITCH_ARIA -->"
+        ><!-- LANG_SWITCH_LABEL --></a>
+        <button class="icon-button" id="theme-toggle" type="button" aria-label="<!-- THEME_ARIA -->">
           <span id="theme-icon">◐</span>
         </button>
-        <button class="icon-button menu-button" id="menu-toggle" type="button" aria-label="打开目录">
+        <button class="icon-button menu-button" id="menu-toggle" type="button" aria-label="<!-- MENU_OPEN_ARIA -->">
           <span>☰</span>
         </button>
       </div>
@@ -62,25 +70,23 @@
         <section class="hero">
           <div class="hero-copy">
             <h1>How-Agentic</h1>
-            <p class="hero-lead">从会回答，到会行动。</p>
-            <p>
-              从零开始设计智能体。从基本概念出发，理解上下文、记忆、工具和运行系统如何共同支持行动，再沿独立专题开展系统设计与实验实践。
-            </p>
+            <p class="hero-lead"><!-- HERO_LEAD --></p>
+            <p><!-- HERO_BODY --></p>
           </div>
-          <img class="hero-image" src="../assets/site/How-Agentic.png" alt="How-Agentic 封面图" />
+          <img class="hero-image" src="../assets/site/How-Agentic.png" alt="<!-- HERO_ALT -->" />
         </section>
         <article class="article" id="article" tabindex="-1" aria-live="polite">
-          <div class="loading">正在载入文档...</div>
+          <div class="loading"><!-- LOADING_TEXT --></div>
         </article>
-        <nav id="chapter-pagination" class="chapter-pagination" aria-label="前后篇导航"></nav>
+        <nav id="chapter-pagination" class="chapter-pagination" aria-label="<!-- PAGINATION_ARIA -->"></nav>
       </section>
 
       <aside class="sidebar" id="sidebar">
         <div class="sidebar-head">
-          <span>阅读目录</span>
-          <button class="icon-button close-menu" id="menu-close" type="button" aria-label="关闭目录">×</button>
+          <span><!-- SIDEBAR_TITLE --></span>
+          <button class="icon-button close-menu" id="menu-close" type="button" aria-label="<!-- MENU_CLOSE_ARIA -->">×</button>
         </div>
-        <nav class="chapter-nav" id="chapter-nav" aria-label="章节">
+        <nav class="chapter-nav" id="chapter-nav" aria-label="<!-- CHAPTER_NAV_ARIA -->">
 <!-- CHAPTER_NAV -->
 </nav>
       </aside>
@@ -88,6 +94,6 @@
 
     <div class="overlay" id="overlay"></div>
     <script src="../assets/site/chapters.js"></script>
-    <script src="../assets/site/app.js?v=release-1"></script>
+    <script src="../assets/site/app.js?v=release-2"></script>
   </body>
 </html>

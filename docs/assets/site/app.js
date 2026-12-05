@@ -1,4 +1,59 @@
 const chapters = window.HOW_AGENTIC_CHAPTERS;
+const currentLanguage = window.HOW_AGENTIC_LANGUAGE || "zh";
+const isEn = currentLanguage === "en";
+const UI = isEn
+  ? {
+      searching: "Searching the book…",
+      loading: (title) => `Loading ${title}...`,
+      loadError: "This page could not be loaded.",
+      retry: "Retry",
+      localServerHint: "Please run `python tools/serve.py` to start the local reading server.",
+      networkHint: "Please check your network connection and try again.",
+      tableAria: "Scrollable table",
+      copy: "Copy",
+      copied: "Copied",
+      matchOverview: (g, t) => `Matched ${g} ${g === 1 ? "page" : "pages"} · ${t} ${t === 1 ? "hit" : "hits"}`,
+      noMatches: "No matching results found",
+      partialLoad: (n) => `${n} ${n === 1 ? "chapter" : "chapters"} failed to load; results may be incomplete.`,
+      retryLoad: "Retry",
+      hitCount: (n) => `${n} ${n === 1 ? "hit" : "hits"}`,
+      showMore: (n, rem) => `Show ${n} more (${rem} remaining)`,
+      openVideo: "Open video directly",
+      prevPage: "Previous",
+      nextPage: "Next",
+    }
+  : {
+      searching: "正在检索全书…",
+      loading: (title) => `正在载入《${title}》...`,
+      loadError: "这一页暂时没有加载成功。",
+      retry: "重新加载",
+      localServerHint: "请使用 python tools/serve.py 启动本地阅读服务。",
+      networkHint: "请检查网络后重试。",
+      tableAria: "表格，可横向滚动",
+      copy: "复制",
+      copied: "已复制",
+      matchOverview: (g, t) => `全书匹配 ${g} 个章节／页面 · ${t} 处`,
+      noMatches: "全书未找到匹配内容",
+      partialLoad: (n) => `${n} 个章节暂时未载入，结果可能不完整。`,
+      retryLoad: "重试载入",
+      hitCount: (n) => `${n} 处`,
+      showMore: (n, rem) => `再显示 ${n} 处（剩余 ${rem} 处）`,
+      openVideo: "直接打开录像",
+      prevPage: "上一篇",
+      nextPage: "下一篇",
+    };
+const langToggle = document.querySelector("#lang-toggle");
+if (langToggle) {
+  langToggle.addEventListener("click", () => {
+    const targetLang = langToggle.dataset.targetLang;
+    if (targetLang) localStorage.setItem("ha-lang", targetLang);
+  });
+}
+function updateLangToggle(slug) {
+  if (!langToggle) return;
+  const targetLang = langToggle.dataset.targetLang || (isEn ? "zh" : "en");
+  langToggle.setAttribute("href", `../${targetLang}/#${slug}`);
+}
 
 const article = document.querySelector("#article");
 const tocList = document.querySelector("#toc-list");
@@ -71,7 +126,7 @@ searchInput.addEventListener("input", () => {
   searchSequence += 1;
   const query = searchInput.value.trim();
   renderMarkdown(currentMarkdown, query);
-  searchResults.innerHTML = query ? '<div class="search-empty">正在检索全书…</div>' : "";
+  searchResults.innerHTML = query ? `<div class="search-empty">${UI.searching}</div>` : "";
   syncSearchState();
   if (query) searchTimer = setTimeout(() => buildSearchResults(query), 150);
 });
@@ -159,9 +214,10 @@ async function loadFromHash() {
   currentSlug = slug;
   closeMenu();
   setActiveChapter(slug);
+  updateLangToggle(slug);
   document.body.classList.toggle("show-hero", slug === "readme");
   renderedSlug = "";
-  article.innerHTML = `<div class="loading">正在载入《${chapters[slug].title}》...</div>`;
+  article.innerHTML = `<div class="loading">${escapeHtml(UI.loading(chapters[slug].title))}</div>`;
 
   try {
     const markdown = await getMarkdown(slug);
@@ -180,7 +236,7 @@ async function loadFromHash() {
     article.focus({ preventScroll: true });
   } catch (error) {
     if (sequence !== loadSequence) return;
-    article.innerHTML = `<div class="empty-state"><p>这一页暂时没有加载成功。</p><button type="button" id="retry-document">重新加载</button><p class="load-detail">${location.protocol === "file:" ? "请使用 python tools/serve.py 启动本地阅读服务。" : "请检查网络后重试。"}</p></div>`;
+    article.innerHTML = `<div class="empty-state"><p>${UI.loadError}</p><button type="button" id="retry-document">${UI.retry}</button><p class="load-detail">${location.protocol === "file:" ? UI.localServerHint : UI.networkHint}</p></div>`;
     document.querySelector("#retry-document").addEventListener("click", loadFromHash);
     if (tocList) tocList.innerHTML = "";
   }
@@ -228,7 +284,7 @@ function markdownToHtml(markdown, slug = currentSlug, headingState = { index: 0 
   const flushParagraph = () => {
     if (!paragraph.length) return;
     const text = paragraph.join(" ");
-    const caption = /^<em>(?:图|表)\s+\d/.test(text);
+    const caption = /^<em>(?:图|表|Figure|Table)\s+\d/i.test(text);
     out.push(`<p${caption ? ' class="caption"' : ''}>${inline(text)}</p>`);
     paragraph = [];
   };
@@ -440,7 +496,7 @@ function tableToHtml(rows) {
   const head = cells[0];
   // The Markdown scanner has already removed the separator row.
   const body = cells.slice(1);
-  return `<div class="table-scroll" tabindex="0" role="region" aria-label="表格，可横向滚动"><table><thead><tr>${head.map((cell) => `<th scope="col">${inline(cell)}</th>`).join("")}</tr></thead><tbody>${body
+  return `<div class="table-scroll" tabindex="0" role="region" aria-label="${UI.tableAria}"><table><thead><tr>${head.map((cell) => `<th scope="col">${inline(cell)}</th>`).join("")}</tr></thead><tbody>${body
     .map((row) => `<tr>${row.map((cell) => `<td>${inline(cell)}</td>`).join("")}</tr>`)
     .join("")}</tbody></table></div>`;
 }
@@ -458,12 +514,12 @@ function enhanceCodeBlocks() {
     const button = document.createElement("button");
     button.className = "icon-button copy-code";
     button.type = "button";
-    button.textContent = "复制";
+    button.textContent = UI.copy;
     button.addEventListener("click", async () => {
-      await navigator.clipboard.writeText(pre.innerText.replace(/^复制\s*/, ""));
-      button.textContent = "已复制";
+      await navigator.clipboard.writeText(pre.innerText.replace(new RegExp(`^${escapeRegExp(UI.copy)}\\s*`), ""));
+      button.textContent = UI.copied;
       setTimeout(() => {
-        button.textContent = "复制";
+        button.textContent = UI.copy;
       }, 1200);
     });
     pre.appendChild(button);
@@ -621,15 +677,15 @@ async function buildSearchResults(query) {
   const total = groups.reduce((sum, chapter) => sum + chapter.hits.length, 0);
   const failed = index.filter(chapter => chapter.failed).length;
   searchResults.innerHTML = `<div class="search-overview" role="status">${total ?
-    `全书匹配 ${groups.length} 个章节／页面 · ${total} 处` : "全书未找到匹配内容"}</div>`;
+    UI.matchOverview(groups.length, total) : UI.noMatches}</div>`;
   if (failed) {
     const warning = document.createElement("div");
     warning.className = "search-empty";
-    warning.textContent = `${failed} 个章节暂时未载入，结果可能不完整。`;
+    warning.textContent = UI.partialLoad(failed);
     const retry = document.createElement("button");
     retry.className = "search-more";
     retry.type = "button";
-    retry.textContent = "重试载入";
+    retry.textContent = UI.retryLoad;
     retry.addEventListener("click", () => { searchIndexPromise = undefined; buildSearchResults(searchInput.value.trim()); });
     warning.append(retry);
     searchResults.append(warning);
@@ -642,7 +698,7 @@ async function buildSearchResults(query) {
     details.open = group.slug === openSlug;
     const chapterNumber = group.slug.match(/^chapter(\d+)$/)?.[1];
     const title = chapters[group.slug].title;
-    details.innerHTML = `<summary><span>${escapeHtml(title)}</span><small>${group.hits.length} 处</small></summary>`;
+    details.innerHTML = `<summary><span>${escapeHtml(title)}</span><small>${UI.hitCount(group.hits.length)}</small></summary>`;
     const results = document.createElement("div");
     const more = document.createElement("button");
     more.type = "button";
@@ -666,7 +722,7 @@ async function buildSearchResults(query) {
         results.append(button);
       }
       shown += next.length;
-      more.textContent = `再显示 ${Math.min(8, group.hits.length - shown)} 处（剩余 ${group.hits.length - shown} 处）`;
+      more.textContent = UI.showMore(Math.min(8, group.hits.length - shown), group.hits.length - shown);
       more.hidden = shown >= group.hits.length;
     };
     more.addEventListener("click", showMore);
@@ -758,7 +814,7 @@ function enhanceFilmPosters() {
     function openFileInstead() {
       video.hidden = true;
       link.hidden = false;
-      link.textContent = "直接打开录像";
+      link.textContent = UI.openVideo;
     }
     video.addEventListener("error", openFileInstead);
     video.addEventListener("playing", () => { link.hidden = true; });
@@ -843,5 +899,5 @@ function updatePagination(slug) {
   const index = entries.findIndex(([id]) => id === slug);
   const nav = document.querySelector("#chapter-pagination");
   nav.innerHTML = [index > 0 ? entries[index - 1] : null, index < entries.length - 1 ? entries[index + 1] : null]
-    .map((item, side) => item ? `<a class="${side ? "next-page" : "previous-page"}" href="#${item[0]}"><small>${side ? "下一篇" : "上一篇"}</small><span>${escapeHtml(item[1].title)}</span></a>` : '<span></span>').join("");
+    .map((item, side) => item ? `<a class="${side ? "next-page" : "previous-page"}" href="#${item[0]}"><small>${side ? UI.nextPage : UI.prevPage}</small><span>${escapeHtml(item[1].title)}</span></a>` : '<span></span>').join("");
 }

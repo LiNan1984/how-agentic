@@ -1001,3 +1001,21 @@ mark {
   height: auto;
   margin: 0 auto;
 }
+
+.lang-toggle {
+  width: auto;
+  min-width: 48px;
+  padding: 0 11px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: border-color 160ms ease, color 160ms ease;
+}
+
+.lang-toggle:hover,
+.lang-toggle:focus-visible {
+  border-color: var(--accent);
+  color: var(--accent);
+}
