@@ -11,7 +11,7 @@
     />
     <link rel="icon" type="image/png" sizes="32x32" href="../assets/site/how-agentic-favicon-32.png" />
     <link rel="icon" type="image/png" sizes="192x192" href="../assets/site/how-agentic-favicon-192.png" />
-    <link rel="stylesheet" href="../assets/site/styles.css?v=release-3" />
+    <link rel="stylesheet" href="../assets/site/styles.css?v=release-4" />
     <script>
       window.MathJax = {
         tex: {
@@ -48,14 +48,17 @@
           <button class="search-clear" id="search-clear" type="button" aria-label="<!-- SEARCH_CLEAR_ARIA -->">×</button>
           <div class="search-results" id="search-results" role="region" aria-label="<!-- SEARCH_RESULTS_ARIA -->"></div>
         </label>
-        <a
-          class="icon-button lang-toggle"
-          id="lang-toggle"
-          href="<!-- LANG_SWITCH_HREF -->"
-          data-target-lang="<!-- LANG_SWITCH_TARGET -->"
-          aria-label="<!-- LANG_SWITCH_ARIA -->"
-          title="<!-- LANG_SWITCH_ARIA -->"
-        ><!-- LANG_SWITCH_LABEL --></a>
+        <div class="language-switch" role="group" aria-label="中文 / English">
+          <span class="language-current" aria-current="true"><!-- LANG_CURRENT_LABEL --></span>
+          <a
+            class="lang-toggle"
+            id="lang-toggle"
+            href="<!-- LANG_SWITCH_HREF -->"
+            data-target-lang="<!-- LANG_SWITCH_TARGET -->"
+            aria-label="<!-- LANG_SWITCH_ARIA -->"
+            title="<!-- LANG_SWITCH_ARIA -->"
+          ><!-- LANG_SWITCH_LABEL --></a>
+        </div>
         <button class="icon-button" id="theme-toggle" type="button" aria-label="<!-- THEME_ARIA -->">
           <span id="theme-icon">◐</span>
         </button>
