@@ -12,7 +12,7 @@ python tools/serve.py
 
 - `README.md` 同时作为 GitHub 项目主页与阅读网站的“项目介绍”，仅维护这一份源文件。
 - `docs/zh/` 存放中文正文，每章对应一个 Markdown 文件。
-- `docs/zh/guide/code.md` 集中说明配套代码、环境准备与 AutoDL 镜像。
+- `code/README.md` 集中说明配套代码、环境准备与 AutoDL 镜像，同时作为阅读网站的“配套代码”页面，仅维护这一份源文件。
 - `site.json` 维护章节标题、顺序与语言发布配置。
 - `docs/assets/` 存放配图、示例视频与阅读样式。
 
