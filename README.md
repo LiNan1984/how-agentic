@@ -98,22 +98,22 @@
     <td width="25%" align="center" valign="top">
       <a href="https://www.datawhale.cn/"><img src="docs/assets/supporters/datawhale.svg" alt="Datawhale Logo" width="180" height="72"></a>
       <p><strong>Datawhale</strong></p>
-      <p>感谢提供开源生态<br>与社区共建支持。</p>
+      <p>感谢提供开源生态</p>
     </td>
     <td width="25%" align="center" valign="top">
       <a href="https://www.tup.tsinghua.edu.cn/"><img src="docs/assets/supporters/tsinghua-press.svg" alt="清华大学出版社 Logo" width="180" height="72"></a>
       <p><strong>清华大学出版社</strong></p>
-      <p>感谢为教程<br>提供出版协助。</p>
+      <p>感谢提供出版协助</p>
     </td>
     <td width="25%" align="center" valign="top">
       <a href="https://www.autodl.com/"><img src="docs/assets/supporters/autodl.svg" alt="AutoDL Logo" width="180" height="72"></a>
       <p><strong>AutoDL</strong></p>
-      <p>感谢为配套实验<br>提供算力支持。</p>
+      <p>感谢提供算力支持</p>
     </td>
     <td width="25%" align="center" valign="top">
       <a href="https://www.amd.com/"><img src="docs/assets/supporters/amd.svg" alt="AMD Logo" width="180" height="72"></a>
       <p><strong>AMD</strong></p>
-      <p>感谢为配套实验<br>提供算力支持。</p>
+      <p>感谢提供算力支持</p>
     </td>
   </tr>
 </table>
