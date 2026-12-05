@@ -23,8 +23,7 @@
 > **项目维护者**：陈思州（Datawhale 成员 · [GitHub](https://github.com/jjyaoao) · [小红书](https://www.xiaohongshu.com/user/profile/67b9cc34000000000e013517)）
 
 <div align="center">
-  <p>💬 <strong>学习交流群：</strong><a href="https://github.com/jjyaoao/how-agentic/issues/1">点击查看群二维码</a></p>
-  <p>📖 <strong>在线阅读：</strong><a href="http://jjyaoao.space/how-agentic/zh/">中文学习手册</a> · <a href="tools/README.md">本地阅读</a></p>
+  <p>📖 <strong>阅读方式：</strong><a href="http://jjyaoao.space/how-agentic/zh/">在线阅读</a> · <a href="tools/README.md">本地阅读</a> &nbsp;｜&nbsp; 💬 <strong>学习交流群：</strong><a href="https://github.com/jjyaoao/how-agentic/issues/1">点击查看群二维码</a></p>
 </div>
 
 ## 📖 内容导航
