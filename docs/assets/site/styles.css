@@ -974,3 +974,30 @@ mark {
 .article details[open] > summary::before { content: "▾"; }
 .article details > .table-scroll:last-child { margin-bottom: 4px; }
 .article a > img[src*="img.shields.io"] { vertical-align: middle; border-radius: 3px; }
+
+/* README supporter cards: keep the same four-column order as GitHub. */
+.article table.supporters {
+  table-layout: fixed;
+  min-width: 680px;
+  border: 0;
+  border-collapse: separate;
+  border-spacing: 8px 0;
+}
+.article table.supporters td {
+  width: 25%;
+  padding: 16px 10px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  text-align: center;
+}
+.article table.supporters td p {
+  margin: 10px 0 0;
+  font-size: 14px;
+  line-height: 1.65;
+}
+.article table.supporters img {
+  display: block;
+  width: 180px;
+  height: auto;
+  margin: 0 auto;
+}

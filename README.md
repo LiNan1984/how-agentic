@@ -90,7 +90,35 @@
 
 等待各位小伙伴的贡献中，欢迎通过 Issue 或 PR 一起完善项目~ 除日常勘误与代码改进外，本项目支持两种内容共创：为尚未覆盖的智能体研究方向编写新章节，以及围绕已有路线撰写研究专题（介绍自己的论文工作或带领读者复现相关方法）。主章梳理发展脉络，专题深入机制与实验，新增内容均可独立接入。具体投稿约定与参与方式见[下篇导读](docs/zh/part02/introduction.md)与[贡献指南](CONTRIBUTING.md)。
 
-### 特别感谢
+### 特别感谢（排名不分先后）
+
+<div class="table-scroll">
+<table class="supporters" width="100%">
+  <tr>
+    <td width="25%" align="center" valign="top">
+      <a href="https://www.datawhale.cn/"><img src="docs/assets/supporters/datawhale.svg" alt="Datawhale Logo" width="180" height="72"></a>
+      <p><strong>Datawhale</strong></p>
+      <p>感谢提供开源生态<br>与社区共建支持。</p>
+    </td>
+    <td width="25%" align="center" valign="top">
+      <a href="https://www.tup.tsinghua.edu.cn/"><img src="docs/assets/supporters/tsinghua-press.svg" alt="清华大学出版社 Logo" width="180" height="72"></a>
+      <p><strong>清华大学出版社</strong></p>
+      <p>感谢为本手册<br>提供出版协助。</p>
+    </td>
+    <td width="25%" align="center" valign="top">
+      <a href="https://www.autodl.com/"><img src="docs/assets/supporters/autodl.svg" alt="AutoDL Logo" width="180" height="72"></a>
+      <p><strong>AutoDL</strong></p>
+      <p>感谢为配套实验<br>提供算力支持。</p>
+    </td>
+    <td width="25%" align="center" valign="top">
+      <a href="https://www.amd.com/"><img src="docs/assets/supporters/amd.svg" alt="AMD Logo" width="180" height="72"></a>
+      <p><strong>AMD</strong></p>
+      <p>感谢为配套实验<br>提供算力支持。</p>
+    </td>
+  </tr>
+</table>
+</div>
+
 - 感谢 [@Sm1les](https://github.com/Sm1les)，[@Kichi](https://github.com/isaacahahah) 对本项目的帮助与支持
 - 教程中可能会存在各种问题，欢迎各位学习者在 issue 批评指正~
 - 感谢所有为本项目做出贡献的开发者们 ❤️
