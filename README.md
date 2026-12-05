@@ -123,7 +123,10 @@
 - 教程中可能会存在各种问题，欢迎各位学习者在 issue 批评指正~
 - 感谢所有为本项目做出贡献的开发者们 ❤️
 
----
+<!-- 仓库公开后，可将头像 src 替换为 https://contrib.rocks/image?repo=jjyaoao/how-agentic；迁移仓库时同步更新 repo 参数和贡献者列表链接。 -->
+<div align="center">
+  <a href="https://github.com/jjyaoao/how-agentic/graphs/contributors"><img src="https://avatars.githubusercontent.com/u/88936287?v=4" alt="贡献者 jjyaoao" width="64" height="64"></a>
+</div>
 
 ## 🎓 引用
 
