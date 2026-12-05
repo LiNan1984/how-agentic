@@ -1,82 +1,89 @@
 name: 内容共创提案
-description: 提议已有方向的独立专题，或尚未覆盖的新研究路线。
-title: '[共创] '
+description: 提议已有方向的独立专题文章，或尚未覆盖的新研究路线。
+title: "[共创提案] "
 labels:
-- co-creation
+  - co-creation
 body:
-- type: markdown
-  attributes:
-    value: 标题请用 `[共创] 专题 / 归属方向：选题` 或 `[共创] 新路线：选题`。例如 `[共创] 专题 / 智能体记忆：比较两种记忆更新策略`。本入口先讨论选题，提交提案不代表已收录或分配章号。
-- type: dropdown
-  id: kind
-  attributes:
-    label: 共创类型
-    description: 已有六个方向内的内容选“专题文章”；现有方向容纳不下且可形成完整章节的内容选“新研究路线”。
-    options:
-    - 专题文章（现有方向内）
-    - 新研究路线（现有方向之外）
-  validations:
-    required: true
-- type: textarea
-  id: scope
-  attributes:
-    label: 归属与内容边界
-    description: 专题请注明第 5—10 章中的主归属方向、关联小节和链接；新路线请说明最接近的现有方向及其为何不能容纳本选题。不要预先分配新章号。
-  validations:
-    required: true
-- type: textarea
-  id: value
-  attributes:
-    label: 核心问题与学习收获
-    description: 说明要解决什么问题，读者学完能理解或实现什么，以及与现有内容相比新增了什么。
-  validations:
-    required: true
-- type: textarea
-  id: outline
-  attributes:
-    label: 内容与交付计划
-    description: 列出简要提纲、主题案例或最小实验，以及准备交付的正文、代码、配图或运行指南。提案阶段不要求已完成。
-    placeholder: '内容提纲：…
-
-      读者可运行的案例或实验：…
-
-      计划交付：…'
-  validations:
-    required: true
-- type: textarea
-  id: validation
-  attributes:
-    label: 实验与验证设计
-    description: 说明环境、数据和模型来源、资源要求、对照方法与验收输出。尚未确认的条件标为待确认；未跑过的结果标为待测，不要填写预测成绩。
-    placeholder: '环境与材料：…
-
-      比较或验证什么：…
-
-      读者查看哪些输出：…
-
-      已完成与待测部分：…'
-  validations:
-    required: true
-- type: textarea
-  id: references
-  attributes:
-    label: 参考工作与署名
-    description: 提供主要论文、项目或资料链接，说明你是原作者、独立复现者还是其他参与者。已有材料注明来源与许可；尚未确定的写待确认。
-  validations:
-    required: true
-- type: textarea
-  id: progress
-  attributes:
-    label: 当前进度与协作需求
-    description: 说明已有想法、草稿或可运行代码（可附链接），计划承担的部分，以及需要的帮助。无需承诺完成日期。
-  validations:
-    required: true
-- type: checkboxes
-  id: check
-  attributes:
-    label: 提交前确认
-    options:
-    - label: 我已检索现有 Issue，相关记录已在上方补充（如有）。
+  - type: markdown
+    attributes:
+      value: |
+        标题请使用 `[共创提案] 专题 / 归属方向：选题` 或 `[共创提案] 新路线：选题`。
+        例如：`[共创提案] 专题 / 智能体记忆：比较两种记忆更新策略` 或 `[共创提案] 新路线：GUI Agent 与桌面操作`。
+        本入口用于先对齐选题与边界（不要求已写完初稿），正式收录与章号在范围确认后确定。详细约定见 `CONTRIBUTING.md`。
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 共创类型
+      description: 落在现有六个方向内的深度内容选“专题文章”，现有方向容纳不下且可成章的主题选“新研究路线”。
+      options:
+        - 专题文章（现有方向内）
+        - 新研究路线（现有方向之外）
+    validations:
       required: true
-    - label: 正文、日志与截图中已去除密钥、访问令牌和个人隐私。
+  - type: dropdown
+    id: track
+    attributes:
+      label: 主归属方向
+      description: 专题请选择主归属章节，新路线请选最后一项并在下方说明与现有方向的区别。
+      options:
+        - 第 5 章 智能体记忆
+        - 第 6 章 多智能体协作
+        - 第 7 章 自进化智能体
+        - 第 8 章 Agentic RL
+        - 第 9 章 具身智能体
+        - 第 10 章 Agent Infra
+        - 尚未覆盖的新研究路线
+    validations:
       required: true
+  - type: textarea
+    id: scope_and_value
+    attributes:
+      label: 选题边界与读者收获
+      description: 说明要解决的核心问题、读者读完能理解或做出什么，以及与现有章节相比补充了什么（新路线请说明为何现有六个方向容纳不下，不必预分配章号）。
+      placeholder: |
+        核心问题与新增价值：…
+        关联现有小节（或新路线边界）：…
+        读者学完后的收获：…
+    validations:
+      required: true
+  - type: textarea
+    id: outline
+    attributes:
+      label: 初步提纲与配套实践
+      description: 列出大致内容提纲，以及计划提供的主题案例或最小可运行实验。提案阶段只需给出思路，不要求已经完成。
+      placeholder: |
+        内容提纲：
+        1. …
+        2. …
+
+        配套案例或最小实验：…
+        计划交付物（正文 / 代码 / 配图 / 运行指南）：…
+    validations:
+      required: true
+  - type: textarea
+    id: validation_and_refs
+    attributes:
+      label: 实验验证思路与参考来源
+      description: 说明依赖的环境/数据/模型、对照维度与验收方式，并列出主要论文或开源项目链接，注明你是原作者还是独立复现者。未确定的写“待确认”，未跑过的写“待测”，勿填预测指标。
+      placeholder: |
+        参考论文或项目：…
+        与原工作的关系（原作者 / 独立复现 / 综合整理）：…
+        环境、数据与对照设计（未测标“待测”）：…
+    validations:
+      required: true
+  - type: textarea
+    id: progress
+    attributes:
+      label: 当前进度与协作需求（选填）
+      description: 说明目前处于想法、草稿还是已有可运行代码（可附链接），以及希望社区或维护者协助的部分。无需承诺截止日期。
+    validations:
+      required: false
+  - type: checkboxes
+    id: check
+    attributes:
+      label: 提交前确认
+      options:
+        - label: 我已阅读 CONTRIBUTING.md 中的共创约定，并检索确认暂无重复提案。
+          required: true
+        - label: 内容与链接中不含 API 密钥、隐私信息或未经授权的受限材料。
+          required: true

@@ -1,54 +1,73 @@
 name: 学习提问
-description: 围绕某个小节、实验或设计提出具体疑问。
-title: '[提问] '
+description: 围绕某个小节、实验代码或系统设计提出具体疑问。
+title: "[提问] "
 labels:
-- question
+  - question
 body:
-- type: markdown
-  attributes:
-    value: 标题请用 `[提问] 位置：具体疑问`，例如 `[提问] 4.4.3：为什么保存偏好前需要确认？`。若已确认存在错误，请使用“问题与勘误”。
-- type: textarea
-  id: location
-  attributes:
-    label: 具体位置
-    description: 请写小节编号和标题，并附页面链接或文件路径。涉及实验时补充实验编号；跨章节可列多个位置。README、网站、AutoDL 等公共问题请写对应文件或页面，不必虚构小节号。
-    placeholder: '小节：4.4.3 确认、保存与跨会话读取
-
-      链接或路径：…
-
-      实验编号（如有）：…'
-  validations:
-    required: true
-- type: textarea
-  id: question
-  attributes:
-    label: 你的疑问
-    description: 引用让你困惑的句子、图或代码，说明具体哪一步不理解。
-    placeholder: '相关内容：…
-
-      我想弄清楚：…'
-  validations:
-    required: true
-- type: textarea
-  id: understanding
-  attributes:
-    label: 目前的理解或尝试
-    description: 写出你的理解、已经查阅的内容或运行结果，便于针对疑点解释。尚未理解时，也可以直接说明卡在何处。
-  validations:
-    required: true
-- type: textarea
-  id: environment
-  attributes:
-    label: 运行信息（如涉及实验）
-    description: 补充执行命令、系统与依赖版本、模型和关键输出。不涉及运行可留空。
-  validations:
-    required: false
-- type: checkboxes
-  id: check
-  attributes:
-    label: 提交前确认
-    options:
-    - label: 我已检索现有 Issue，相关记录已在上方补充（如有）。
+  - type: markdown
+    attributes:
+      value: |
+        标题请使用 `[提问] 小节或实验：具体疑问`，例如 `[提问] 4.4.3：为什么保存偏好前需要确认？`。
+        若已确认是正文错误或代码 Bug，请改用“问题与勘误”。
+  - type: dropdown
+    id: chapter
+    attributes:
+      label: 所属章节或模块
+      description: 选择疑问对应的章节或模块。
+      options:
+        - 第 1 章 认识智能体
+        - 第 2 章 工具与执行
+        - 第 3 章 理解上下文
+        - 第 4 章 知识与记忆
+        - 第 5 章 智能体记忆
+        - 第 6 章 多智能体协作
+        - 第 7 章 自进化智能体
+        - 第 8 章 Agentic RL
+        - 第 9 章 具身智能体
+        - 第 10 章 Agent Infra
+        - 前言 / 下篇导读 / README
+        - 环境配置 / AutoDL 镜像
+        - 跨章节 / 其他
+    validations:
       required: true
-    - label: 正文、日志与截图中已去除密钥、访问令牌和个人隐私。
+  - type: input
+    id: section
+    attributes:
+      label: 具体小节或实验编号
+      description: 写明小节编号与标题，或对应的实验编号与文件名。
+      placeholder: 例如：4.4.3 确认、保存与跨会话读取 / 实验 3-4
+    validations:
       required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: 你的疑问
+      description: 引用让你困惑的句子、图示或代码片段，说明具体卡在哪一步。
+      placeholder: |
+        相关内容：…
+        我想弄清楚：…
+    validations:
+      required: true
+  - type: textarea
+    id: understanding
+    attributes:
+      label: 目前的理解或尝试（选填）
+      description: 可以写下你当前的理解、运行过的命令或借助 AI 排查后的线索，方便大家直击疑点。
+    validations:
+      required: false
+  - type: textarea
+    id: environment
+    attributes:
+      label: 运行信息（涉及实验时选填）
+      description: 补充执行命令、操作系统、模型名称与关键输出。不涉及运行可留空。
+    validations:
+      required: false
+  - type: checkboxes
+    id: check
+    attributes:
+      label: 提交前确认
+      options:
+        - label: 我已检索现有 Issue，确认暂无相同提问。
+          required: true
+        - label: 内容、日志与截图中已去除 API 密钥、访问令牌与个人隐私。
+          required: true
