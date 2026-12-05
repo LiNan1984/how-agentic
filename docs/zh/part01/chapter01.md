@@ -314,7 +314,7 @@ def run_tool(call, search_client, counts):
     return json.dumps(result, ensure_ascii=False)
 ```
 
-### 1.3.3 行动循环的实现
+### 1.3.3 运行循环的实现
 
 模型调用与工具执行函数准备就绪后，就可以将它们串联成循环。在下面的实现中，`messages` 保存当前消息列表，`model` 负责获取下一条模型消息，`run_tool` 负责执行其中的工具请求。
 
