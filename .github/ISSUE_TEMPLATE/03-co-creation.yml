@@ -1,0 +1,82 @@
+name: 内容共创提案
+description: 提议已有方向的独立专题，或尚未覆盖的新研究路线。
+title: '[共创] '
+labels:
+- co-creation
+body:
+- type: markdown
+  attributes:
+    value: 标题请用 `[共创] 专题 / 归属方向：选题` 或 `[共创] 新路线：选题`。例如 `[共创] 专题 / 智能体记忆：比较两种记忆更新策略`。本入口先讨论选题，提交提案不代表已收录或分配章号。
+- type: dropdown
+  id: kind
+  attributes:
+    label: 共创类型
+    description: 已有六个方向内的内容选“专题文章”；现有方向容纳不下且可形成完整章节的内容选“新研究路线”。
+    options:
+    - 专题文章（现有方向内）
+    - 新研究路线（现有方向之外）
+  validations:
+    required: true
+- type: textarea
+  id: scope
+  attributes:
+    label: 归属与内容边界
+    description: 专题请注明第 5—10 章中的主归属方向、关联小节和链接；新路线请说明最接近的现有方向及其为何不能容纳本选题。不要预先分配新章号。
+  validations:
+    required: true
+- type: textarea
+  id: value
+  attributes:
+    label: 核心问题与学习收获
+    description: 说明要解决什么问题，读者学完能理解或实现什么，以及与现有内容相比新增了什么。
+  validations:
+    required: true
+- type: textarea
+  id: outline
+  attributes:
+    label: 内容与交付计划
+    description: 列出简要提纲、主题案例或最小实验，以及准备交付的正文、代码、配图或运行指南。提案阶段不要求已完成。
+    placeholder: '内容提纲：…
+
+      读者可运行的案例或实验：…
+
+      计划交付：…'
+  validations:
+    required: true
+- type: textarea
+  id: validation
+  attributes:
+    label: 实验与验证设计
+    description: 说明环境、数据和模型来源、资源要求、对照方法与验收输出。尚未确认的条件标为待确认；未跑过的结果标为待测，不要填写预测成绩。
+    placeholder: '环境与材料：…
+
+      比较或验证什么：…
+
+      读者查看哪些输出：…
+
+      已完成与待测部分：…'
+  validations:
+    required: true
+- type: textarea
+  id: references
+  attributes:
+    label: 参考工作与署名
+    description: 提供主要论文、项目或资料链接，说明你是原作者、独立复现者还是其他参与者。已有材料注明来源与许可；尚未确定的写待确认。
+  validations:
+    required: true
+- type: textarea
+  id: progress
+  attributes:
+    label: 当前进度与协作需求
+    description: 说明已有想法、草稿或可运行代码（可附链接），计划承担的部分，以及需要的帮助。无需承诺完成日期。
+  validations:
+    required: true
+- type: checkboxes
+  id: check
+  attributes:
+    label: 提交前确认
+    options:
+    - label: 我已检索现有 Issue，相关记录已在上方补充（如有）。
+      required: true
+    - label: 正文、日志与截图中已去除密钥、访问令牌和个人隐私。
+      required: true

@@ -90,6 +90,8 @@
 
 等待各位小伙伴的贡献中，欢迎通过 Issue 或 PR 一起完善项目~ 除日常勘误与代码改进外，本项目支持两种内容共创：为尚未覆盖的智能体研究方向编写新章节，以及围绕已有路线撰写研究专题（介绍自己的论文工作或带领读者复现相关方法）。主章梳理发展脉络，专题深入机制与实验，新增内容均可独立接入。具体投稿约定与参与方式见[下篇导读](docs/zh/part02/introduction.md)与[贡献指南](CONTRIBUTING.md)。
 
+[问题与勘误](https://github.com/jjyaoao/how-agentic/issues/new?template=01-report.yml) · [学习提问](https://github.com/jjyaoao/how-agentic/issues/new?template=02-question.yml) · [内容共创提案](https://github.com/jjyaoao/how-agentic/issues/new?template=03-co-creation.yml)。反馈或提问请注明具体小节及链接，涉及实验时补充实验编号；共创请先说明选题、学习收获与交付计划。
+
 ### 特别感谢
 - 感谢 [@Sm1les](https://github.com/Sm1les)，[@Kichi](https://github.com/isaacahahah) 对本项目的帮助与支持
 - 教程中可能会存在各种问题，欢迎各位学习者在 issue 批评指正~

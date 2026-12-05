@@ -1,0 +1,79 @@
+name: 问题与勘误
+description: 报告正文、配图、链接或实验代码的问题。
+title: '[问题] '
+labels:
+- feedback
+body:
+- type: markdown
+  attributes:
+    value: 标题请用 `[问题] 位置：简述`，例如 `[问题] 4.4.3：撤回偏好后仍读到旧记录` 或 `[问题] 网站：第四章配图无法显示`。一次提交聚焦一个问题；同一原因影响多个位置时可一并列出。
+- type: dropdown
+  id: category
+  attributes:
+    label: 问题类型
+    description: 选择最接近的一项。
+    options:
+    - 正文 / 公式 / 配图勘误
+    - 实验代码 / 运行报错
+    - 环境 / 依赖 / 材料下载
+    - 网站 / 链接 / 导航
+    - 其他问题
+  validations:
+    required: true
+- type: textarea
+  id: location
+  attributes:
+    label: 具体位置
+    description: 请写小节编号和标题，并附页面链接或文件路径。涉及实验时补充实验编号；跨章节可列多个位置。README、网站、AutoDL 等公共问题请写对应文件或页面，不必虚构小节号。
+    placeholder: '小节：4.4.3 确认、保存与跨会话读取
+
+      链接或路径：…
+
+      实验编号（如有）：…'
+  validations:
+    required: true
+- type: textarea
+  id: problem
+  attributes:
+    label: 实际情况与预期
+    description: 说明哪里不对，以及你认为应当怎样。文字勘误请引用相关原句；技术判断可附参考依据。
+    placeholder: '实际情况：…
+
+      预期情况：…'
+  validations:
+    required: true
+- type: textarea
+  id: reproduce
+  attributes:
+    label: 定位或复现方法
+    description: 运行问题请写执行目录、命令、必要输入和关键报错；正文问题写原句或图号，网页问题写访问地址和操作步骤。无需上传整份日志。
+    placeholder: '1. …
+
+      2. …
+
+      关键输出或原句：…'
+  validations:
+    required: true
+- type: textarea
+  id: environment
+  attributes:
+    label: 运行环境与版本
+    description: 运行问题请补充系统、Python、依赖或模型版本、代码提交号；网页问题补充浏览器。纯文字勘误可留空。
+  validations:
+    required: false
+- type: textarea
+  id: suggestion
+  attributes:
+    label: 补充材料或修改建议
+    description: 可附截图、参考链接、已有 Issue 或你尝试过的解决办法。
+  validations:
+    required: false
+- type: checkboxes
+  id: check
+  attributes:
+    label: 提交前确认
+    options:
+    - label: 我已检索现有 Issue，相关记录已在上方补充（如有）。
+      required: true
+    - label: 正文、日志与截图中已去除密钥、访问令牌和个人隐私。
+      required: true
