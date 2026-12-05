@@ -2,7 +2,7 @@
   <img src="./docs/assets/site/How-Agentic.png" alt="How-Agentic Banner" width="100%">
   <h1>How-Agentic</h1>
   <h3>🐋 《从零开始设计智能体》</h3>
-  <p><em>从基本概念到系统设计与研究，从上下文组织到环境交互，理解并设计能够行动的智能体</em></p>
+  <p><em>从基本概念到系统构建，从上下文组织到环境交互，理解并设计能够行动的智能体</em></p>
   <img src="https://img.shields.io/github/stars/jjyaoao/how-agentic?style=flat&logo=github" alt="GitHub stars"/>
   <img src="https://img.shields.io/github/forks/jjyaoao/how-agentic?style=flat&logo=github" alt="GitHub forks"/>
   <img src="https://img.shields.io/badge/language-Chinese-brightgreen?style=flat" alt="Language"/>
