@@ -4,6 +4,10 @@ Large language models can generate responses from text inputs, yet many practica
 
 This process of choosing actions from available information and using their outcomes to guide subsequent judgment is the starting point for understanding agents. In this chapter, we first introduce the core concepts of agents and how models work together with surrounding programs, then run a complete piece of code to observe how a task progresses step by step.
 
+![The program assembles the current context and calls the model, executes recognized tool requests and writes back results, and checks continuation conditions when no tool requests are present to decide whether to call the model again or finish the turn](../../assets/chapter01/zh/01_%E6%99%BA%E8%83%BD%E4%BD%93%E5%BE%AA%E7%8E%AF_%E7%9F%A2%E9%87%8F_v1-435af8e0.svg)
+
+<em>Figure 1-1 Execution loop (Agent Loop) of a software agent. Dashed boxes group the functional stages of perception, reasoning, action, and feedback; solid arrows show the primary flow. Tool results feed into the next model call, and when no tool request is emitted, control enters the continuation check on the right.</em>
+
 ## 1.1 Definition and Characteristics of Agents
 
 ### 1.1.1 Agents and Environments
@@ -39,10 +43,6 @@ If the model proposes inspecting the Downloads folder, the runtime program invok
 Consequently, <strong>the end of a single model call rarely means the task is complete.</strong> The model first requests a listing of the Downloads folder; only after the program retrieves the file list and calls the model again can the model propose concrete organizing operations based on the actual files. In this division of labor, the model proposes the next step, the runtime program coordinates calls and feedback, and the tools carry out concrete operations.
 
 A software agent advances a task by assembling context, calling the model, executing tools, and writing results back, as shown in Figure 1-1.
-
-![The program assembles the current context and calls the model, executes recognized tool requests and writes back results, and checks continuation conditions when no tool requests are present to decide whether to call the model again or finish the turn](../../assets/chapter01/zh/01_%E6%99%BA%E8%83%BD%E4%BD%93%E5%BE%AA%E7%8E%AF_%E7%9F%A2%E9%87%8F_v1-435af8e0.svg)
-
-<em>Figure 1-1 Execution loop (Agent Loop) of a software agent. Dashed boxes group the functional stages of perception, reasoning, action, and feedback; solid arrows show the primary flow. Tool results feed into the next model call, and when no tool request is emitted, control enters the continuation check on the right.</em>
 
 Starting from the upper left, after receiving a user task, the program assembles behavioral instructions, tool descriptions, and relevant records into the input available to the model for this call—the current context—and initiates a model call. Section 1.2 examines in detail what enters this input.
 
