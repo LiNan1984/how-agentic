@@ -2,5 +2,5 @@
   "directories": ["code", "deployment", "resources"],
   "files": [".gitignore"],
   "image_readme": "README.md",
-  "online_textbook": "https://github.com/jjyaoao/how-agentic"
+  "online_textbook": "https://github.com/datawhalechina/how-agentic"
 }

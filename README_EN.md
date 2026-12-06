@@ -3,11 +3,11 @@
   <h1>How-Agentic</h1>
   <h3>🐋 Designing an AI Agent from Scratch</h3>
   <p><em>From core concepts to system design, from context organization to environment interaction — understand and design agents that can take action.</em></p>
-  <img src="https://img.shields.io/github/stars/jjyaoao/how-agentic?style=flat&logo=github" alt="GitHub stars"/>
-  <img src="https://img.shields.io/github/forks/jjyaoao/how-agentic?style=flat&logo=github" alt="GitHub forks"/>
-  <a href="https://github.com/jjyaoao/how-agentic"><img src="https://img.shields.io/badge/GitHub-Project-blue?style=flat&logo=github" alt="GitHub Project"></a>
-  <a href="http://jjyaoao.space/how-agentic/en/"><img src="https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-Online%20Reading-green?style=flat&logo=readthedocs&logoColor=white" alt="Online Reading · 在线阅读"></a>
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=jjyaoao.how-agentic&left_color=%23555&right_color=%23007ec6" alt="Page views · Visitors">
+  <img src="https://img.shields.io/github/stars/datawhalechina/how-agentic?style=flat&logo=github" alt="GitHub stars"/>
+  <img src="https://img.shields.io/github/forks/datawhalechina/how-agentic?style=flat&logo=github" alt="GitHub forks"/>
+  <a href="https://github.com/datawhalechina/how-agentic"><img src="https://img.shields.io/badge/GitHub-Project-blue?style=flat&logo=github" alt="GitHub Project"></a>
+  <a href="https://datawhalechina.github.io/how-agentic/en/"><img src="https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-Online%20Reading-green?style=flat&logo=readthedocs&logoColor=white" alt="Online Reading · 在线阅读"></a>
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=datawhalechina.how-agentic&left_color=%23555&right_color=%23007ec6" alt="Page views · Visitors">
 </div>
 
 
@@ -24,7 +24,7 @@ At the same time, learning with AI tools is now the fastest and most effective w
 > **Maintainer**: Sizhou Chen (Datawhale Member · [GitHub](https://github.com/jjyaoao) · [RedNote](https://www.xiaohongshu.com/user/profile/67b9cc34000000000e013517))
 
 <div align="center">
-  <p>📖 <strong>Reading:</strong> <a href="http://jjyaoao.space/how-agentic/en/">Read Online (EN)</a> · <a href="http://jjyaoao.space/how-agentic/zh/">中文在线阅读</a> · <a href="tools/README.md">Local Reader</a> &nbsp;｜&nbsp; 💬 <strong>Community:</strong> <a href="https://github.com/jjyaoao/how-agentic/issues/1">WeChat Study Group QR</a></p>
+  <p>📖 <strong>Reading:</strong> <a href="https://datawhalechina.github.io/how-agentic/en/">Read Online (EN)</a> · <a href="https://datawhalechina.github.io/how-agentic/zh/">中文在线阅读</a> · <a href="tools/README.md">Local Reader</a> &nbsp;｜&nbsp; 💬 <strong>Community:</strong> <a href="https://github.com/datawhalechina/how-agentic/issues/1">WeChat Study Group QR</a></p>
 </div>
 
 ## 📖 Contents
@@ -91,8 +91,8 @@ For hands-on practice, the `code/` directory provides complete runnable implemen
 
 As a continuously evolving open-source handbook, we welcome every learner and builder to get involved:
 
-- If you run into errata, code bugs, or study questions, feel free to open a [GitHub Issue](https://github.com/jjyaoao/how-agentic/issues/new/choose) referencing the specific section for feedback and discussion.
-- If you want to present your own paper, share a method reproduction, or pioneer an uncovered research direction, submit a [Content Co-Creation Proposal](https://github.com/jjyaoao/how-agentic/issues/new?template=03-co-creation.yml) to help enrich Part II!
+- If you run into errata, code bugs, or study questions, feel free to open a [GitHub Issue](https://github.com/datawhalechina/how-agentic/issues/new/choose) referencing the specific section for feedback and discussion.
+- If you want to present your own paper, share a method reproduction, or pioneer an uncovered research direction, submit a [Content Co-Creation Proposal](https://github.com/datawhalechina/how-agentic/issues/new?template=03-co-creation.yml) to help enrich Part II!
 
 See the [Part II Guide](docs/en/part02/introduction.md) and [Contributing Guide](CONTRIBUTING.md) for submission conventions and details.
 
@@ -132,7 +132,7 @@ Finally, we extend our sincere thanks to the following organizations and partner
 - Thank you to every developer who contributes to this project ❤️
 
 <div align="center">
-  <a href="https://github.com/jjyaoao/how-agentic/graphs/contributors"><img src="https://avatars.githubusercontent.com/u/88936287?v=4" alt="Contributor jjyaoao" width="64" height="64"></a>
+  <a href="https://github.com/datawhalechina/how-agentic/graphs/contributors"><img src="https://avatars.githubusercontent.com/u/88936287?v=4" alt="Contributor jjyaoao" width="64" height="64"></a>
 </div>
 
 ## 🎓 Citation
@@ -144,7 +144,7 @@ If How-Agentic helps your research or engineering work, feel free to cite it:
   title  = {How-Agentic: Designing an AI Agent from Scratch},
   author = {Sizhou Chen},
   year   = {2026},
-  url    = {https://github.com/jjyaoao/how-agentic},
+  url    = {https://github.com/datawhalechina/how-agentic},
   note   = {GitHub repository}
 }
 ```

@@ -4,7 +4,7 @@
 
 配套镜像提供固定版本的 Python、按实验隔离的虚拟环境、教程源码与共用材料。进入 `/root/how-agentic` 后，可按[开始使用](开始使用.md)选择实验、准备材料并启动运行。公共镜像目前仍待新实例验收与发布，具体核查范围见[环境验证说明](VALIDATION.md)。
 
-镜像只保留实验代码、运行指南、环境配置和配套资源，不收录教材正文及阅读网站。最新正文请在 [GitHub 教材仓库](https://github.com/jjyaoao/how-agentic)阅读。
+镜像只保留实验代码、运行指南、环境配置和配套资源，不收录教材正文及阅读网站。最新正文请在 [GitHub 教材仓库](https://github.com/datawhalechina/how-agentic)阅读。
 
 ## 选择学习内容
 

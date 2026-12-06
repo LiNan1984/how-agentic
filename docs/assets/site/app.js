@@ -766,7 +766,7 @@ function rewritePath(path) {
   if (target.pathname.startsWith("/docs/")) {
     return new URL(target.pathname.slice(6) + target.search + target.hash, siteRoot).href;
   }
-  return "https://github.com/jjyaoao/how-agentic/blob/main/" + target.pathname.slice(1) + target.hash;
+  return "https://github.com/datawhalechina/how-agentic/blob/main/" + target.pathname.slice(1) + target.hash;
 }
 
 function isExternal(path) {

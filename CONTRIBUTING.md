@@ -4,9 +4,9 @@
 
 | 入口 | 适用情况 | 标题示例 |
 | --- | --- | --- |
-| [问题与勘误](https://github.com/jjyaoao/how-agentic/issues/new?template=01-report.yml) | 正文、配图、链接或实验运行存在问题 | `[问题] 4.4.3：撤回偏好后仍读到旧记录` |
-| [学习提问](https://github.com/jjyaoao/how-agentic/issues/new?template=02-question.yml) | 对概念、代码或实验步骤有疑问 | `[提问] 4.4.3：为什么保存偏好前需要确认？` |
-| [内容共创提案](https://github.com/jjyaoao/how-agentic/issues/new?template=03-co-creation.yml) | 计划撰写独立专题或新研究路线 | `[共创提案] 专题 / 智能体记忆：比较两种记忆更新策略` |
+| [问题与勘误](https://github.com/datawhalechina/how-agentic/issues/new?template=01-report.yml) | 正文、配图、链接或实验运行存在问题 | `[问题] 4.4.3：撤回偏好后仍读到旧记录` |
+| [学习提问](https://github.com/datawhalechina/how-agentic/issues/new?template=02-question.yml) | 对概念、代码或实验步骤有疑问 | `[提问] 4.4.3：为什么保存偏好前需要确认？` |
+| [内容共创提案](https://github.com/datawhalechina/how-agentic/issues/new?template=03-co-creation.yml) | 计划撰写独立专题或新研究路线 | `[共创提案] 专题 / 智能体记忆：比较两种记忆更新策略` |
 
 ### 怎样标明位置
 
@@ -44,7 +44,7 @@ PR 标题使用 `[修正] 位置：简述`、`[改进] 位置：简述` 或 `[�
 
 ## 二、下篇内容共创构想
 
-下篇目前整理了六个方向：智能体记忆、多智能体协作、自进化智能体、Agentic RL、具身智能体和 Agent Infra。这只是智能体相关主题的一部分，并不是全部。我们希望将下篇开放为持续演进的社区共创内容，欢迎研究者和学习者一起补充新材料。现已开放[内容共创提案](https://github.com/jjyaoao/how-agentic/issues/new?template=03-co-creation.yml)用于讨论选题与对齐范围，正式收录与章号将在范围确认后统一确定。
+下篇目前整理了六个方向：智能体记忆、多智能体协作、自进化智能体、Agentic RL、具身智能体和 Agent Infra。这只是智能体相关主题的一部分，并不是全部。我们希望将下篇开放为持续演进的社区共创内容，欢迎研究者和学习者一起补充新材料。现已开放[内容共创提案](https://github.com/datawhalechina/how-agentic/issues/new?template=03-co-creation.yml)用于讨论选题与对齐范围，正式收录与章号将在范围确认后统一确定。
 
 ### 两种投稿方式
 

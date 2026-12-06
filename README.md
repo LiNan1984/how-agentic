@@ -3,11 +3,11 @@
   <h1>How-Agentic</h1>
   <h3>🐋 《从零开始设计智能体》</h3>
   <p><em>从基本概念到系统构建，从上下文组织到环境交互，理解并设计能够行动的智能体</em></p>
-  <img src="https://img.shields.io/github/stars/jjyaoao/how-agentic?style=flat&logo=github" alt="GitHub stars"/>
-  <img src="https://img.shields.io/github/forks/jjyaoao/how-agentic?style=flat&logo=github" alt="GitHub forks"/>
-  <a href="https://github.com/jjyaoao/how-agentic"><img src="https://img.shields.io/badge/GitHub-Project-blue?style=flat&logo=github" alt="GitHub Project"></a>
-  <a href="http://jjyaoao.space/how-agentic/zh/"><img src="https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-Online%20Reading-green?style=flat&logo=readthedocs&logoColor=white" alt="在线阅读 · Online Reading"></a>
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=jjyaoao.how-agentic&left_color=%23555&right_color=%23007ec6" alt="访问计数 · Visitors">
+  <img src="https://img.shields.io/github/stars/datawhalechina/how-agentic?style=flat&logo=github" alt="GitHub stars"/>
+  <img src="https://img.shields.io/github/forks/datawhalechina/how-agentic?style=flat&logo=github" alt="GitHub forks"/>
+  <a href="https://github.com/datawhalechina/how-agentic"><img src="https://img.shields.io/badge/GitHub-Project-blue?style=flat&logo=github" alt="GitHub Project"></a>
+  <a href="https://datawhalechina.github.io/how-agentic/zh/"><img src="https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-Online%20Reading-green?style=flat&logo=readthedocs&logoColor=white" alt="在线阅读 · Online Reading"></a>
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=datawhalechina.how-agentic&left_color=%23555&right_color=%23007ec6" alt="访问计数 · Visitors">
 </div>
 
 
@@ -24,7 +24,7 @@
 > **项目维护者**：陈思州（Datawhale 成员 · [GitHub](https://github.com/jjyaoao) · [小红书](https://www.xiaohongshu.com/user/profile/67b9cc34000000000e013517)）
 
 <div align="center">
-  <p>📖 <strong>阅读方式：</strong><a href="http://jjyaoao.space/how-agentic/zh/">在线阅读</a> · <a href="tools/README.md">本地阅读</a> &nbsp;｜&nbsp; 💬 <strong>学习交流群：</strong><a href="https://github.com/jjyaoao/how-agentic/issues/1">点击查看群二维码</a></p>
+  <p>📖 <strong>阅读方式：</strong><a href="https://datawhalechina.github.io/how-agentic/zh/">在线阅读</a> · <a href="tools/README.md">本地阅读</a> &nbsp;｜&nbsp; 💬 <strong>学习交流群：</strong><a href="https://github.com/datawhalechina/how-agentic/issues/1">点击查看群二维码</a></p>
 </div>
 
 ## 📖 内容导航
@@ -91,8 +91,8 @@
 
 作为一本持续演进的开源手册，我们欢迎每一位学习者参与进来：
 
-- 遇到正文勘误、代码报错或学习疑问，欢迎在 [GitHub Issue](https://github.com/jjyaoao/how-agentic/issues/new/choose) 中按对应小节发起反馈与讨论
-- 如果你想介绍自己的论文工作、分享方法复现，或开辟尚未覆盖的新研究方向，欢迎直接提交[内容共创提案](https://github.com/jjyaoao/how-agentic/issues/new?template=03-co-creation.yml)，一起把下篇做得更丰富！
+- 遇到正文勘误、代码报错或学习疑问，欢迎在 [GitHub Issue](https://github.com/datawhalechina/how-agentic/issues/new/choose) 中按对应小节发起反馈与讨论
+- 如果你想介绍自己的论文工作、分享方法复现，或开辟尚未覆盖的新研究方向，欢迎直接提交[内容共创提案](https://github.com/datawhalechina/how-agentic/issues/new?template=03-co-creation.yml)，一起把下篇做得更丰富！
 
 具体投稿约定与参与方式见[下篇导读](docs/zh/part02/introduction.md)与[贡献指南](CONTRIBUTING.md)。
 
@@ -131,9 +131,9 @@
 - 教程中可能会存在各种问题，欢迎各位学习者在 issue 批评指正~
 - 感谢所有为本项目做出贡献的开发者们 ❤️
 
-<!-- 仓库公开后，可将头像 src 替换为 https://contrib.rocks/image?repo=jjyaoao/how-agentic；迁移仓库时同步更新 repo 参数和贡献者列表链接。 -->
+<!-- 仓库公开后，可将头像 src 替换为 https://contrib.rocks/image?repo=datawhalechina/how-agentic；迁移仓库时同步更新 repo 参数和贡献者列表链接。 -->
 <div align="center">
-  <a href="https://github.com/jjyaoao/how-agentic/graphs/contributors"><img src="https://avatars.githubusercontent.com/u/88936287?v=4" alt="贡献者 jjyaoao" width="64" height="64"></a>
+  <a href="https://github.com/datawhalechina/how-agentic/graphs/contributors"><img src="https://avatars.githubusercontent.com/u/88936287?v=4" alt="贡献者 jjyaoao" width="64" height="64"></a>
 </div>
 
 ## 🎓 引用
@@ -145,7 +145,7 @@
   title  = {How-Agentic: Designing an AI Agent from Scratch},
   author = {Sizhou Chen},
   year   = {2026},
-  url    = {https://github.com/jjyaoao/how-agentic},
+  url    = {https://github.com/datawhalechina/how-agentic},
   note   = {GitHub repository}
 }
 ```
