@@ -119,8 +119,8 @@
       <p>感谢提供算力支持</p>
     </td>
     <td width="25%" align="center" valign="top">
-      <a href="https://www.amd.com/"><img src="docs/assets/supporters/amd.svg" alt="AMD Logo" width="180" height="72"></a>
-      <p><strong>AMD</strong></p>
+      <a href="https://www.amd.com/"><img src="docs/assets/supporters/aup.svg" alt="AMD University Program (AUP) Logo" width="180" height="72"></a>
+      <p><strong>AMD AUP</strong></p>
       <p>感谢提供算力支持</p>
     </td>
   </tr>
