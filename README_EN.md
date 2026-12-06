@@ -5,7 +5,6 @@
   <p><em>From core concepts to system design, from context organization to environment interaction — understand and design agents that can take action.</em></p>
   <img src="https://img.shields.io/github/stars/jjyaoao/how-agentic?style=flat&logo=github" alt="GitHub stars"/>
   <img src="https://img.shields.io/github/forks/jjyaoao/how-agentic?style=flat&logo=github" alt="GitHub forks"/>
-  <a href="README.md"><img src="https://img.shields.io/badge/language-Chinese%20%7C%20English-brightgreen?style=flat" alt="Chinese and English · Switch to Chinese"/></a>
   <a href="https://github.com/jjyaoao/how-agentic"><img src="https://img.shields.io/badge/GitHub-Project-blue?style=flat&logo=github" alt="GitHub Project"></a>
   <a href="http://jjyaoao.space/how-agentic/en/"><img src="https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-Online%20Reading-green?style=flat&logo=readthedocs&logoColor=white" alt="Online Reading · 在线阅读"></a>
   <img src="https://visitor-badge.laobi.icu/badge?page_id=jjyaoao.how-agentic&left_color=%23555&right_color=%23007ec6" alt="Page views · Visitors">
