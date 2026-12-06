@@ -5,8 +5,10 @@
   <p><em>从基本概念到系统构建，从上下文组织到环境交互，理解并设计能够行动的智能体</em></p>
   <img src="https://img.shields.io/github/stars/jjyaoao/how-agentic?style=flat&logo=github" alt="GitHub stars"/>
   <img src="https://img.shields.io/github/forks/jjyaoao/how-agentic?style=flat&logo=github" alt="GitHub forks"/>
-  <img src="https://img.shields.io/badge/language-Chinese-brightgreen?style=flat" alt="Language"/>
+  <a href="README_EN.md"><img src="https://img.shields.io/badge/language-Chinese%20%7C%20English-brightgreen?style=flat" alt="中文与英文 · 切换到英文版"/></a>
   <a href="https://github.com/jjyaoao/how-agentic"><img src="https://img.shields.io/badge/GitHub-Project-blue?style=flat&logo=github" alt="GitHub Project"></a>
+  <a href="http://jjyaoao.space/how-agentic/zh/"><img src="https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-Online%20Reading-green?style=flat&logo=readthedocs&logoColor=white" alt="在线阅读 · Online Reading"></a>
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=jjyaoao.how-agentic&left_color=%23555&right_color=%23007ec6" alt="访问计数 · Visitors">
 </div>
 
 
