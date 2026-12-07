@@ -70,11 +70,11 @@ The manuscript and companion code are organized separately so each chapter can b
 
 ### PDF Download
 
-***This How-Agentic PDF handbook is completely open-source and free. To prevent unauthorized reselling with third-party watermarks, we have added an unobtrusive Datawhale open-source watermark in advance. Thank you for understanding!***
+***This How-Agentic PDF handbook is completely open-source and free. To prevent unauthorized reselling with third-party watermarks, we will include an unobtrusive Datawhale open-source watermark. Thank you for understanding!***
 
-> *How-Agentic PDF: [https://github.com/datawhalechina/how-agentic/releases/tag/V1.0.0](https://github.com/datawhalechina/how-agentic/releases/tag/V1.0.0)*
+> *How-Agentic PDF: In preparation, with release expected within two weeks. The download link will be added here.*
 >
-> *How-Agentic PDF Mirror (China): [https://www.datawhale.cn/learn/summary/xxx](https://www.datawhale.cn/learn/summary/xxx)*
+> *How-Agentic PDF Mirror (China): Link coming soon.*
 
 ## 💡 How to Study
 
