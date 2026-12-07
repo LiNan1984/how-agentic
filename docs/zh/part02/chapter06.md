@@ -88,7 +88,7 @@
 
 第 5 章介绍过的 Hermes Agent 就提供了显式委派机制：调用方传入目标与必要上下文，子智能体在独立会话中完成处理并返回结果，同时还可以约定报告字段以便后续解析。<sup>[3]</sup> 用到分镜检查时，一次清晰的委派请求至少应包含检查目标、共同故事与预期输出：
 
-```text
+```python
 request = {
     goal: "检查等待段与揭晓段的起止状态能否衔接",
     context: [共同故事, 当前分镜, 最后两个镜头的描述],
@@ -132,7 +132,7 @@ else:
 
 Codex 的子智能体机制以及 Anthropic 的多智能体研究系统，都采用了“分派局部并行工作、由主任务收齐汇总”的模式。<sup>[4,5]</sup> 在资料调研中，成员可以并行检索不同方向。在短片片场里，两位分镜成员拿到相同的故事设定，各自只提交负责的那两段镜头：
 
-```text
+```python
 # 先对齐共同故事，避免并行成员各自设定前提
 story = confirm_shared_story()
 tasks = [细化前两个镜头(story), 细化后两个镜头(story)]
@@ -191,7 +191,7 @@ review(storyboard, story)
 
 智能体开发框架 LangChain 提供了专门的 Handoffs 设计：程序在会话状态里维护当前处理者，触发交接时同步更新处理者身份并移交后续所需的上下文。<sup>[2]</sup> 落到声音微调场景中，程序必须先核对目标成员与交接材料，再正式切换控制权：
 
-```text
+```python
 if current_member.needs_sound_specialist(request):
     context = prepare_handoff(
         current_film, sound_plan, request, unresolved_items
@@ -272,7 +272,7 @@ Claude Code 的 Agent Teams 提供了协调成员、独立上下文、共享任�
 
 Hermes Agent 的任务板将任务状态、前置依赖与领取记录集中维护，只有前置工作验收通过，后续任务才会开放领取。<sup>[3]</sup> 用在咕铛片场中，可以先并行核查倒水与揭晓两个镜头，等两份报告齐备后再汇总修改清单：
 
-```text
+```python
 board.add("pour", goal=检查倒水镜头)
 board.add("reveal", goal=检查揭晓镜头)
 board.add("revision_list", depends_on=["pour", "reveal"])
@@ -360,7 +360,7 @@ if task:
 
 <em>图 6-12 从镜头缺口到修订检查。分镜示意缺少的动作与修订目标，新素材生成后，仍需观看水流与停止倒水的过程是否清楚。</em>
 
-```text
+```python
 candidate = maker.run(task)
 for attempt in range(revision_budget + 1):
     # 每次都检查当前候选，旧版本的检查结果不能直接沿用
@@ -388,7 +388,7 @@ for attempt in range(revision_budget + 1):
 
 对于路径稳定的常规环节，程序可以预先写好“分镜、审阅、制作、剪辑”的阶段顺序，这称为<strong>固定编排</strong>。但如果合成后才意外发现餐罩位置衔接不上，系统需要临时插入一项接点专项检查，这种依据运行中新发现动态调整任务结构的方式，称为<strong>动态编排</strong>。工程中常把两者结合起来，外层保持稳定的主流程，允许规划成员在阶段内提议补充任务，再由程序把关依赖合法性、避免重复派发并核对剩余预算：
 
-```text
+```python
 proposal = planner.propose_next_task(findings, board)
 if proposal is not None:
     # 先明确范围与交付物，再检查依赖、预算和重复工作
@@ -406,7 +406,7 @@ if proposal is not None:
 
 根据依赖图动态派发任务的程序称为调度器。每当有一项任务返回结果，调度器先验证并更新任务板，随即把所有前置依赖已满足的任务分派给空闲成员，无需等待所有成员同步结束这一轮再开启下一轮：
 
-```text
+```python
 while unfinished_tasks_exist():
     validate_and_update_board(receive_available_results())
     if all_required_tasks_accepted():

@@ -88,7 +88,7 @@ Once the coordinator holds all four storyboard segments, it can ask a reviewer t
 
 Hermes Agent, introduced in Chapter 5, provides an explicit delegation mechanism: the caller supplies a goal and necessary context, the subagent runs in an isolated session and returns its result, and a structured output schema can be specified for downstream parsing.<sup>[3]</sup> Applied to storyboard review, a clean delegation request specifies at least the check goal, shared story context, and expected output format:
 
-```text
+```python
 request = {
     goal: "Check whether the end state of the waiting shot matches the start state of the reveal shot",
     context: [shared_story, current_storyboard, descriptions_of_final_two_shots],
@@ -132,7 +132,7 @@ One prerequisite is non-negotiable: both members must receive the complete story
 
 Both Codex's subagent mechanism and Anthropic's multi-agent research system follow this pattern of dispatching parallel local tasks and synthesizing results in a lead task.<sup>[4,5]</sup> In research workflows, agents explore separate angles simultaneously; in our film studio, two storyboard members share the same story brief and each submits only its assigned two shots:
 
-```text
+```python
 # Align on the shared story first so parallel members do not invent conflicting premises
 story = confirm_shared_story()
 tasks = [detail_first_two_shots(story), detail_last_two_shots(story)]
@@ -191,7 +191,7 @@ When you say "The pouring sound is too loud," the current production member can 
 
 The agent framework LangChain provides an explicit Handoffs design: the application tracks the active handler inside session state, updating the active member and transferring needed context whenever a handoff fires.<sup>[2]</sup> In our audio-tweaking scenario, the runtime validates the target member and handoff payload before switching control:
 
-```text
+```python
 if current_member.needs_sound_specialist(request):
     context = prepare_handoff(
         current_film, sound_plan, request, unresolved_items
@@ -272,7 +272,7 @@ Concurrent claiming must prevent a classic race condition: if two members see "I
 
 Hermes Agent's task board centralizes task states, prerequisites, and ownership so downstream tasks unlock only after upstream work passes acceptance.<sup>[3]</sup> In Gudang's studio, pouring and reveal inspections run in parallel, unlocking revision-list synthesis only once both reports are accepted:
 
-```text
+```python
 board.add("pour", goal=inspect_pouring_shot)
 board.add("reveal", goal=inspect_reveal_shot)
 board.add("revision_list", depends_on=["pour", "reveal"])
@@ -360,7 +360,7 @@ Figure 6-12 wires this feedback back into the production loop. Every piece of fe
 
 <em>Figure 6-12 From shot gap to revision inspection. Storyboards highlight missing actions and revision targets; once new footage renders, viewers still confirm whether the water stream and stop-pouring motion read clearly.</em>
 
-```text
+```python
 candidate = maker.run(task)
 for attempt in range(revision_budget + 1):
     # Always inspect the current candidate; never reuse verdicts from older versions
@@ -388,7 +388,7 @@ Turning a story into executable tasks means specifying inputs, deliverables, and
 
 For predictable pipelines, code can hardwire the stage sequence—storyboard, review, production, editing—known as <strong>static orchestration</strong>. If assembly later uncovers an unexpected cloche mismatch and the system inserts an ad-hoc continuity check mid-run, that runtime adaptation is <strong>dynamic orchestration</strong>. Production systems typically combine both: a stable outer backbone where a planner can propose extra tasks inside a stage while the runtime validates dependencies, prevents duplicates, and enforces remaining budgets:
 
-```text
+```python
 proposal = planner.propose_next_task(findings, board)
 if proposal is not None:
     # Normalize scope and deliverables first, then verify dependencies, budget, and duplicates
@@ -406,7 +406,7 @@ A plan answers "what needs to be done in total"; at runtime, the system must con
 
 The program that dispatches tasks dynamically from this graph is the scheduler. Whenever any task returns, the scheduler validates and updates the board, then immediately dispatches newly unblocked tasks to free workers without waiting for an entire wave to finish in lockstep:
 
-```text
+```python
 while unfinished_tasks_exist():
     validate_and_update_board(receive_available_results())
     if all_required_tasks_accepted():
