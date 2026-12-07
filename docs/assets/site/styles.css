@@ -637,6 +637,33 @@ input {
   font-size: 0.9em;
 }
 
+/* Both reader themes use a dark code surface. Scope tokens to fenced code. */
+.article pre code .hljs-comment,
+.article pre code .hljs-quote { color: #a4b3b8; font-style: italic; }
+.article pre code .hljs-keyword,
+.article pre code .hljs-selector-tag,
+.article pre code .hljs-literal { color: #c5a6ff; }
+.article pre code .hljs-string,
+.article pre code .hljs-regexp,
+.article pre code .hljs-addition { color: #a8d99c; }
+.article pre code .hljs-number,
+.article pre code .hljs-symbol,
+.article pre code .hljs-bullet { color: #f4c38c; }
+.article pre code .hljs-title,
+.article pre code .hljs-section { color: #8dcfff; }
+.article pre code .hljs-built_in,
+.article pre code .hljs-type,
+.article pre code .hljs-attr,
+.article pre code .hljs-attribute { color: #83ddd0; }
+.article pre code .hljs-variable,
+.article pre code .hljs-template-variable,
+.article pre code .hljs-deletion { color: #ffa6a6; }
+.article pre code .hljs-meta,
+.article pre code .hljs-selector-class,
+.article pre code .hljs-selector-id { color: #f4d98c; }
+.article pre code .hljs-emphasis { font-style: italic; }
+.article pre code .hljs-strong { font-weight: 700; }
+
 .copy-code {
   position: absolute;
   top: 10px;

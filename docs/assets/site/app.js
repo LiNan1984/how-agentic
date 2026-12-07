@@ -329,7 +329,7 @@ function markdownToHtml(markdown, slug = currentSlug, headingState = { index: 0 
       flushList();
       inCode = true;
       codeFence = fence[1];
-      codeLang = fence[2].trim();
+      codeLang = fence[2].trim().split(/\s+/)[0].toLowerCase();
       continue;
     }
 
@@ -511,12 +511,26 @@ function buildToc() {
 
 function enhanceCodeBlocks() {
   article.querySelectorAll("pre").forEach((pre) => {
+    const code = pre.querySelector("code");
+    if (!code || pre.querySelector(".copy-code")) return;
+    const source = code.textContent;
+    const language = [...code.classList]
+      .find((name) => name.startsWith("language-"))?.slice(9);
+    // Only highlight explicitly supported languages; prose and pseudocode stay plain.
+    if (language && window.hljs?.getLanguage(language)) {
+      try {
+        code.innerHTML = window.hljs.highlight(source, { language, ignoreIllegals: true }).value;
+        code.classList.add("hljs");
+      } catch {
+        code.textContent = source;
+      }
+    }
     const button = document.createElement("button");
     button.className = "icon-button copy-code";
     button.type = "button";
     button.textContent = UI.copy;
     button.addEventListener("click", async () => {
-      await navigator.clipboard.writeText(pre.innerText.replace(new RegExp(`^${escapeRegExp(UI.copy)}\\s*`), ""));
+      await navigator.clipboard.writeText(source);
       button.textContent = UI.copied;
       setTimeout(() => {
         button.textContent = UI.copy;
