@@ -459,7 +459,7 @@ function inline(text) {
   value = value.replace(/`([^`]+)`/g, "<code>$1</code>");
   value = value.split(/(<code>[\s\S]*?<\/code>)/g).map((chunk, index) =>
     index % 2 ? chunk : chunk
-      .replace(/&lt;(\/?(?:strong|em|sup|sub))&gt;/gi, '<$1>')
+      .replace(/&lt;(\/?(?:strong|em|sup|sub)|br\s*\/?)&gt;/gi, '<$1>')
       .replace(/\^\[(\d+(?:,\d+)*)\]\^/g, '<sup class="citation">[$1]</sup>')
       .replace(/\$([^$\n]+)\$/g, "\\($1\\)")
       .replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>")
